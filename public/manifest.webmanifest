@@ -1,0 +1,13 @@
+{
+  "name": "SignBridge Cambodia",
+  "short_name": "SignBridge",
+  "description": "Offline-first communication assistant prototype for Cambodian Sign Language.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f8fa",
+  "theme_color": "#0f766e",
+  "icons": [
+    { "src": "/signbridge-mark.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
