@@ -7,7 +7,7 @@ A mobile-first, offline-first UI prototype for a Cambodian Sign Language communi
 Implemented:
 - Responsive dashboard and navigation.
 - Sign-to-Khmer page with real browser camera preview, start/stop controls, and local single-frame capture.
-- Clearly labelled simulated sample recognition result. It is not model inference.
+- Clearly labelled simulated sample KSL result. It is not model inference.
 - Khmer-to-sign phrase picker with 20 draft phrase intents.
 - Phrasebook search, categories, and favorites saved in localStorage.
 - Structured phrase catalogue in `src/data/phrases.js` with stable IDs, draft review status, categories, and nullable local media paths.
@@ -17,10 +17,15 @@ Implemented:
 - Online/offline status indicator and an app-shell cache status in Settings.
 - Basic service worker app-shell caching for the production build, including the local docs.
 
+ASL proof of concept (American Sign Language, **not** Cambodian Sign Language):
+- Upload a clip or record with the camera; the app shows its five best English guesses and can speak them with a device voice.
+- Everything runs in the browser. Measured on WLASL2000 test: 49.3% top-1, 79.4% top-5 (2,878 clips). See `public/models/asl-wlasl2000-v1/MODEL_CARD.md`.
+- No rejection threshold yet: it always guesses. Switch it off with `track: 'ksl-draft'` in `src/config/features.js`.
+- `npm run dev` and `npm run build` download about 14 MB of MediaPipe models the first time.
+- Browsers cannot play many original WLASL files. Convert them first: `python ml/convert_clips.py OUT_DIR clip.mp4`.
+
 Not yet implemented:
 - Trained Cambodian Sign Language recognition model.
-- MediaPipe hand/body landmark extraction in the application.
-- Temporal frame/landmark sequence capture.
 - Signer-independent model evaluation.
 - Calibrated confidence or unknown-sign rejection.
 - Approved KSL phrase videos and locally bundled Khmer audio.
@@ -49,7 +54,7 @@ npm run build
 npm run preview
 ```
 
-`npm test` runs the Node test suite for the phrase catalogue and phrase service. `npm run build` creates the production bundle. Open the preview over localhost/HTTPS once while online to install the service worker and cache the app shell. Then test the application in browser offline mode.
+`npm test` covers the phrase catalogue and service, and checks that the JavaScript features and model output match Python. `npm run build` creates the production bundle. Open the preview over localhost/HTTPS once while online to install the service worker and cache the app shell. Then test the application in browser offline mode.
 
 The service worker caches the app shell, local docs, and same-origin resources after they are first requested. It does **not** bundle a recognition model, MediaPipe assets, or approved videos/audio. Before claiming full offline functionality, add those assets and verify every one is available offline. For first-launch offline use, package the resources inside an Android APK or another local installation package.
 

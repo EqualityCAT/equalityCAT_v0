@@ -5,7 +5,8 @@ This note describes the **current** prototype and the boundary between working c
 ## Current architecture
 
 - React 18 + Vite client-only application.
-- No backend, database, trained recognition model, MediaPipe integration, or validated signer dataset in this repository.
+- No backend, database, trained KSL model, or validated signer dataset in this repository.
+- An ASL proof-of-concept recogniser runs in the browser (MediaPipe landmarks, then an ONNX model). See `/models/asl-wlasl2000-v1/MODEL_CARD.md`.
 - Camera preview and single-frame capture run locally through `getUserMedia` and a canvas.
 - Phrase content is a draft catalogue with stable IDs.
 - Khmer-to-sign is a phrase picker and media slot; approved sign videos are not bundled yet.
@@ -61,7 +62,7 @@ Rules:
 
 The Sign-to-Khmer screen still uses a clearly labelled sample result. It is not inference. It shows no confidence percentage because no trained model is connected. The sample phrase is read from the draft catalogue so the UI and data stay consistent.
 
-## Planned recognition pipeline (not implemented)
+## Planned KSL recognition pipeline (not implemented)
 
 1. Obtain camera frames locally.
 2. Extract the same landmarks/features used during training.
@@ -76,7 +77,7 @@ No part of this pipeline should be described as integrated until the model, prep
 
 ## Offline status
 
-The service worker caches the app shell, manifest, app mark, and local Markdown docs. It does not package a model, MediaPipe WASM/task assets, or approved phrase videos/audio. Settings shows the current app-shell cache and phrase-media readiness so the prototype does not imply that a complete offline package exists.
+The service worker caches the app shell, manifest, app mark, and local Markdown docs. ASL PoC files are cached only after they are used online. Approved phrase videos/audio are not packaged. Settings shows the current app-shell cache and phrase-media readiness so the prototype does not imply that a complete offline package exists.
 
 ## Testing
 
@@ -85,4 +86,4 @@ npm test
 npm run build
 ```
 
-The unit tests cover phrase IDs, required fields, category validity, search/filter behavior, exact matching, and media-readiness reporting. They do not test model inference, camera hardware, video playback, or offline airplane-mode behavior.
+The unit tests cover phrase IDs, required fields, category validity, search/filter behavior, exact matching, and media-readiness reporting. They also check ASL features and model output against Python. They do not test camera hardware, video playback, or offline airplane-mode behavior.

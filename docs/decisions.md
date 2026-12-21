@@ -53,3 +53,26 @@ Node v25.8.1, npm 11.11.0, Windows 11.
 | Working tree incl. uncommitted I3D/backend WIP | 10/10 pass | OK, JS 210.59 kB (64.37 kB gzip) |
 
 Not run: manual browser check, lint/type-check (no scripts exist).
+
+---
+
+### ADR-009 · 2026-12-21 · Accepted (supersedes the model named in ADR-002)
+**The recognizer is SignNet (`ft_best.pt`)**, pretrained on ISLR and fine-tuned on WLASL2000 on Kaggle.
+- Consequence: `fix_hands` (move each hand to the nearest pose wrist) runs before `featurize`, in Python and JS. Opset is 18, not 17.
+
+### ADR-010 · 2026-12-21 · Accepted
+**Clips are sampled to 64 frames before landmark detection**, for uploads and camera alike, as in training. Camera frames are held in memory for at most 4 seconds.
+
+### ADR-011 · 2026-12-21 · Accepted
+**A Content-Security-Policy limits connections to our own origin** (`index.html`).
+- Why: `@mediapipe/tasks-vision` posts usage logs to `odml.pa.googleapis.com` and we found no option to turn that off.
+- Consequence: the browser console shows a "Refused to connect" message after a recognition. That is the block working.
+
+### ADR-012 · 2026-12-21 · Accepted
+**No accept/reject decision in the MVP.** The threshold must come from WLASL validation landmarks, which are on Kaggle. The UI says the scores are uncalibrated.
+
+### ADR-013 · 2026-12-21 · Accepted
+**New dependencies, pinned.** `onnxruntime-web` 1.31.1 runs the model locally; `@mediapipe/tasks-vision` 1.2.3 finds landmarks locally and matches the Python version used for the export.
+
+### ADR-014 · 2026-12-21 · Accepted
+**The Phase 1 page split was skipped for the MVP.** New code lives in its own modules and `App.jsx` got small edits.

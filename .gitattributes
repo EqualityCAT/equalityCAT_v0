@@ -1,0 +1,4 @@
+# Never convert line endings in model files
+*.onnx binary
+*.task binary
+*.wasm binary

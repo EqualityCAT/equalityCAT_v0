@@ -2,6 +2,8 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <!-- Only talk to our own server: blocks the usage logging built into MediaPipe (AGENTS.md 2a). -->
+    <meta http-equiv="Content-Security-Policy" content="connect-src 'self' blob: data:" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#0f766e" />
     <meta name="description" content="SignBridge Cambodia — an offline-first communication assistant concept for Cambodian Sign Language." />

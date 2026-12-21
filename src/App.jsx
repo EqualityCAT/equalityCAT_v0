@@ -22,6 +22,19 @@ import { isCameraSupported, startCameraStream, stopCameraStream } from './servic
 import { playLocalAudio, stopAudio } from './services/audioService.js';
 import { copyText } from './utils/clipboard.js';
 import { usePersistentBoolean } from './hooks/usePersistentBoolean.js';
+import { useAslRecognition } from './hooks/useAslRecognition.js';
+import { stopSpeaking } from './services/ttsService.js';
+import { AslBadge } from './components/AslBadge.jsx';
+import { AslResultCard } from './components/AslResultCard.jsx';
+import { ASL_ENABLED } from './config/features.js';
+
+const ASL_STATUS = {
+  loading: 'Loading the ASL model…',
+  countdown: 'Get ready…',
+  recording: 'Recording your sign…',
+  reading: 'Reading the video…',
+  analyzing: 'Finding hands and recognising…',
+};
 
 const NAV_ITEMS = [
   { id: 'home', label: 'Overview', icon: Home },
@@ -33,7 +46,7 @@ const NAV_ITEMS = [
 
 const PAGE_META = {
   home: ['Welcome to SignBridge', 'A little more understanding can change an everyday interaction.'],
-  sign: ['Sign to Khmer', 'Preview the camera flow. The recognition model is not connected yet.'],
+  sign: ['Sign to Khmer', ASL_ENABLED ? 'ASL proof of concept: recognise one American Sign Language sign as English text.' : 'Preview the camera flow. The recognition model is not connected yet.'],
   speak: ['Khmer to Sign', 'Choose a message and show its approved sign-language response.'],
   phrases: ['Phrasebook', 'Everyday phrases, ready when you need them.'],
   documents: ['Help & documents', 'Guides and project information saved with this prototype.'],
@@ -243,7 +256,7 @@ function HomePage({ go, setSelectedPhrase }) {
     <div className="mode-grid">
       <button className="mode-card mode-sign" onClick={() => go('sign')}>
         <div className="mode-card-top"><span className="mode-icon"><Camera size={21}/></span><span className="mode-arrow"><ArrowUpRightIcon/></span></div>
-        <div className="mode-card-content"><span className="mode-label">FOR SIGNERS</span><h3>Sign to Khmer</h3><p>Use your camera to preview a phrase flow. The trained recognition model is still in development.</p><span className="mode-link">Open camera <ArrowRight size={15}/></span></div>
+        <div className="mode-card-content"><span className="mode-label">FOR SIGNERS</span><h3>Sign to Khmer</h3><p>{ASL_ENABLED ? 'Try the American Sign Language proof of concept. The Cambodian Sign Language model is still in development.' : 'Use your camera to preview a phrase flow. The trained recognition model is still in development.'}</p><span className="mode-link">Open camera <ArrowRight size={15}/></span></div>
         <div className="mode-watermark"><Hand size={112}/></div>
       </button>
       <button className="mode-card mode-speak" onClick={() => go('speak')}>
@@ -277,6 +290,11 @@ function SignToKhmer({ notify }) {
   const [cameraError, setCameraError] = useState('');
   const [snapshot, setSnapshot] = useState('');
   const [showSample, setShowSample] = useState(false);
+  const [source, setSource] = useState(ASL_ENABLED ? 'upload' : 'camera');
+  const [upload, setUpload] = useState(null);
+  const fileInputRef = useRef(null);
+  const asl = useAslRecognition();
+  const isUpload = source === 'upload';
   const demoPhrase = getPhraseById('help') || getDefaultPhrase();
   const mediaSummary = getMediaReadinessSummary();
   const isLive = cameraState === 'live';
@@ -296,8 +314,33 @@ function SignToKhmer({ notify }) {
       stopCameraStream(streamRef.current);
       streamRef.current = null;
       stopAudio();
+      stopSpeaking();
     };
   }, []);
+
+  useEffect(() => () => { if (upload) URL.revokeObjectURL(upload.url); }, [upload]);
+
+  const chooseSource = (next) => {
+    if (next === source) return;
+    asl.cancel();
+    stopCamera();
+    setCameraError('');
+    setSnapshot('');
+    setSource(next);
+  };
+
+  const chooseFile = (event) => {
+    const file = event.target.files?.[0];
+    event.target.value = '';
+    if (!file) return;
+    asl.cancel();
+    setUpload({ file, url: URL.createObjectURL(file) });
+  };
+
+  const stopLiveCamera = () => {
+    if (asl.busy) asl.cancel();
+    stopCamera();
+  };
 
   const startCamera = async () => {
     setCameraError('');
@@ -399,33 +442,49 @@ function SignToKhmer({ notify }) {
   };
 
   return <>
-    <PageHeading eyebrow="SIGNER EXPERIENCE" title="Let your hands speak." description="Position yourself in the frame and capture a supported phrase. Your camera preview stays on this device." action={<div className="privacy-pill"><LockKeyhole size={14}/> On-device preview</div>} />
+    <PageHeading eyebrow="SIGNER EXPERIENCE" title="Let your hands speak." description={ASL_ENABLED ? 'Upload or record one American Sign Language sign. Your video is processed on this device.' : 'Position yourself in the frame and capture a supported phrase. Your camera preview stays on this device.'} action={<div className="privacy-pill"><LockKeyhole size={14}/> On-device preview</div>} />
     <div className="sign-workspace">
       <section className="camera-card panel-card">
         <div className="panel-header"><div><div className="panel-title">Sign capture</div><div className="panel-subtitle">Keep your hands and upper body in view</div></div><span className={`capture-status ${isLive ? 'recording' : isStarting ? 'starting' : ''}`}><i/>{isLive ? 'CAMERA ON' : isStarting ? 'STARTING…' : 'CAMERA OFF'}</span></div>
+        {ASL_ENABLED && <div className="category-pills asl-source" role="group" aria-label="Video source"><button type="button" className={isUpload ? 'selected' : ''} aria-pressed={isUpload} onClick={() => chooseSource('upload')}>Upload video</button><button type="button" className={isUpload ? '' : 'selected'} aria-pressed={!isUpload} onClick={() => chooseSource('camera')}>Use camera</button></div>}
         <div className={`camera-stage ${isLive ? 'camera-active' : ''}`}>
           <video ref={videoRef} className={`camera-video ${isLive ? 'visible' : ''}`} autoPlay playsInline muted />
-          {!isLive && <div className="camera-placeholder"><div className="camera-placeholder-orbit"><div className="camera-placeholder-icon"><Camera size={32}/></div><span className="camera-ring ring-a"/><span className="camera-ring ring-b"/></div><strong>{isStarting ? 'Waiting for camera permission…' : 'Your camera preview will appear here'}</strong><p>Allow camera access to begin. No video is uploaded by this prototype.</p></div>}
+          {isUpload && upload && <video key={upload.url} src={upload.url} className="camera-video visible upload-preview" aria-label="Uploaded video preview" controls loop playsInline muted />}
+          {isUpload && !upload && <div className="camera-placeholder"><strong>Your video will appear here</strong><p>Choose a short clip of one ASL sign. It is processed on this device and is not uploaded to a server.</p></div>}
+          {!isUpload && !isLive && <div className="camera-placeholder"><div className="camera-placeholder-orbit"><div className="camera-placeholder-icon"><Camera size={32}/></div><span className="camera-ring ring-a"/><span className="camera-ring ring-b"/></div><strong>{isStarting ? 'Waiting for camera permission…' : 'Your camera preview will appear here'}</strong><p>Allow camera access to begin. No video is uploaded by this prototype.</p></div>}
           {isLive && <><div className="frame-guide"><span className="fg-tl"/><span className="fg-tr"/><span className="fg-bl"/><span className="fg-br"/></div><div className="camera-hint"><ScanFace size={14}/> Keep your hands within the frame</div></>}
           {snapshot && <div className="snapshot-thumb"><img src={snapshot} alt="Captured camera frame preview"/><span><Check size={12}/> Captured locally</span></div>}
         </div>
         <canvas ref={canvasRef} className="hidden-canvas" />
         {cameraError && <div className="inline-error" role="alert"><CircleAlert size={16}/><span>{cameraError}</span></div>}
-        <div className="camera-actions">
+        {asl.busy && <div className="asl-status"><span role="status">{ASL_STATUS[asl.status]}{asl.status === 'countdown' ? ` ${asl.count}` : ''}</span><progress max="1" value={['recording', 'analyzing'].includes(asl.status) ? asl.progress : undefined} aria-label="Recognition progress"/></div>}
+        {asl.status === 'error' && <div className="inline-error" role="alert"><CircleAlert size={16}/><span>{asl.error}</span></div>}
+        {isUpload && <div className="camera-actions">
+          <input ref={fileInputRef} type="file" accept="video/*" hidden onChange={chooseFile} />
+          <button type="button" className={`btn ${upload ? 'btn-outline' : 'btn-primary'}`} onClick={() => fileInputRef.current?.click()} disabled={asl.busy}><FileDown size={17}/> {upload ? 'Choose another video' : 'Choose video'}</button>
+          {asl.busy
+            ? <button type="button" className="btn btn-outline" onClick={asl.cancel}><X size={17}/> Cancel</button>
+            : <button type="button" className="btn btn-primary" onClick={() => asl.recognizeFile(upload.file)} disabled={!upload}><Hand size={17}/> Recognise sign</button>}
+        </div>}
+        {!isUpload && <div className="camera-actions">
           {isLive
-            ? <button type="button" className="btn btn-outline" onClick={stopCamera}><CameraOff size={17}/> Stop camera</button>
+            ? <button type="button" className="btn btn-outline" onClick={stopLiveCamera}><CameraOff size={17}/> Stop camera</button>
             : <button type="button" className="btn btn-primary" onClick={startCamera} disabled={isStarting}><Camera size={17}/> {isStarting ? 'Starting camera…' : 'Start camera'}</button>}
-          <button type="button" className="btn btn-outline" onClick={captureFrame} disabled={!isLive}><ScanFace size={17}/> Capture frame</button>
-        </div>
-        <div className="camera-footnote"><ShieldCheck size={14}/> Camera frames remain in this browser session. They are not sent to a server.</div>
+          <button type="button" className="btn btn-outline" onClick={captureFrame} disabled={!isLive || asl.busy}><ScanFace size={17}/> Capture frame</button>
+          {ASL_ENABLED && isLive && (asl.status === 'recording'
+            ? <button type="button" className="btn btn-primary" onClick={asl.finishRecording}><Check size={17}/> Done signing</button>
+            : <button type="button" className="btn btn-primary" onClick={() => asl.recognizeCamera(videoRef.current)} disabled={asl.busy}><Hand size={17}/> Record sign</button>)}
+        </div>}
+        <div className="camera-footnote"><ShieldCheck size={14}/> Video frames remain in this browser session. They are not sent to a server.</div>
       </section>
       <aside className="recognition-side">
         <div className="panel-card instruction-card"><div className="small-icon-bubble teal"><Hand size={19}/></div><h3>How to get a clear capture</h3><ul className="tip-list"><li><span>01</span> Face the camera with good lighting.</li><li><span>02</span> Keep both hands visible when needed.</li><li><span>03</span> Sign naturally and at your usual pace.</li></ul></div>
-        <div className="panel-card model-card"><div className="model-card-heading"><div className="small-icon-bubble lavender"><Sparkles size={18}/></div><span className="model-tag">DEMO BUILD</span></div><h3>Recognition engine</h3><p>The camera works, but the trained Cambodian Sign Language model has not yet been connected.</p><div className="model-progress-label"><span>Recognition model</span><strong>Not connected</strong></div><div className="model-progress-label"><span>Approved sign videos</span><strong>{mediaSummary.withSignVideo} of {mediaSummary.total}</strong></div><button type="button" className="text-action" onClick={runDemo}>Preview a sample result <ArrowRight size={15}/></button></div>
+        <div className="panel-card model-card"><div className="model-card-heading"><div className="small-icon-bubble lavender"><Sparkles size={18}/></div>{ASL_ENABLED ? <AslBadge/> : <span className="model-tag">DEMO BUILD</span>}</div><h3>Recognition engine</h3><p>{ASL_ENABLED ? 'Recognises single American Sign Language signs from a 2,000-word list and often gets them wrong. There is no Cambodian Sign Language model yet.' : 'The camera works, but the trained Cambodian Sign Language model has not yet been connected.'}</p>{ASL_ENABLED && <div className="model-progress-label"><span>ASL model</span><strong>On this device</strong></div>}<div className="model-progress-label"><span>{ASL_ENABLED ? 'Cambodian model' : 'Recognition model'}</span><strong>Not connected</strong></div><div className="model-progress-label"><span>Approved sign videos</span><strong>{mediaSummary.withSignVideo} of {mediaSummary.total}</strong></div><button type="button" className="text-action" onClick={runDemo}>Preview a sample result <ArrowRight size={15}/></button></div>
       </aside>
     </div>
+    {asl.status === 'done' && <AslResultCard result={asl.result} onClose={asl.cancel} notify={notify}/>}
     {showSample && <section className="result-card demo-result" aria-live="polite"><div className="result-topline"><div className="result-title"><span className="result-check"><Sparkles size={17}/></span><div><strong>Sample recognition result</strong><small>Simulated UI output · draft phrase content · not a live AI prediction</small></div></div><button type="button" className="icon-button" aria-label="Close sample result" onClick={closeSample}><X size={18}/></button></div><div className="result-message"><span className="result-label">KHMER MESSAGE</span><div className="khmer-large" lang="km">{demoPhrase.km}</div><div className="result-english">{demoPhrase.en}</div></div><div className="result-meta"><span><Activity size={14}/> Confidence: not available in this demo</span><span><Info size={14}/> Illustrative only</span></div><div className="result-actions"><button type="button" className="btn btn-primary" onClick={playSampleAudio}><Volume2 size={16}/> Play Khmer audio</button><button type="button" className="btn btn-outline" onClick={copySampleText}><Subtitles size={16}/> Copy Khmer text</button></div></section>}
-    <div className="prototype-disclaimer"><Info size={16}/><p><strong>Prototype transparency:</strong> Camera preview and frame capture are functional. Any sample phrase result shown above is simulated until a trained, signer-tested KSL recognition model is integrated. No model confidence score is shown.</p></div>
+    <div className="prototype-disclaimer"><Info size={16}/><p><strong>Prototype transparency:</strong> {ASL_ENABLED ? 'ASL PoC results come from a real model trained on American Sign Language videos, not Cambodian Sign Language. The sample phrase result is still simulated. Do not use either for medical, legal or emergency communication.' : 'Camera preview and frame capture are functional. Any sample phrase result shown above is simulated until a trained, signer-tested KSL recognition model is integrated. No model confidence score is shown.'}</p></div>
   </>;
 }
 
@@ -645,7 +704,7 @@ function SettingsPage({ online, largeText, setLargeText, highContrast, setHighCo
         <div className="device-row"><div><strong>Phrase catalogue</strong><span>Draft data · {mediaSummary.reviewed} of {mediaSummary.total} phrases community reviewed · {PHRASE_DATA_VERSION}</span></div><span className="device-value">Draft</span></div>
         <div className="device-row"><div><strong>Camera permission</strong><span>Used only when you open Sign to Khmer</span></div><button type="button" className="text-action compact" onClick={checkCamera}>Check access <ArrowRight size={14}/></button></div>
         {cameraReady !== 'Not checked' && <div className="device-feedback"><Info size={14}/>{cameraReady}</div>}
-        <div className="privacy-explainer"><LockKeyhole size={16}/><p>This prototype does not send camera frames to a remote service. The AI model and approved media assets still need to be packaged locally before full offline use is available.</p></div>
+        <div className="privacy-explainer"><LockKeyhole size={16}/><p>This prototype does not send camera frames to a remote service. Full offline use is not available yet: approved media is missing, and the ASL PoC must be opened and used online before it can work offline.</p></div>
       </section>
       <section className="panel-card settings-card"><div className="settings-section-heading"><div className="settings-section-icon lavender-bg"><RefreshCw size={19}/></div><div><h3>App updates</h3><p>Check the installed app shell for updates while online.</p></div></div><div className="update-row"><div><strong>SignBridge prototype</strong><span>Version 0.1.0 · Early access</span></div><button type="button" className="btn btn-outline" onClick={refreshApp}><RefreshCw size={15}/> Check updates</button></div></section>
     </div>

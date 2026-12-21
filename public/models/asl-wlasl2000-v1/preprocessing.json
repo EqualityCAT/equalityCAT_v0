@@ -1,0 +1,26 @@
+{
+  "version": "asl-wlasl2000-v1",
+  "arch": "SignNet",
+  "max_frames": 64,
+  "n_points": 65,
+  "feat_dim": 431,
+  "steps": [
+    "sample_frames",
+    "detect",
+    "x*=w/h",
+    "float16",
+    "fix_hands",
+    "featurize"
+  ],
+  "frame_step_ms": 33,
+  "mediapipe": {
+    "version": "1.2.3",
+    "num_hands": 2,
+    "hand_confidence": 0.3,
+    "num_poses": 1,
+    "pose_confidence": 0.5,
+    "hand_sha256": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+    "pose_sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a"
+  },
+  "model_sha256": "1b999fc195b518245e645c445aa93e7b939b373d850249f7c4b463d8e95104a6"
+}

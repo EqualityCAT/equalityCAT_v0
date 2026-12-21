@@ -186,3 +186,17 @@ button.mobile-backdrop { border: 0; padding: 0; cursor: pointer; }
 .sign-video-frame .video-asset-status { margin: 0; padding: 8px 10px; background: #f7faf9; }
 .status-led.ready { background: #22b887; box-shadow: 0 0 0 3px rgba(34,184,135,.12); }
 .high-contrast .review-badge.draft { color: #71470a; background: #ffe8bd; }
+
+/* ASL proof of concept */
+.asl-source { padding-top: 12px; }
+.asl-source button { min-height: 36px; padding: 8px 14px; font-size: 10px; }
+.camera-video.upload-preview { transform: none; object-fit: contain; }
+.asl-result-tools { display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+.asl-alternatives { margin: 12px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px; }
+.asl-alternatives li { display: flex; align-items: center; gap: 8px; border: 1px solid #e9f0ef; border-radius: 9px; padding: 6px 6px 6px 12px; color: #29444d; font-size: 11px; font-weight: 700; }
+.asl-alternatives li span { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.asl-alternatives small { color: #5f757b; font-size: 10px; }
+.asl-status { display: flex; align-items: center; gap: 8px; margin: 0 16px 12px; color: #3f5b63; font-size: 10px; font-weight: 700; }
+.asl-status progress { flex: 1; min-width: 60px; accent-color: #0f8177; }
+.high-contrast .asl-alternatives li { border-color: #49646c; color: #0d252c; }
+.high-contrast .asl-alternatives small, .high-contrast .asl-status { color: #0d252c; }

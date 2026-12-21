@@ -2,3 +2,10 @@ node_modules/
 dist/
 .DS_Store
 *.log
+
+# Training checkpoints and re-downloadable runtime assets
+ml/checkpoints/
+__pycache__/
+public/mediapipe/
+# WLASL videos: academic, non-commercial use only, never published
+ml/demo_clips/

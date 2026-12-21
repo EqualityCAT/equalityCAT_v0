@@ -45,7 +45,7 @@ While KSL/CSL data is unavailable, the team is building an American Sign Languag
 
 ## 3. Current repository facts
 
-This is a small React + Vite JavaScript prototype. There is currently no backend, no database server, no trained recognition model, and no validated signer dataset in this repository.
+This is a small React + Vite JavaScript prototype. There is currently no backend, no database server, no trained KSL recognition model, and no validated signer dataset in this repository. An ASL proof-of-concept model is included (section 2a).
 
 ### Implemented in the current source
 
@@ -63,11 +63,10 @@ This is a small React + Vite JavaScript prototype. There is currently no backend
 - Online/offline connectivity indicator and phrase-media readiness reporting.
 - A basic hand-written service worker that caches the app shell, local docs, and same-origin GET resources after they are requested.
 - A React error boundary in `src/main.jsx`.
+- ASL PoC on the Sign page: uploaded or recorded clip → MediaPipe landmarks → SignNet (ONNX, in the browser) → top-5 English glosses → device voice. No rejection policy yet. Code: `src/hooks/useAslRecognition.js`, `src/services/{landmark,sequence,recognizer,tts}Service.js`, `src/utils/featurize.js`.
 
 ### Not implemented / must not be claimed as completed
 
-- MediaPipe integration in the application.
-- Temporal frame/landmark sequence capture.
 - A trained TCN, GRU, LSTM, or other KSL recognition model.
 - Signer-independent model evaluation.
 - Confidence calibration or unknown-sign rejection backed by a trained model.

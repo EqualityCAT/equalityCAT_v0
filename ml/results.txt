@@ -1,0 +1,3 @@
+ISLR pretrain: best val top-1 0.644 (2 unseen signers)
+ISLR pretrain: best val top-1 0.649 (2 unseen signers)
+WLASL2000 TEST top-1 0.493 | top-5 0.794 (2878 clips)

@@ -1,6 +1,6 @@
 # ASL Proof-of-Concept Roadmap — equalityCAT_v0 (SignBridge Cambodia)
 
-> **Status:** Phase 0 done (2026-12-19). Nothing from Phase 1 onward is implemented yet.
+> **Status:** Phase 0 done (2026-12-19). MVP done (2026-12-21): the core of Phases 2-4. Ticked boxes are done; the rest are open.
 > **Audience:** Claude Code (and the team). Read `AGENTS.md` first; this roadmap works *within* its rules, and Phase 0 proposes the few amendments it needs.
 > **One-line goal:** a browser app that does **ASL sign → English text → voice** and **English text → ASL sign animation** (sign.mt-style dictionary pipeline), as a clearly labelled **ASL proof of concept** while Cambodian Sign Language (KSL) data is unavailable.
 
@@ -67,6 +67,7 @@ Reference: Moryossef, *sign.mt: Real-Time Multilingual Sign Language Translation
 | 44–64 | Hand slot "Right" |
 
 Rules (identical in Python and JS):
+- Sample frames **before** detection, round landmarks to float16, then run `fix_hands` (each hand goes to the nearest pose wrist) before `featurize` (ADR-009, ADR-010).
 - Feed **un-mirrored** frames to MediaPipe. Mirror only the on-screen preview with CSS. Otherwise handedness flips.
 - If both detected hands get the same label, the second goes into the other slot.
 - `x *= width / height` after detection.
@@ -114,35 +115,35 @@ Each phase ends with: `npm test` + `npm run build` passing, a manual check, docs
 
 ### Phase 1 — Light refactor so features have homes (no visual change)
 - [ ] Move screen components out of `src/App.jsx` into `src/pages/*.jsx` **only as far as needed** (SignToKhmer, KhmerToSign, Settings). Keep the same markup and classes.
-- [ ] Add `src/config/features.js`: `{ track: 'asl-poc' | 'ksl-draft', backend: false }`, plus an "ASL PoC" badge component.
-- [ ] Add a minimal test setup for the new pure modules (keep `node --test`; add files to the `test` script).
+- [x] Add `src/config/features.js`: `{ track: 'asl-poc' | 'ksl-draft', backend: false }`, plus an "ASL PoC" badge component.
+- [x] Add a minimal test setup for the new pure modules (keep `node --test`; add files to the `test` script).
 
 **Done when:** the app looks and behaves identically, and tests and build pass.
 
 ### Phase 2 — Colab side: export the recognizer (notebook work)
 Add a **"6 · Export for the browser"** section to `ml/WLASL2000_MediaPipe_Transformer.ipynb` (copy the notebook into the repo under `ml/`):
-- [ ] `torch.onnx.export` (opset 17, dynamic axis on T) → verify with `onnxruntime` in Python (max abs diff vs PyTorch < 1e-3).
-- [ ] Write `labels.json`, `preprocessing.json`.
+- [x] (local script `ml/export_browser_bundle.py`, opset 18) `torch.onnx.export` (opset 17, dynamic axis on T) → verify with `onnxruntime` in Python (max abs diff vs PyTorch < 1e-3).
+- [x] Write `labels.json`, `preprocessing.json`.
 - [ ] Choose a rejection threshold **on the validation split only** (e.g. the top-1 probability that keeps ~80 % of val clips) → `policy.json` with val numbers.
-- [ ] Write `parity_fixtures.json`: 3 real test clips (raw landmarks, features, logits).
-- [ ] Write `MODEL_CARD.md` with **measured** test top-1 and top-5 and their conditions. WLASL splits are not strictly signer-independent, so say so.
+- [x] Write `parity_fixtures.json`: 3 real test clips (raw landmarks, features, logits).
+- [x] Write `MODEL_CARD.md` with **measured** test top-1 and top-5 and their conditions. WLASL splits are not strictly signer-independent, so say so.
 - [ ] Zip everything to Drive for download into `public/models/asl-wlasl2000-v1/`.
 
 **Done when:** the bundle exists and the Python ONNX check passes. *(Aj runs this in Colab; Claude Code writes the cells.)*
 
 ### Phase 3 — Sign → text in the browser
-- [ ] `public/mediapipe/<version>/`: self-host the `tasks-vision` wasm files and both `.task` models (no CDN, per AGENTS.md §7). Add a script `scripts/fetch-mediapipe-assets.mjs` that downloads them at build or setup time.
-- [ ] `src/services/landmarkService.js`: create landmarkers, `detectFrame(videoEl, ts)` → `Float32Array(65*3)` following §3.1 exactly.
-- [ ] `src/services/sequenceService.js`: record from the camera (start/stop button; optional auto-stop when hands are absent for ~0.7 s) **or from an uploaded video file** (Aj has no webcam). Uniform sample to 64 frames.
-- [ ] `src/utils/featurize.js`: port of §3.2. **Parity test** in `tests/featurize.test.js` against `parity_fixtures.json` (max abs diff < 1e-4).
-- [ ] `src/services/recognizerService.js`: `load()`, `predict(sequence)` → `{ top5: [{gloss, prob}], accepted, modelVersion }`, using `onnxruntime-web` (wasm, self-hosted wasm files). Parity test on fixture logits where Node can run ORT.
+- [x] `public/mediapipe/<version>/`: self-host the `tasks-vision` wasm files and both `.task` models (no CDN, per AGENTS.md §7). Add a script `scripts/fetch-mediapipe-assets.mjs` that downloads them at build or setup time.
+- [x] `src/services/landmarkService.js`: create landmarkers, `detectFrame(videoEl, ts)` → `Float32Array(65*3)` following §3.1 exactly.
+- [x] (no auto-stop on missing hands) `src/services/sequenceService.js`: record from the camera (start/stop button; optional auto-stop when hands are absent for ~0.7 s) **or from an uploaded video file** (Aj has no webcam). Uniform sample to 64 frames.
+- [x] `src/utils/featurize.js`: port of §3.2. **Parity test** in `tests/featurize.test.js` against `parity_fixtures.json` (max abs diff < 1e-4).
+- [x] (`accepted` is null until `policy.json` exists) `src/services/recognizerService.js`: `load()`, `predict(sequence)` → `{ top5: [{gloss, prob}], accepted, modelVersion }`, using `onnxruntime-web` (wasm, self-hosted wasm files). Parity test on fixture logits where Node can run ORT.
 - [ ] UI on the Sign page: Camera | Upload video tabs, record state, landmark overlay toggle, results list (top-5), "Not sure, try again" when rejected, model-loading and error states. Remove the simulated result **only** when the real one works; keep the demo explicitly labelled until then.
 - [ ] Optional **demo vocabulary filter**: restrict the softmax to a chosen word list (e.g. 50 words), labelled as such. This makes demos far more reliable than open 2,000-way recognition.
 
 **Done when:** an uploaded WLASL test video gives the same top-5 in the browser as in Colab, and camera tracks stop on leave or unmount.
 
 ### Phase 4 — Text → voice
-- [ ] `src/services/ttsService.js`: `listVoices()`, `speak(text, {lang, rate})`, `stop()`. Handles the async `voiceschanged` event and the no-voices case.
+- [x] `src/services/ttsService.js`: `listVoices()`, `speak(text, {lang, rate})`, `stop()`. Handles the async `voiceschanged` event and the no-voices case.
 - [ ] Speak buttons on recognized results, the text-to-sign input, and phrase cards. Settings: voice, rate, auto-speak recognized words (off by default).
 - [ ] Copy: "Uses your device's voice. Offline availability depends on your device." Detect and show whether a Khmer (`km-KH`) voice exists.
 
