@@ -1,0 +1,12008 @@
+{
+ "version": "asl-wlasl2000-v2-km-draft-1",
+ "source_labels": "labels.json",
+ "status": "draft, unreviewed machine-assisted translation",
+ "note": "Khmer meaning of each English ASL gloss (ASL PoC). Not Cambodian Sign Language. Needs review by a fluent Khmer speaker. gloss values are copied unchanged from labels.json; id = class index.",
+ "labels": [
+  {
+   "id": 0,
+   "gloss": "book",
+   "km": "សៀវភៅ",
+   "note": null
+  },
+  {
+   "id": 1,
+   "gloss": "drink",
+   "km": "ផឹក",
+   "note": "Verb \"to drink\". The noun \"a drink\" is ភេសជ្ជៈ."
+  },
+  {
+   "id": 2,
+   "gloss": "computer",
+   "km": "កុំព្យូទ័រ",
+   "note": null
+  },
+  {
+   "id": 3,
+   "gloss": "before",
+   "km": "មុន / ពីមុន",
+   "note": "Earlier in time. Not \"in front of\" (នៅមុខ)."
+  },
+  {
+   "id": 4,
+   "gloss": "chair",
+   "km": "កៅអី",
+   "note": null
+  },
+  {
+   "id": 5,
+   "gloss": "go",
+   "km": "ទៅ",
+   "note": null
+  },
+  {
+   "id": 6,
+   "gloss": "clothes",
+   "km": "ខោអាវ",
+   "note": "Formal: សម្លៀកបំពាក់."
+  },
+  {
+   "id": 7,
+   "gloss": "who",
+   "km": "នរណា",
+   "note": "Also អ្នកណា in speech."
+  },
+  {
+   "id": 8,
+   "gloss": "candy",
+   "km": "ស្ករគ្រាប់",
+   "note": null
+  },
+  {
+   "id": 9,
+   "gloss": "cousin",
+   "km": "បងប្អូនជីដូនមួយ",
+   "note": "Khmer usually says older (បង) or younger (ប្អូន); the gloss does not."
+  },
+  {
+   "id": 10,
+   "gloss": "deaf",
+   "km": "ថ្លង់",
+   "note": "Check the preferred term with the Deaf community (e.g. មនុស្សថ្លង់)."
+  },
+  {
+   "id": 11,
+   "gloss": "fine",
+   "km": "សុខសប្បាយ / មិនអីទេ",
+   "note": "\"I'm fine / OK\". Not a penalty (ពិន័យ)."
+  },
+  {
+   "id": 12,
+   "gloss": "help",
+   "km": "ជួយ",
+   "note": null
+  },
+  {
+   "id": 13,
+   "gloss": "no",
+   "km": "ទេ",
+   "note": null
+  },
+  {
+   "id": 14,
+   "gloss": "thin",
+   "km": "ស្គម",
+   "note": "For a person. A thin object is ស្តើង."
+  },
+  {
+   "id": 15,
+   "gloss": "walk",
+   "km": "ដើរ",
+   "note": null
+  },
+  {
+   "id": 16,
+   "gloss": "year",
+   "km": "ឆ្នាំ",
+   "note": null
+  },
+  {
+   "id": 17,
+   "gloss": "yes",
+   "km": "បាទ / ចាស",
+   "note": "បាទ is said by men, ចាស by women."
+  },
+  {
+   "id": 18,
+   "gloss": "all",
+   "km": "ទាំងអស់",
+   "note": null
+  },
+  {
+   "id": 19,
+   "gloss": "black",
+   "km": "ខ្មៅ",
+   "note": null
+  },
+  {
+   "id": 20,
+   "gloss": "cool",
+   "km": "ត្រជាក់",
+   "note": "Temperature. Slang \"cool/great\" is ឡូយ. Not sure which meaning the sign has."
+  },
+  {
+   "id": 21,
+   "gloss": "finish",
+   "km": "ចប់ / រួចហើយ",
+   "note": "Also used in ASL to mark a completed action (\"already\")."
+  },
+  {
+   "id": 22,
+   "gloss": "hot",
+   "km": "ក្តៅ",
+   "note": "Temperature. Spicy is ហឹរ."
+  },
+  {
+   "id": 23,
+   "gloss": "like",
+   "km": "ចូលចិត្ត",
+   "note": "Verb \"to like\". \"Similar to\" is ដូច."
+  },
+  {
+   "id": 24,
+   "gloss": "many",
+   "km": "ច្រើន",
+   "note": null
+  },
+  {
+   "id": 25,
+   "gloss": "mother",
+   "km": "ម្តាយ",
+   "note": "Everyday: ម៉ាក់."
+  },
+  {
+   "id": 26,
+   "gloss": "now",
+   "km": "ឥឡូវ",
+   "note": null
+  },
+  {
+   "id": 27,
+   "gloss": "orange",
+   "km": "ពណ៌ទឹកក្រូច",
+   "note": "Colour. The fruit is ក្រូច; ASL uses one sign for both."
+  },
+  {
+   "id": 28,
+   "gloss": "table",
+   "km": "តុ",
+   "note": null
+  },
+  {
+   "id": 29,
+   "gloss": "thanksgiving",
+   "km": "បុណ្យអរព្រះគុណ",
+   "note": "US holiday; no Khmer equivalent."
+  },
+  {
+   "id": 30,
+   "gloss": "what",
+   "km": "អ្វី",
+   "note": "Spoken: អី."
+  },
+  {
+   "id": 31,
+   "gloss": "woman",
+   "km": "ស្ត្រី",
+   "note": "Everyday: មនុស្សស្រី."
+  },
+  {
+   "id": 32,
+   "gloss": "bed",
+   "km": "គ្រែ",
+   "note": null
+  },
+  {
+   "id": 33,
+   "gloss": "blue",
+   "km": "ពណ៌ខៀវ",
+   "note": null
+  },
+  {
+   "id": 34,
+   "gloss": "bowling",
+   "km": "ប៊ូលីង",
+   "note": null
+  },
+  {
+   "id": 35,
+   "gloss": "can",
+   "km": "អាច",
+   "note": "\"Be able to\". A tin can is កំប៉ុង."
+  },
+  {
+   "id": 36,
+   "gloss": "dog",
+   "km": "ឆ្កែ",
+   "note": null
+  },
+  {
+   "id": 37,
+   "gloss": "family",
+   "km": "គ្រួសារ",
+   "note": null
+  },
+  {
+   "id": 38,
+   "gloss": "fish",
+   "km": "ត្រី",
+   "note": null
+  },
+  {
+   "id": 39,
+   "gloss": "graduate",
+   "km": "បញ្ចប់ការសិក្សា",
+   "note": null
+  },
+  {
+   "id": 40,
+   "gloss": "hat",
+   "km": "មួក",
+   "note": null
+  },
+  {
+   "id": 41,
+   "gloss": "hearing",
+   "km": "មនុស្សស្តាប់ឮ",
+   "note": "A hearing (non-deaf) person. Not a court hearing."
+  },
+  {
+   "id": 42,
+   "gloss": "kiss",
+   "km": "ថើប",
+   "note": null
+  },
+  {
+   "id": 43,
+   "gloss": "language",
+   "km": "ភាសា",
+   "note": null
+  },
+  {
+   "id": 44,
+   "gloss": "later",
+   "km": "ពេលក្រោយ",
+   "note": null
+  },
+  {
+   "id": 45,
+   "gloss": "man",
+   "km": "បុរស",
+   "note": "Everyday: មនុស្សប្រុស."
+  },
+  {
+   "id": 46,
+   "gloss": "shirt",
+   "km": "អាវ",
+   "note": null
+  },
+  {
+   "id": 47,
+   "gloss": "study",
+   "km": "រៀន",
+   "note": "Formal: សិក្សា."
+  },
+  {
+   "id": 48,
+   "gloss": "tall",
+   "km": "ខ្ពស់",
+   "note": null
+  },
+  {
+   "id": 49,
+   "gloss": "white",
+   "km": "ពណ៌ស",
+   "note": null
+  },
+  {
+   "id": 50,
+   "gloss": "wrong",
+   "km": "ខុស",
+   "note": null
+  },
+  {
+   "id": 51,
+   "gloss": "accident",
+   "km": "គ្រោះថ្នាក់",
+   "note": null
+  },
+  {
+   "id": 52,
+   "gloss": "apple",
+   "km": "ផ្លែប៉ោម",
+   "note": null
+  },
+  {
+   "id": 53,
+   "gloss": "bird",
+   "km": "សត្វស្លាប",
+   "note": null
+  },
+  {
+   "id": 54,
+   "gloss": "change",
+   "km": "ផ្លាស់ប្តូរ",
+   "note": "To change. Not coins (លុយអាប់)."
+  },
+  {
+   "id": 55,
+   "gloss": "color",
+   "km": "ពណ៌",
+   "note": null
+  },
+  {
+   "id": 56,
+   "gloss": "corn",
+   "km": "ពោត",
+   "note": null
+  },
+  {
+   "id": 57,
+   "gloss": "cow",
+   "km": "គោ",
+   "note": null
+  },
+  {
+   "id": 58,
+   "gloss": "dance",
+   "km": "រាំ",
+   "note": null
+  },
+  {
+   "id": 59,
+   "gloss": "dark",
+   "km": "ងងឹត",
+   "note": "No light. A dark colour is ចាស់."
+  },
+  {
+   "id": 60,
+   "gloss": "doctor",
+   "km": "គ្រូពេទ្យ",
+   "note": null
+  },
+  {
+   "id": 61,
+   "gloss": "eat",
+   "km": "ញ៉ាំ",
+   "note": null
+  },
+  {
+   "id": 62,
+   "gloss": "enjoy",
+   "km": "រីករាយ",
+   "note": null
+  },
+  {
+   "id": 63,
+   "gloss": "forget",
+   "km": "ភ្លេច",
+   "note": null
+  },
+  {
+   "id": 64,
+   "gloss": "give",
+   "km": "ឲ្យ",
+   "note": null
+  },
+  {
+   "id": 65,
+   "gloss": "last",
+   "km": "ចុងក្រោយ",
+   "note": "Ambiguous: also \"previous\" (មុន) or \"to last\" (នៅបាន)."
+  },
+  {
+   "id": 66,
+   "gloss": "meet",
+   "km": "ជួប",
+   "note": null
+  },
+  {
+   "id": 67,
+   "gloss": "pink",
+   "km": "ពណ៌ផ្កាឈូក",
+   "note": null
+  },
+  {
+   "id": 68,
+   "gloss": "pizza",
+   "km": "ភីហ្សា",
+   "note": null
+  },
+  {
+   "id": 69,
+   "gloss": "play",
+   "km": "លេង",
+   "note": "A theatre play is ល្ខោន."
+  },
+  {
+   "id": 70,
+   "gloss": "school",
+   "km": "សាលារៀន",
+   "note": null
+  },
+  {
+   "id": 71,
+   "gloss": "secretary",
+   "km": "លេខា",
+   "note": null
+  },
+  {
+   "id": 72,
+   "gloss": "short",
+   "km": "ខ្លី",
+   "note": "Length. A short person is ទាប."
+  },
+  {
+   "id": 73,
+   "gloss": "time",
+   "km": "ពេលវេលា",
+   "note": "Clock time (\"what time\") is ម៉ោង."
+  },
+  {
+   "id": 74,
+   "gloss": "want",
+   "km": "ចង់",
+   "note": null
+  },
+  {
+   "id": 75,
+   "gloss": "work",
+   "km": "ធ្វើការ",
+   "note": null
+  },
+  {
+   "id": 76,
+   "gloss": "africa",
+   "km": "អាហ្វ្រិក",
+   "note": null
+  },
+  {
+   "id": 77,
+   "gloss": "basketball",
+   "km": "បាល់បោះ",
+   "note": null
+  },
+  {
+   "id": 78,
+   "gloss": "birthday",
+   "km": "ថ្ងៃកំណើត",
+   "note": null
+  },
+  {
+   "id": 79,
+   "gloss": "brown",
+   "km": "ពណ៌ត្នោត",
+   "note": null
+  },
+  {
+   "id": 80,
+   "gloss": "but",
+   "km": "ប៉ុន្តែ",
+   "note": null
+  },
+  {
+   "id": 81,
+   "gloss": "cheat",
+   "km": "បោក",
+   "note": "Ambiguous: exam cheating is លួចចម្លង; cheating on a partner is ក្បត់."
+  },
+  {
+   "id": 82,
+   "gloss": "city",
+   "km": "ទីក្រុង",
+   "note": null
+  },
+  {
+   "id": 83,
+   "gloss": "cook",
+   "km": "ធ្វើម្ហូប",
+   "note": "Verb. A cook (person) is ចុងភៅ."
+  },
+  {
+   "id": 84,
+   "gloss": "decide",
+   "km": "សម្រេចចិត្ត",
+   "note": null
+  },
+  {
+   "id": 85,
+   "gloss": "full",
+   "km": "ពេញ",
+   "note": "Full from eating is ឆ្អែត."
+  },
+  {
+   "id": 86,
+   "gloss": "how",
+   "km": "យ៉ាងម៉េច",
+   "note": "Formal: យ៉ាងដូចម្តេច."
+  },
+  {
+   "id": 87,
+   "gloss": "jacket",
+   "km": "អាវក្រៅ",
+   "note": null
+  },
+  {
+   "id": 88,
+   "gloss": "letter",
+   "km": "សំបុត្រ",
+   "note": "Mail. An alphabet letter is អក្សរ."
+  },
+  {
+   "id": 89,
+   "gloss": "medicine",
+   "km": "ថ្នាំ",
+   "note": null
+  },
+  {
+   "id": 90,
+   "gloss": "need",
+   "km": "ត្រូវការ",
+   "note": null
+  },
+  {
+   "id": 91,
+   "gloss": "paint",
+   "km": "លាបថ្នាំ",
+   "note": "Painting walls. Painting a picture is គូររូប."
+  },
+  {
+   "id": 92,
+   "gloss": "paper",
+   "km": "ក្រដាស",
+   "note": null
+  },
+  {
+   "id": 93,
+   "gloss": "pull",
+   "km": "ទាញ",
+   "note": null
+  },
+  {
+   "id": 94,
+   "gloss": "purple",
+   "km": "ពណ៌ស្វាយ",
+   "note": null
+  },
+  {
+   "id": 95,
+   "gloss": "right",
+   "km": "ស្តាំ",
+   "note": "Ambiguous: also \"correct\" (ត្រូវ) or \"a right\" (សិទ្ធិ)."
+  },
+  {
+   "id": 96,
+   "gloss": "same",
+   "km": "ដូចគ្នា",
+   "note": null
+  },
+  {
+   "id": 97,
+   "gloss": "son",
+   "km": "កូនប្រុស",
+   "note": null
+  },
+  {
+   "id": 98,
+   "gloss": "tell",
+   "km": "ប្រាប់",
+   "note": null
+  },
+  {
+   "id": 99,
+   "gloss": "thursday",
+   "km": "ថ្ងៃព្រហស្បតិ៍",
+   "note": null
+  },
+  {
+   "id": 100,
+   "gloss": "visit",
+   "km": "ទៅលេង",
+   "note": "Formal: ទស្សនា."
+  },
+  {
+   "id": 101,
+   "gloss": "wait",
+   "km": "ចាំ",
+   "note": "Formal: រង់ចាំ."
+  },
+  {
+   "id": 102,
+   "gloss": "water",
+   "km": "ទឹក",
+   "note": null
+  },
+  {
+   "id": 103,
+   "gloss": "wife",
+   "km": "ប្រពន្ធ",
+   "note": "Polite: ភរិយា."
+  },
+  {
+   "id": 104,
+   "gloss": "yellow",
+   "km": "ពណ៌លឿង",
+   "note": null
+  },
+  {
+   "id": 105,
+   "gloss": "backpack",
+   "km": "កាបូបស្ពាយ",
+   "note": null
+  },
+  {
+   "id": 106,
+   "gloss": "bar",
+   "km": "បារ",
+   "note": "Drinking place. Not sure; could also be a metal bar."
+  },
+  {
+   "id": 107,
+   "gloss": "brother",
+   "km": "បងប្រុស / ប្អូនប្រុស",
+   "note": "Khmer says older (បង) or younger (ប្អូន); the gloss does not."
+  },
+  {
+   "id": 108,
+   "gloss": "cat",
+   "km": "ឆ្មា",
+   "note": null
+  },
+  {
+   "id": 109,
+   "gloss": "check",
+   "km": "ពិនិត្យ",
+   "note": "Ambiguous: also a bank cheque, a bill (វិក្កយបត្រ) or a tick mark."
+  },
+  {
+   "id": 110,
+   "gloss": "class",
+   "km": "ថ្នាក់រៀន",
+   "note": null
+  },
+  {
+   "id": 111,
+   "gloss": "cry",
+   "km": "យំ",
+   "note": null
+  },
+  {
+   "id": 112,
+   "gloss": "different",
+   "km": "ខុសគ្នា",
+   "note": null
+  },
+  {
+   "id": 113,
+   "gloss": "door",
+   "km": "ទ្វារ",
+   "note": null
+  },
+  {
+   "id": 114,
+   "gloss": "green",
+   "km": "ពណ៌បៃតង",
+   "note": null
+  },
+  {
+   "id": 115,
+   "gloss": "hair",
+   "km": "សក់",
+   "note": null
+  },
+  {
+   "id": 116,
+   "gloss": "have",
+   "km": "មាន",
+   "note": null
+  },
+  {
+   "id": 117,
+   "gloss": "headache",
+   "km": "ឈឺក្បាល",
+   "note": null
+  },
+  {
+   "id": 118,
+   "gloss": "inform",
+   "km": "ជូនដំណឹង",
+   "note": null
+  },
+  {
+   "id": 119,
+   "gloss": "knife",
+   "km": "កាំបិត",
+   "note": null
+  },
+  {
+   "id": 120,
+   "gloss": "laugh",
+   "km": "សើច",
+   "note": null
+  },
+  {
+   "id": 121,
+   "gloss": "learn",
+   "km": "រៀន",
+   "note": null
+  },
+  {
+   "id": 122,
+   "gloss": "movie",
+   "km": "កុន",
+   "note": "Formal: ភាពយន្ត."
+  },
+  {
+   "id": 123,
+   "gloss": "rabbit",
+   "km": "ទន្សាយ",
+   "note": null
+  },
+  {
+   "id": 124,
+   "gloss": "read",
+   "km": "អាន",
+   "note": null
+  },
+  {
+   "id": 125,
+   "gloss": "red",
+   "km": "ពណ៌ក្រហម",
+   "note": null
+  },
+  {
+   "id": 126,
+   "gloss": "room",
+   "km": "បន្ទប់",
+   "note": null
+  },
+  {
+   "id": 127,
+   "gloss": "run",
+   "km": "រត់",
+   "note": null
+  },
+  {
+   "id": 128,
+   "gloss": "show",
+   "km": "បង្ហាញ",
+   "note": "To show. A show (performance) is ការសម្តែង."
+  },
+  {
+   "id": 129,
+   "gloss": "sick",
+   "km": "ឈឺ",
+   "note": null
+  },
+  {
+   "id": 130,
+   "gloss": "snow",
+   "km": "ព្រិល",
+   "note": null
+  },
+  {
+   "id": 131,
+   "gloss": "take",
+   "km": "យក",
+   "note": null
+  },
+  {
+   "id": 132,
+   "gloss": "tea",
+   "km": "តែ",
+   "note": null
+  },
+  {
+   "id": 133,
+   "gloss": "teacher",
+   "km": "គ្រូ",
+   "note": null
+  },
+  {
+   "id": 134,
+   "gloss": "week",
+   "km": "សប្តាហ៍",
+   "note": "Everyday: អាទិត្យ."
+  },
+  {
+   "id": 135,
+   "gloss": "why",
+   "km": "ហេតុអ្វី",
+   "note": "Spoken: ម៉េចក៏."
+  },
+  {
+   "id": 136,
+   "gloss": "with",
+   "km": "ជាមួយ",
+   "note": null
+  },
+  {
+   "id": 137,
+   "gloss": "write",
+   "km": "សរសេរ",
+   "note": null
+  },
+  {
+   "id": 138,
+   "gloss": "yesterday",
+   "km": "ម្សិលមិញ",
+   "note": null
+  },
+  {
+   "id": 139,
+   "gloss": "again",
+   "km": "ម្តងទៀត",
+   "note": null
+  },
+  {
+   "id": 140,
+   "gloss": "bad",
+   "km": "អាក្រក់",
+   "note": "Also មិនល្អ."
+  },
+  {
+   "id": 141,
+   "gloss": "ball",
+   "km": "បាល់",
+   "note": null
+  },
+  {
+   "id": 142,
+   "gloss": "bathroom",
+   "km": "បន្ទប់ទឹក",
+   "note": null
+  },
+  {
+   "id": 143,
+   "gloss": "blanket",
+   "km": "ភួយ",
+   "note": null
+  },
+  {
+   "id": 144,
+   "gloss": "buy",
+   "km": "ទិញ",
+   "note": null
+  },
+  {
+   "id": 145,
+   "gloss": "call",
+   "km": "ហៅ",
+   "note": "Phone call: តេ."
+  },
+  {
+   "id": 146,
+   "gloss": "coffee",
+   "km": "កាហ្វេ",
+   "note": null
+  },
+  {
+   "id": 147,
+   "gloss": "cold",
+   "km": "ត្រជាក់",
+   "note": "Ambiguous: the illness is ផ្តាសាយ."
+  },
+  {
+   "id": 148,
+   "gloss": "college",
+   "km": "មហាវិទ្យាល័យ",
+   "note": null
+  },
+  {
+   "id": 149,
+   "gloss": "copy",
+   "km": "ចម្លង",
+   "note": null
+  },
+  {
+   "id": 150,
+   "gloss": "cute",
+   "km": "គួរឲ្យស្រឡាញ់",
+   "note": null
+  },
+  {
+   "id": 151,
+   "gloss": "daughter",
+   "km": "កូនស្រី",
+   "note": null
+  },
+  {
+   "id": 152,
+   "gloss": "example",
+   "km": "ឧទាហរណ៍",
+   "note": null
+  },
+  {
+   "id": 153,
+   "gloss": "far",
+   "km": "ឆ្ងាយ",
+   "note": null
+  },
+  {
+   "id": 154,
+   "gloss": "first",
+   "km": "ទីមួយ",
+   "note": "Also \"at first\" (ដំបូង)."
+  },
+  {
+   "id": 155,
+   "gloss": "friend",
+   "km": "មិត្តភក្តិ",
+   "note": null
+  },
+  {
+   "id": 156,
+   "gloss": "good",
+   "km": "ល្អ",
+   "note": null
+  },
+  {
+   "id": 157,
+   "gloss": "happy",
+   "km": "សប្បាយចិត្ត",
+   "note": null
+  },
+  {
+   "id": 158,
+   "gloss": "home",
+   "km": "ផ្ទះ",
+   "note": null
+  },
+  {
+   "id": 159,
+   "gloss": "know",
+   "km": "ដឹង",
+   "note": "Knowing a person is ស្គាល់."
+  },
+  {
+   "id": 160,
+   "gloss": "late",
+   "km": "យឺត",
+   "note": null
+  },
+  {
+   "id": 161,
+   "gloss": "leave",
+   "km": "ចាកចេញ",
+   "note": "Also \"leave something\" (ទុក)."
+  },
+  {
+   "id": 162,
+   "gloss": "list",
+   "km": "បញ្ជី",
+   "note": null
+  },
+  {
+   "id": 163,
+   "gloss": "lose",
+   "km": "បាត់",
+   "note": "Ambiguous: losing a game is ចាញ់."
+  },
+  {
+   "id": 164,
+   "gloss": "name",
+   "km": "ឈ្មោះ",
+   "note": null
+  },
+  {
+   "id": 165,
+   "gloss": "old",
+   "km": "ចាស់",
+   "note": "\"How old\" (age) is អាយុ."
+  },
+  {
+   "id": 166,
+   "gloss": "person",
+   "km": "មនុស្ស",
+   "note": null
+  },
+  {
+   "id": 167,
+   "gloss": "police",
+   "km": "ប៉ូលិស",
+   "note": null
+  },
+  {
+   "id": 168,
+   "gloss": "problem",
+   "km": "បញ្ហា",
+   "note": null
+  },
+  {
+   "id": 169,
+   "gloss": "remember",
+   "km": "ចាំ",
+   "note": "Formal: ចងចាំ."
+  },
+  {
+   "id": 170,
+   "gloss": "share",
+   "km": "ចែករំលែក",
+   "note": null
+  },
+  {
+   "id": 171,
+   "gloss": "soon",
+   "km": "បន្តិចទៀត",
+   "note": null
+  },
+  {
+   "id": 172,
+   "gloss": "stay",
+   "km": "នៅ",
+   "note": "Also ស្នាក់នៅ (stay overnight)."
+  },
+  {
+   "id": 173,
+   "gloss": "sunday",
+   "km": "ថ្ងៃអាទិត្យ",
+   "note": null
+  },
+  {
+   "id": 174,
+   "gloss": "test",
+   "km": "ប្រឡង",
+   "note": "Exam. \"To try out\" is សាកល្បង."
+  },
+  {
+   "id": 175,
+   "gloss": "tired",
+   "km": "អស់កម្លាំង",
+   "note": null
+  },
+  {
+   "id": 176,
+   "gloss": "trade",
+   "km": "ដូរ",
+   "note": null
+  },
+  {
+   "id": 177,
+   "gloss": "travel",
+   "km": "ធ្វើដំណើរ",
+   "note": null
+  },
+  {
+   "id": 178,
+   "gloss": "window",
+   "km": "បង្អួច",
+   "note": null
+  },
+  {
+   "id": 179,
+   "gloss": "you",
+   "km": "អ្នក",
+   "note": "Khmer often uses kin terms instead (បង, ប្អូន, លោក)."
+  },
+  {
+   "id": 180,
+   "gloss": "about",
+   "km": "អំពី",
+   "note": "Also \"approximately\" (ប្រហែល)."
+  },
+  {
+   "id": 181,
+   "gloss": "approve",
+   "km": "យល់ព្រម",
+   "note": "Formal: អនុម័ត."
+  },
+  {
+   "id": 182,
+   "gloss": "arrive",
+   "km": "មកដល់",
+   "note": null
+  },
+  {
+   "id": 183,
+   "gloss": "balance",
+   "km": "តុល្យភាព",
+   "note": "Bank balance is សមតុល្យ."
+  },
+  {
+   "id": 184,
+   "gloss": "banana",
+   "km": "ចេក",
+   "note": null
+  },
+  {
+   "id": 185,
+   "gloss": "beard",
+   "km": "ពុកចង្ការ",
+   "note": null
+  },
+  {
+   "id": 186,
+   "gloss": "because",
+   "km": "ព្រោះ",
+   "note": null
+  },
+  {
+   "id": 187,
+   "gloss": "boy",
+   "km": "ក្មេងប្រុស",
+   "note": null
+  },
+  {
+   "id": 188,
+   "gloss": "business",
+   "km": "អាជីវកម្ម",
+   "note": null
+  },
+  {
+   "id": 189,
+   "gloss": "careful",
+   "km": "ប្រយ័ត្ន",
+   "note": null
+  },
+  {
+   "id": 190,
+   "gloss": "center",
+   "km": "កណ្តាល",
+   "note": "A centre (building) is មជ្ឈមណ្ឌល."
+  },
+  {
+   "id": 191,
+   "gloss": "chat",
+   "km": "ជជែក",
+   "note": null
+  },
+  {
+   "id": 192,
+   "gloss": "children",
+   "km": "ក្មេងៗ",
+   "note": "One's own children: កូនៗ."
+  },
+  {
+   "id": 193,
+   "gloss": "christmas",
+   "km": "បុណ្យណូអែល",
+   "note": null
+  },
+  {
+   "id": 194,
+   "gloss": "clock",
+   "km": "នាឡិកា",
+   "note": null
+  },
+  {
+   "id": 195,
+   "gloss": "close",
+   "km": "បិទ",
+   "note": "Ambiguous: also \"near\" (ជិត)."
+  },
+  {
+   "id": 196,
+   "gloss": "convince",
+   "km": "បញ្ចុះបញ្ចូល",
+   "note": null
+  },
+  {
+   "id": 197,
+   "gloss": "country",
+   "km": "ប្រទេស",
+   "note": "Countryside is ជនបទ."
+  },
+  {
+   "id": 198,
+   "gloss": "crash",
+   "km": "បុក",
+   "note": null
+  },
+  {
+   "id": 199,
+   "gloss": "day",
+   "km": "ថ្ងៃ",
+   "note": null
+  },
+  {
+   "id": 200,
+   "gloss": "discuss",
+   "km": "ពិភាក្សា",
+   "note": null
+  },
+  {
+   "id": 201,
+   "gloss": "dress",
+   "km": "រ៉ូប",
+   "note": "Also \"get dressed\" (ស្លៀកពាក់)."
+  },
+  {
+   "id": 202,
+   "gloss": "drive",
+   "km": "បើកឡាន",
+   "note": "Formal: បើកបរ."
+  },
+  {
+   "id": 203,
+   "gloss": "drop",
+   "km": "ទម្លាក់",
+   "note": null
+  },
+  {
+   "id": 204,
+   "gloss": "fat",
+   "km": "ធាត់",
+   "note": "Fat in food is ខ្លាញ់."
+  },
+  {
+   "id": 205,
+   "gloss": "feel",
+   "km": "មានអារម្មណ៍",
+   "note": null
+  },
+  {
+   "id": 206,
+   "gloss": "football",
+   "km": "បាល់ទាត់អាមេរិក",
+   "note": "ASL FOOTBALL is American football. Soccer is បាល់ទាត់."
+  },
+  {
+   "id": 207,
+   "gloss": "future",
+   "km": "អនាគត",
+   "note": null
+  },
+  {
+   "id": 208,
+   "gloss": "game",
+   "km": "ល្បែង",
+   "note": "Also a match (ការប្រកួត)."
+  },
+  {
+   "id": 209,
+   "gloss": "girl",
+   "km": "ក្មេងស្រី",
+   "note": null
+  },
+  {
+   "id": 210,
+   "gloss": "government",
+   "km": "រដ្ឋាភិបាល",
+   "note": null
+  },
+  {
+   "id": 211,
+   "gloss": "hear",
+   "km": "ឮ",
+   "note": null
+  },
+  {
+   "id": 212,
+   "gloss": "here",
+   "km": "នៅនេះ",
+   "note": "Formal: ទីនេះ."
+  },
+  {
+   "id": 213,
+   "gloss": "hope",
+   "km": "សង្ឃឹម",
+   "note": null
+  },
+  {
+   "id": 214,
+   "gloss": "house",
+   "km": "ផ្ទះ",
+   "note": null
+  },
+  {
+   "id": 215,
+   "gloss": "husband",
+   "km": "ប្តី",
+   "note": "Polite: ស្វាមី."
+  },
+  {
+   "id": 216,
+   "gloss": "interest",
+   "km": "ចាប់អារម្មណ៍",
+   "note": "Bank interest is ការប្រាក់."
+  },
+  {
+   "id": 217,
+   "gloss": "join",
+   "km": "ចូលរួម",
+   "note": null
+  },
+  {
+   "id": 218,
+   "gloss": "light",
+   "km": "ពន្លឺ",
+   "note": "Ambiguous: also \"not heavy\" (ស្រាល) or a lamp (ភ្លើង)."
+  },
+  {
+   "id": 219,
+   "gloss": "live",
+   "km": "រស់នៅ",
+   "note": "\"Live broadcast\" is ផ្សាយផ្ទាល់."
+  },
+  {
+   "id": 220,
+   "gloss": "make",
+   "km": "ធ្វើ",
+   "note": null
+  },
+  {
+   "id": 221,
+   "gloss": "mean",
+   "km": "មានន័យ",
+   "note": "Ambiguous: also \"unkind\" (កាច)."
+  },
+  {
+   "id": 222,
+   "gloss": "more",
+   "km": "ទៀត / ច្រើនទៀត",
+   "note": null
+  },
+  {
+   "id": 223,
+   "gloss": "most",
+   "km": "ច្រើនបំផុត",
+   "note": null
+  },
+  {
+   "id": 224,
+   "gloss": "music",
+   "km": "តន្ត្រី",
+   "note": null
+  },
+  {
+   "id": 225,
+   "gloss": "new",
+   "km": "ថ្មី",
+   "note": null
+  },
+  {
+   "id": 226,
+   "gloss": "none",
+   "km": "គ្មាន",
+   "note": null
+  },
+  {
+   "id": 227,
+   "gloss": "office",
+   "km": "ការិយាល័យ",
+   "note": null
+  },
+  {
+   "id": 228,
+   "gloss": "order",
+   "km": "កុម្ម៉ង់",
+   "note": "Ambiguous: ordering food/goods. A command is បញ្ជា; a sequence is លំដាប់."
+  },
+  {
+   "id": 229,
+   "gloss": "pants",
+   "km": "ខោ",
+   "note": null
+  },
+  {
+   "id": 230,
+   "gloss": "party",
+   "km": "ជប់លៀង",
+   "note": "A political party is គណបក្ស."
+  },
+  {
+   "id": 231,
+   "gloss": "past",
+   "km": "អតីតកាល",
+   "note": "Also \"ago / before\" (ពីមុន)."
+  },
+  {
+   "id": 232,
+   "gloss": "pencil",
+   "km": "ខ្មៅដៃ",
+   "note": null
+  },
+  {
+   "id": 233,
+   "gloss": "plan",
+   "km": "ផែនការ",
+   "note": null
+  },
+  {
+   "id": 234,
+   "gloss": "please",
+   "km": "សូម",
+   "note": null
+  },
+  {
+   "id": 235,
+   "gloss": "practice",
+   "km": "ហាត់",
+   "note": null
+  },
+  {
+   "id": 236,
+   "gloss": "president",
+   "km": "ប្រធានាធិបតី",
+   "note": "Also chairperson (ប្រធាន)."
+  },
+  {
+   "id": 237,
+   "gloss": "restaurant",
+   "km": "ភោជនីយដ្ឋាន",
+   "note": "Everyday: ហាងបាយ."
+  },
+  {
+   "id": 238,
+   "gloss": "ride",
+   "km": "ជិះ",
+   "note": null
+  },
+  {
+   "id": 239,
+   "gloss": "russia",
+   "km": "រុស្ស៊ី",
+   "note": null
+  },
+  {
+   "id": 240,
+   "gloss": "salt",
+   "km": "អំបិល",
+   "note": null
+  },
+  {
+   "id": 241,
+   "gloss": "sandwich",
+   "km": "សាំងវិច",
+   "note": null
+  },
+  {
+   "id": 242,
+   "gloss": "sign",
+   "km": "សញ្ញា",
+   "note": "Ambiguous: also \"to sign\" (in sign language) or a signature (ហត្ថលេខា)."
+  },
+  {
+   "id": 243,
+   "gloss": "since",
+   "km": "តាំងពី",
+   "note": null
+  },
+  {
+   "id": 244,
+   "gloss": "small",
+   "km": "តូច",
+   "note": null
+  },
+  {
+   "id": 245,
+   "gloss": "some",
+   "km": "ខ្លះ",
+   "note": null
+  },
+  {
+   "id": 246,
+   "gloss": "south",
+   "km": "ខាងត្បូង",
+   "note": null
+  },
+  {
+   "id": 247,
+   "gloss": "student",
+   "km": "សិស្ស",
+   "note": "A university student is និស្សិត."
+  },
+  {
+   "id": 248,
+   "gloss": "teach",
+   "km": "បង្រៀន",
+   "note": null
+  },
+  {
+   "id": 249,
+   "gloss": "theory",
+   "km": "ទ្រឹស្តី",
+   "note": null
+  },
+  {
+   "id": 250,
+   "gloss": "tomato",
+   "km": "ប៉េងប៉ោះ",
+   "note": null
+  },
+  {
+   "id": 251,
+   "gloss": "train",
+   "km": "រថភ្លើង",
+   "note": "Ambiguous: also \"to train\" (ហ្វឹកហាត់)."
+  },
+  {
+   "id": 252,
+   "gloss": "ugly",
+   "km": "អាក្រក់មើល",
+   "note": null
+  },
+  {
+   "id": 253,
+   "gloss": "war",
+   "km": "សង្គ្រាម",
+   "note": null
+  },
+  {
+   "id": 254,
+   "gloss": "where",
+   "km": "នៅឯណា",
+   "note": "Spoken: នៅណា."
+  },
+  {
+   "id": 255,
+   "gloss": "your",
+   "km": "របស់អ្នក",
+   "note": null
+  },
+  {
+   "id": 256,
+   "gloss": "always",
+   "km": "ជានិច្ច",
+   "note": "Everyday: រហូត."
+  },
+  {
+   "id": 257,
+   "gloss": "animal",
+   "km": "សត្វ",
+   "note": null
+  },
+  {
+   "id": 258,
+   "gloss": "argue",
+   "km": "ឈ្លោះគ្នា",
+   "note": null
+  },
+  {
+   "id": 259,
+   "gloss": "baby",
+   "km": "ទារក",
+   "note": "Everyday: កូនង៉ា."
+  },
+  {
+   "id": 260,
+   "gloss": "back",
+   "km": "ខ្នង",
+   "note": "Ambiguous: body part. \"Go back\" is ត្រឡប់."
+  },
+  {
+   "id": 261,
+   "gloss": "bake",
+   "km": "ដុត",
+   "note": null
+  },
+  {
+   "id": 262,
+   "gloss": "bath",
+   "km": "ងូតទឹក",
+   "note": null
+  },
+  {
+   "id": 263,
+   "gloss": "behind",
+   "km": "នៅក្រោយ",
+   "note": null
+  },
+  {
+   "id": 264,
+   "gloss": "bring",
+   "km": "យកមក",
+   "note": null
+  },
+  {
+   "id": 265,
+   "gloss": "catch",
+   "km": "ចាប់",
+   "note": null
+  },
+  {
+   "id": 266,
+   "gloss": "cereal",
+   "km": "ធញ្ញជាតិ",
+   "note": "Breakfast cereal."
+  },
+  {
+   "id": 267,
+   "gloss": "champion",
+   "km": "ជើងឯក",
+   "note": null
+  },
+  {
+   "id": 268,
+   "gloss": "cheese",
+   "km": "ឈីស",
+   "note": null
+  },
+  {
+   "id": 269,
+   "gloss": "cough",
+   "km": "ក្អក",
+   "note": null
+  },
+  {
+   "id": 270,
+   "gloss": "crazy",
+   "km": "ឆ្កួត",
+   "note": null
+  },
+  {
+   "id": 271,
+   "gloss": "delay",
+   "km": "ពន្យារពេល",
+   "note": null
+  },
+  {
+   "id": 272,
+   "gloss": "delicious",
+   "km": "ឆ្ងាញ់",
+   "note": null
+  },
+  {
+   "id": 273,
+   "gloss": "disappear",
+   "km": "បាត់",
+   "note": null
+  },
+  {
+   "id": 274,
+   "gloss": "divorce",
+   "km": "លែងលះ",
+   "note": null
+  },
+  {
+   "id": 275,
+   "gloss": "draw",
+   "km": "គូរ",
+   "note": null
+  },
+  {
+   "id": 276,
+   "gloss": "east",
+   "km": "ខាងកើត",
+   "note": null
+  },
+  {
+   "id": 277,
+   "gloss": "easy",
+   "km": "ងាយស្រួល",
+   "note": null
+  },
+  {
+   "id": 278,
+   "gloss": "egg",
+   "km": "ពង",
+   "note": "Chicken egg is ពងមាន់."
+  },
+  {
+   "id": 279,
+   "gloss": "environment",
+   "km": "បរិស្ថាន",
+   "note": null
+  },
+  {
+   "id": 280,
+   "gloss": "father",
+   "km": "ឪពុក",
+   "note": "Everyday: ប៉ា."
+  },
+  {
+   "id": 281,
+   "gloss": "fault",
+   "km": "កំហុស",
+   "note": null
+  },
+  {
+   "id": 282,
+   "gloss": "flower",
+   "km": "ផ្កា",
+   "note": null
+  },
+  {
+   "id": 283,
+   "gloss": "friendly",
+   "km": "រួសរាយ",
+   "note": null
+  },
+  {
+   "id": 284,
+   "gloss": "glasses",
+   "km": "វ៉ែនតា",
+   "note": null
+  },
+  {
+   "id": 285,
+   "gloss": "halloween",
+   "km": "បុណ្យហាឡូវីន",
+   "note": "US holiday; no Khmer equivalent."
+  },
+  {
+   "id": 286,
+   "gloss": "hard",
+   "km": "ពិបាក",
+   "note": "Ambiguous: \"difficult\". Physically hard is រឹង."
+  },
+  {
+   "id": 287,
+   "gloss": "heart",
+   "km": "បេះដូង",
+   "note": null
+  },
+  {
+   "id": 288,
+   "gloss": "hour",
+   "km": "ម៉ោង",
+   "note": null
+  },
+  {
+   "id": 289,
+   "gloss": "humble",
+   "km": "រាបសា",
+   "note": null
+  },
+  {
+   "id": 290,
+   "gloss": "hurry",
+   "km": "ប្រញាប់",
+   "note": null
+  },
+  {
+   "id": 291,
+   "gloss": "improve",
+   "km": "កែលម្អ",
+   "note": null
+  },
+  {
+   "id": 292,
+   "gloss": "internet",
+   "km": "អ៊ីនធឺណិត",
+   "note": null
+  },
+  {
+   "id": 293,
+   "gloss": "jump",
+   "km": "លោត",
+   "note": null
+  },
+  {
+   "id": 294,
+   "gloss": "kill",
+   "km": "សម្លាប់",
+   "note": null
+  },
+  {
+   "id": 295,
+   "gloss": "law",
+   "km": "ច្បាប់",
+   "note": null
+  },
+  {
+   "id": 296,
+   "gloss": "match",
+   "km": "ផ្គូផ្គង",
+   "note": "Ambiguous: also a game (ការប្រកួត) or a matchstick (ឈើគូស)."
+  },
+  {
+   "id": 297,
+   "gloss": "meat",
+   "km": "សាច់",
+   "note": null
+  },
+  {
+   "id": 298,
+   "gloss": "milk",
+   "km": "ទឹកដោះគោ",
+   "note": null
+  },
+  {
+   "id": 299,
+   "gloss": "money",
+   "km": "លុយ",
+   "note": "Formal: ប្រាក់."
+  },
+  {
+   "id": 300,
+   "gloss": "month",
+   "km": "ខែ",
+   "note": null
+  },
+  {
+   "id": 301,
+   "gloss": "moon",
+   "km": "ព្រះចន្ទ",
+   "note": null
+  },
+  {
+   "id": 302,
+   "gloss": "move",
+   "km": "ផ្លាស់ទី",
+   "note": "Moving house is ប្តូរផ្ទះ."
+  },
+  {
+   "id": 303,
+   "gloss": "near",
+   "km": "ជិត",
+   "note": null
+  },
+  {
+   "id": 304,
+   "gloss": "nephew",
+   "km": "ក្មួយប្រុស",
+   "note": null
+  },
+  {
+   "id": 305,
+   "gloss": "nice",
+   "km": "ល្អ",
+   "note": null
+  },
+  {
+   "id": 306,
+   "gloss": "niece",
+   "km": "ក្មួយស្រី",
+   "note": null
+  },
+  {
+   "id": 307,
+   "gloss": "noon",
+   "km": "ថ្ងៃត្រង់",
+   "note": null
+  },
+  {
+   "id": 308,
+   "gloss": "north",
+   "km": "ខាងជើង",
+   "note": null
+  },
+  {
+   "id": 309,
+   "gloss": "not",
+   "km": "មិន",
+   "note": null
+  },
+  {
+   "id": 310,
+   "gloss": "nurse",
+   "km": "គិលានុបដ្ឋាក",
+   "note": "Everyday: ពេទ្យ."
+  },
+  {
+   "id": 311,
+   "gloss": "off",
+   "km": "បិទ",
+   "note": "Ambiguous: \"turn off\". Could also mean \"away from\"."
+  },
+  {
+   "id": 312,
+   "gloss": "ok",
+   "km": "អូខេ / បាន",
+   "note": null
+  },
+  {
+   "id": 313,
+   "gloss": "patient",
+   "km": "អ្នកជំងឺ",
+   "note": "Ambiguous: \"patient\" as a person. \"Being patient\" is អត់ធ្មត់."
+  },
+  {
+   "id": 314,
+   "gloss": "pay",
+   "km": "បង់លុយ",
+   "note": null
+  },
+  {
+   "id": 315,
+   "gloss": "perspective",
+   "km": "ទស្សនៈ",
+   "note": null
+  },
+  {
+   "id": 316,
+   "gloss": "potato",
+   "km": "ដំឡូងបារាំង",
+   "note": null
+  },
+  {
+   "id": 317,
+   "gloss": "sad",
+   "km": "ក្រៀមក្រំ",
+   "note": "Everyday: មិនសប្បាយចិត្ត."
+  },
+  {
+   "id": 318,
+   "gloss": "saturday",
+   "km": "ថ្ងៃសៅរ៍",
+   "note": null
+  },
+  {
+   "id": 319,
+   "gloss": "save",
+   "km": "សន្សំ",
+   "note": "Ambiguous: save money. To rescue is ជួយសង្គ្រោះ."
+  },
+  {
+   "id": 320,
+   "gloss": "scissors",
+   "km": "កន្ត្រៃ",
+   "note": null
+  },
+  {
+   "id": 321,
+   "gloss": "secret",
+   "km": "អាថ៌កំបាំង",
+   "note": null
+  },
+  {
+   "id": 322,
+   "gloss": "shoes",
+   "km": "ស្បែកជើង",
+   "note": null
+  },
+  {
+   "id": 323,
+   "gloss": "shop",
+   "km": "ហាង",
+   "note": "Also \"to shop\" (ទិញឥវ៉ាន់)."
+  },
+  {
+   "id": 324,
+   "gloss": "silly",
+   "km": "ល្ងង់ៗ",
+   "note": null
+  },
+  {
+   "id": 325,
+   "gloss": "sister",
+   "km": "បងស្រី / ប្អូនស្រី",
+   "note": "Khmer says older (បង) or younger (ប្អូន); the gloss does not."
+  },
+  {
+   "id": 326,
+   "gloss": "sleep",
+   "km": "គេង",
+   "note": null
+  },
+  {
+   "id": 327,
+   "gloss": "sorry",
+   "km": "សុំទោស",
+   "note": null
+  },
+  {
+   "id": 328,
+   "gloss": "straight",
+   "km": "ត្រង់",
+   "note": null
+  },
+  {
+   "id": 329,
+   "gloss": "sweet",
+   "km": "ផ្អែម",
+   "note": null
+  },
+  {
+   "id": 330,
+   "gloss": "talk",
+   "km": "និយាយ",
+   "note": null
+  },
+  {
+   "id": 331,
+   "gloss": "temperature",
+   "km": "សីតុណ្ហភាព",
+   "note": null
+  },
+  {
+   "id": 332,
+   "gloss": "tent",
+   "km": "តង់",
+   "note": null
+  },
+  {
+   "id": 333,
+   "gloss": "thank you",
+   "km": "អរគុណ",
+   "note": null
+  },
+  {
+   "id": 334,
+   "gloss": "think",
+   "km": "គិត",
+   "note": null
+  },
+  {
+   "id": 335,
+   "gloss": "throw",
+   "km": "បោះ",
+   "note": null
+  },
+  {
+   "id": 336,
+   "gloss": "today",
+   "km": "ថ្ងៃនេះ",
+   "note": null
+  },
+  {
+   "id": 337,
+   "gloss": "traffic",
+   "km": "ចរាចរណ៍",
+   "note": null
+  },
+  {
+   "id": 338,
+   "gloss": "understand",
+   "km": "យល់",
+   "note": null
+  },
+  {
+   "id": 339,
+   "gloss": "use",
+   "km": "ប្រើ",
+   "note": null
+  },
+  {
+   "id": 340,
+   "gloss": "voice",
+   "km": "សំឡេង",
+   "note": null
+  },
+  {
+   "id": 341,
+   "gloss": "vomit",
+   "km": "ក្អួត",
+   "note": null
+  },
+  {
+   "id": 342,
+   "gloss": "vote",
+   "km": "បោះឆ្នោត",
+   "note": null
+  },
+  {
+   "id": 343,
+   "gloss": "wednesday",
+   "km": "ថ្ងៃពុធ",
+   "note": null
+  },
+  {
+   "id": 344,
+   "gloss": "west",
+   "km": "ខាងលិច",
+   "note": null
+  },
+  {
+   "id": 345,
+   "gloss": "wet",
+   "km": "សើម",
+   "note": null
+  },
+  {
+   "id": 346,
+   "gloss": "when",
+   "km": "ពេលណា",
+   "note": null
+  },
+  {
+   "id": 347,
+   "gloss": "which",
+   "km": "មួយណា",
+   "note": null
+  },
+  {
+   "id": 348,
+   "gloss": "win",
+   "km": "ឈ្នះ",
+   "note": null
+  },
+  {
+   "id": 349,
+   "gloss": "word",
+   "km": "ពាក្យ",
+   "note": null
+  },
+  {
+   "id": 350,
+   "gloss": "afternoon",
+   "km": "ពេលរសៀល",
+   "note": null
+  },
+  {
+   "id": 351,
+   "gloss": "age",
+   "km": "អាយុ",
+   "note": null
+  },
+  {
+   "id": 352,
+   "gloss": "alone",
+   "km": "ម្នាក់ឯង",
+   "note": null
+  },
+  {
+   "id": 353,
+   "gloss": "appointment",
+   "km": "ការណាត់ជួប",
+   "note": null
+  },
+  {
+   "id": 354,
+   "gloss": "australia",
+   "km": "អូស្ត្រាលី",
+   "note": null
+  },
+  {
+   "id": 355,
+   "gloss": "avoid",
+   "km": "ជៀស",
+   "note": null
+  },
+  {
+   "id": 356,
+   "gloss": "balloon",
+   "km": "ប៉េងប៉ោង",
+   "note": null
+  },
+  {
+   "id": 357,
+   "gloss": "basement",
+   "km": "បន្ទប់ក្រោមដី",
+   "note": null
+  },
+  {
+   "id": 358,
+   "gloss": "bear",
+   "km": "ខ្លាឃ្មុំ",
+   "note": "Animal. Not \"to bear / endure\" (ទ្រាំ)."
+  },
+  {
+   "id": 359,
+   "gloss": "believe",
+   "km": "ជឿ",
+   "note": null
+  },
+  {
+   "id": 360,
+   "gloss": "better",
+   "km": "ល្អជាង",
+   "note": null
+  },
+  {
+   "id": 361,
+   "gloss": "blind",
+   "km": "ខ្វាក់",
+   "note": "Check the preferred term with the blind community (e.g. ពិការភ្នែក)."
+  },
+  {
+   "id": 362,
+   "gloss": "bored",
+   "km": "ធុញ",
+   "note": null
+  },
+  {
+   "id": 363,
+   "gloss": "bowl",
+   "km": "ចាន",
+   "note": "A bowl for soup/rice is ចានគោម."
+  },
+  {
+   "id": 364,
+   "gloss": "box",
+   "km": "ប្រអប់",
+   "note": "Ambiguous: also boxing (ប្រដាល់)."
+  },
+  {
+   "id": 365,
+   "gloss": "bracelet",
+   "km": "ខ្សែដៃ",
+   "note": null
+  },
+  {
+   "id": 366,
+   "gloss": "bread",
+   "km": "នំប៉័ង",
+   "note": null
+  },
+  {
+   "id": 367,
+   "gloss": "cafeteria",
+   "km": "អាហារដ្ឋាន",
+   "note": null
+  },
+  {
+   "id": 368,
+   "gloss": "car",
+   "km": "ឡាន",
+   "note": null
+  },
+  {
+   "id": 369,
+   "gloss": "chicken",
+   "km": "មាន់",
+   "note": null
+  },
+  {
+   "id": 370,
+   "gloss": "child",
+   "km": "ក្មេង",
+   "note": null
+  },
+  {
+   "id": 371,
+   "gloss": "choose",
+   "km": "ជ្រើសរើស",
+   "note": null
+  },
+  {
+   "id": 372,
+   "gloss": "church",
+   "km": "ព្រះវិហារ",
+   "note": null
+  },
+  {
+   "id": 373,
+   "gloss": "cookie",
+   "km": "នំខូឃី",
+   "note": null
+  },
+  {
+   "id": 374,
+   "gloss": "cup",
+   "km": "ពែង",
+   "note": "Everyday: កែវ."
+  },
+  {
+   "id": 375,
+   "gloss": "cut",
+   "km": "កាត់",
+   "note": null
+  },
+  {
+   "id": 376,
+   "gloss": "decorate",
+   "km": "តុបតែង",
+   "note": null
+  },
+  {
+   "id": 377,
+   "gloss": "deep",
+   "km": "ជ្រៅ",
+   "note": null
+  },
+  {
+   "id": 378,
+   "gloss": "deer",
+   "km": "ក្តាន់",
+   "note": null
+  },
+  {
+   "id": 379,
+   "gloss": "dentist",
+   "km": "ពេទ្យធ្មេញ",
+   "note": null
+  },
+  {
+   "id": 380,
+   "gloss": "dirty",
+   "km": "កខ្វក់",
+   "note": null
+  },
+  {
+   "id": 381,
+   "gloss": "dive",
+   "km": "មុជទឹក",
+   "note": null
+  },
+  {
+   "id": 382,
+   "gloss": "down",
+   "km": "ចុះ / ក្រោម",
+   "note": null
+  },
+  {
+   "id": 383,
+   "gloss": "dry",
+   "km": "ស្ងួត",
+   "note": null
+  },
+  {
+   "id": 384,
+   "gloss": "ear",
+   "km": "ត្រចៀក",
+   "note": null
+  },
+  {
+   "id": 385,
+   "gloss": "earn",
+   "km": "រកលុយបាន",
+   "note": null
+  },
+  {
+   "id": 386,
+   "gloss": "earring",
+   "km": "ក្រវិល",
+   "note": null
+  },
+  {
+   "id": 387,
+   "gloss": "elephant",
+   "km": "ដំរី",
+   "note": null
+  },
+  {
+   "id": 388,
+   "gloss": "english",
+   "km": "ភាសាអង់គ្លេស",
+   "note": "Also \"English person\" (ជនជាតិអង់គ្លេស)."
+  },
+  {
+   "id": 389,
+   "gloss": "escape",
+   "km": "រត់គេច",
+   "note": null
+  },
+  {
+   "id": 390,
+   "gloss": "expensive",
+   "km": "ថ្លៃ",
+   "note": null
+  },
+  {
+   "id": 391,
+   "gloss": "explain",
+   "km": "ពន្យល់",
+   "note": null
+  },
+  {
+   "id": 392,
+   "gloss": "fast",
+   "km": "លឿន",
+   "note": null
+  },
+  {
+   "id": 393,
+   "gloss": "fight",
+   "km": "វាយគ្នា",
+   "note": null
+  },
+  {
+   "id": 394,
+   "gloss": "find",
+   "km": "រកឃើញ",
+   "note": null
+  },
+  {
+   "id": 395,
+   "gloss": "fishing",
+   "km": "នេសាទ",
+   "note": "Everyday: ស្ទូចត្រី."
+  },
+  {
+   "id": 396,
+   "gloss": "floor",
+   "km": "ឥដ្ឋ",
+   "note": "Ground surface. A building storey is ជាន់."
+  },
+  {
+   "id": 397,
+   "gloss": "fly",
+   "km": "ហោះ",
+   "note": "Ambiguous: the insect is រុយ."
+  },
+  {
+   "id": 398,
+   "gloss": "follow",
+   "km": "តាម",
+   "note": null
+  },
+  {
+   "id": 399,
+   "gloss": "from",
+   "km": "ពី",
+   "note": null
+  },
+  {
+   "id": 400,
+   "gloss": "get",
+   "km": "ទទួល",
+   "note": "Ambiguous: also \"become\" or \"fetch\" (យក)."
+  },
+  {
+   "id": 401,
+   "gloss": "happen",
+   "km": "កើតឡើង",
+   "note": null
+  },
+  {
+   "id": 402,
+   "gloss": "hello",
+   "km": "សួស្តី",
+   "note": null
+  },
+  {
+   "id": 403,
+   "gloss": "hit",
+   "km": "វាយ",
+   "note": null
+  },
+  {
+   "id": 404,
+   "gloss": "hospital",
+   "km": "មន្ទីរពេទ្យ",
+   "note": null
+  },
+  {
+   "id": 405,
+   "gloss": "idea",
+   "km": "គំនិត",
+   "note": null
+  },
+  {
+   "id": 406,
+   "gloss": "important",
+   "km": "សំខាន់",
+   "note": null
+  },
+  {
+   "id": 407,
+   "gloss": "investigate",
+   "km": "ស៊ើបអង្កេត",
+   "note": null
+  },
+  {
+   "id": 408,
+   "gloss": "japan",
+   "km": "ជប៉ុន",
+   "note": null
+  },
+  {
+   "id": 409,
+   "gloss": "jealous",
+   "km": "ច្រណែន",
+   "note": null
+  },
+  {
+   "id": 410,
+   "gloss": "king",
+   "km": "ស្តេច",
+   "note": "Royal term: ព្រះមហាក្សត្រ."
+  },
+  {
+   "id": 411,
+   "gloss": "kitchen",
+   "km": "ផ្ទះបាយ",
+   "note": null
+  },
+  {
+   "id": 412,
+   "gloss": "large",
+   "km": "ធំ",
+   "note": null
+  },
+  {
+   "id": 413,
+   "gloss": "last year",
+   "km": "ឆ្នាំមុន",
+   "note": null
+  },
+  {
+   "id": 414,
+   "gloss": "lemon",
+   "km": "ក្រូចឆ្មា",
+   "note": null
+  },
+  {
+   "id": 415,
+   "gloss": "lettuce",
+   "km": "សាឡាត់",
+   "note": null
+  },
+  {
+   "id": 416,
+   "gloss": "marry",
+   "km": "រៀបការ",
+   "note": null
+  },
+  {
+   "id": 417,
+   "gloss": "meeting",
+   "km": "ការប្រជុំ",
+   "note": null
+  },
+  {
+   "id": 418,
+   "gloss": "minute",
+   "km": "នាទី",
+   "note": null
+  },
+  {
+   "id": 419,
+   "gloss": "mirror",
+   "km": "កញ្ចក់",
+   "note": null
+  },
+  {
+   "id": 420,
+   "gloss": "miss",
+   "km": "នឹក",
+   "note": "Ambiguous: \"miss someone\". Missing a bus is ខកខាន."
+  },
+  {
+   "id": 421,
+   "gloss": "monkey",
+   "km": "ស្វា",
+   "note": null
+  },
+  {
+   "id": 422,
+   "gloss": "morning",
+   "km": "ពេលព្រឹក",
+   "note": null
+  },
+  {
+   "id": 423,
+   "gloss": "motorcycle",
+   "km": "ម៉ូតូ",
+   "note": null
+  },
+  {
+   "id": 424,
+   "gloss": "necklace",
+   "km": "ខ្សែក",
+   "note": null
+  },
+  {
+   "id": 425,
+   "gloss": "never",
+   "km": "មិនដែល",
+   "note": null
+  },
+  {
+   "id": 426,
+   "gloss": "newspaper",
+   "km": "កាសែត",
+   "note": null
+  },
+  {
+   "id": 427,
+   "gloss": "night",
+   "km": "យប់",
+   "note": null
+  },
+  {
+   "id": 428,
+   "gloss": "onion",
+   "km": "ខ្ទឹមបារាំង",
+   "note": null
+  },
+  {
+   "id": 429,
+   "gloss": "people",
+   "km": "មនុស្ស",
+   "note": null
+  },
+  {
+   "id": 430,
+   "gloss": "pepper",
+   "km": "ម្រេច",
+   "note": "Black pepper. A bell/chili pepper is ម្ទេស."
+  },
+  {
+   "id": 431,
+   "gloss": "phone",
+   "km": "ទូរស័ព្ទ",
+   "note": null
+  },
+  {
+   "id": 432,
+   "gloss": "picture",
+   "km": "រូបភាព",
+   "note": null
+  },
+  {
+   "id": 433,
+   "gloss": "plus",
+   "km": "បូក",
+   "note": null
+  },
+  {
+   "id": 434,
+   "gloss": "point",
+   "km": "ចង្អុល",
+   "note": "Ambiguous: \"to point\". Also a score point (ពិន្ទុ)."
+  },
+  {
+   "id": 435,
+   "gloss": "poor",
+   "km": "ក្រ",
+   "note": null
+  },
+  {
+   "id": 436,
+   "gloss": "possible",
+   "km": "អាចទៅរួច",
+   "note": null
+  },
+  {
+   "id": 437,
+   "gloss": "quiet",
+   "km": "ស្ងាត់",
+   "note": null
+  },
+  {
+   "id": 438,
+   "gloss": "rain",
+   "km": "ភ្លៀង",
+   "note": null
+  },
+  {
+   "id": 439,
+   "gloss": "ready",
+   "km": "រួចរាល់",
+   "note": null
+  },
+  {
+   "id": 440,
+   "gloss": "research",
+   "km": "ស្រាវជ្រាវ",
+   "note": null
+  },
+  {
+   "id": 441,
+   "gloss": "scared",
+   "km": "ខ្លាច",
+   "note": null
+  },
+  {
+   "id": 442,
+   "gloss": "science",
+   "km": "វិទ្យាសាស្ត្រ",
+   "note": null
+  },
+  {
+   "id": 443,
+   "gloss": "score",
+   "km": "ពិន្ទុ",
+   "note": null
+  },
+  {
+   "id": 444,
+   "gloss": "sentence",
+   "km": "ប្រយោគ",
+   "note": "Not a prison sentence."
+  },
+  {
+   "id": 445,
+   "gloss": "shape",
+   "km": "រាង",
+   "note": null
+  },
+  {
+   "id": 446,
+   "gloss": "sit",
+   "km": "អង្គុយ",
+   "note": null
+  },
+  {
+   "id": 447,
+   "gloss": "slow",
+   "km": "យឺត",
+   "note": null
+  },
+  {
+   "id": 448,
+   "gloss": "snake",
+   "km": "ពស់",
+   "note": null
+  },
+  {
+   "id": 449,
+   "gloss": "soap",
+   "km": "សាប៊ូ",
+   "note": null
+  },
+  {
+   "id": 450,
+   "gloss": "soda",
+   "km": "ភេសជ្ជៈកំប៉ុង",
+   "note": "Soft drink."
+  },
+  {
+   "id": 451,
+   "gloss": "speech",
+   "km": "សុន្ទរកថា",
+   "note": null
+  },
+  {
+   "id": 452,
+   "gloss": "star",
+   "km": "ផ្កាយ",
+   "note": null
+  },
+  {
+   "id": 453,
+   "gloss": "stink",
+   "km": "ស្អុយ",
+   "note": null
+  },
+  {
+   "id": 454,
+   "gloss": "struggle",
+   "km": "តស៊ូ",
+   "note": null
+  },
+  {
+   "id": 455,
+   "gloss": "stubborn",
+   "km": "រឹងរូស",
+   "note": null
+  },
+  {
+   "id": 456,
+   "gloss": "sunset",
+   "km": "ថ្ងៃលិច",
+   "note": null
+  },
+  {
+   "id": 457,
+   "gloss": "surgery",
+   "km": "វះកាត់",
+   "note": null
+  },
+  {
+   "id": 458,
+   "gloss": "there",
+   "km": "នៅទីនោះ",
+   "note": "Spoken: នៅនោះ."
+  },
+  {
+   "id": 459,
+   "gloss": "tiger",
+   "km": "ខ្លា",
+   "note": null
+  },
+  {
+   "id": 460,
+   "gloss": "toast",
+   "km": "នំប៉័ងអាំង",
+   "note": null
+  },
+  {
+   "id": 461,
+   "gloss": "toilet",
+   "km": "បង្គន់",
+   "note": null
+  },
+  {
+   "id": 462,
+   "gloss": "tomorrow",
+   "km": "ថ្ងៃស្អែក",
+   "note": null
+  },
+  {
+   "id": 463,
+   "gloss": "town",
+   "km": "ទីប្រជុំជន",
+   "note": null
+  },
+  {
+   "id": 464,
+   "gloss": "transfer",
+   "km": "ផ្ទេរ",
+   "note": null
+  },
+  {
+   "id": 465,
+   "gloss": "tree",
+   "km": "ដើមឈើ",
+   "note": null
+  },
+  {
+   "id": 466,
+   "gloss": "truck",
+   "km": "ឡានដឹកទំនិញ",
+   "note": null
+  },
+  {
+   "id": 467,
+   "gloss": "uncle",
+   "km": "ពូ",
+   "note": "Khmer splits by age: ពូ (younger than parent), អ៊ំ (older)."
+  },
+  {
+   "id": 468,
+   "gloss": "vacation",
+   "km": "វិស្សមកាល",
+   "note": null
+  },
+  {
+   "id": 469,
+   "gloss": "weather",
+   "km": "អាកាសធាតុ",
+   "note": null
+  },
+  {
+   "id": 470,
+   "gloss": "weekend",
+   "km": "ចុងសប្តាហ៍",
+   "note": null
+  },
+  {
+   "id": 471,
+   "gloss": "accept",
+   "km": "ទទួលយក",
+   "note": null
+  },
+  {
+   "id": 472,
+   "gloss": "adult",
+   "km": "មនុស្សពេញវ័យ",
+   "note": null
+  },
+  {
+   "id": 473,
+   "gloss": "after",
+   "km": "បន្ទាប់ពី",
+   "note": null
+  },
+  {
+   "id": 474,
+   "gloss": "ago",
+   "km": "មុន",
+   "note": "As in \"two days ago\" (ពីរថ្ងៃមុន)."
+  },
+  {
+   "id": 475,
+   "gloss": "allow",
+   "km": "អនុញ្ញាត",
+   "note": null
+  },
+  {
+   "id": 476,
+   "gloss": "america",
+   "km": "អាមេរិក",
+   "note": null
+  },
+  {
+   "id": 477,
+   "gloss": "angel",
+   "km": "ទេវតា",
+   "note": null
+  },
+  {
+   "id": 478,
+   "gloss": "answer",
+   "km": "ចម្លើយ / ឆ្លើយ",
+   "note": null
+  },
+  {
+   "id": 479,
+   "gloss": "any",
+   "km": "ណាមួយ",
+   "note": null
+  },
+  {
+   "id": 480,
+   "gloss": "area",
+   "km": "តំបន់",
+   "note": null
+  },
+  {
+   "id": 481,
+   "gloss": "art",
+   "km": "សិល្បៈ",
+   "note": null
+  },
+  {
+   "id": 482,
+   "gloss": "asl",
+   "km": "ភាសាសញ្ញាអាមេរិក (ASL)",
+   "note": "American Sign Language. Not Cambodian Sign Language."
+  },
+  {
+   "id": 483,
+   "gloss": "aunt",
+   "km": "មីង",
+   "note": "Khmer splits by age: មីង (younger than parent), អ៊ំស្រី (older)."
+  },
+  {
+   "id": 484,
+   "gloss": "awful",
+   "km": "អាក្រក់ណាស់",
+   "note": null
+  },
+  {
+   "id": 485,
+   "gloss": "awkward",
+   "km": "ឆ្គង",
+   "note": null
+  },
+  {
+   "id": 486,
+   "gloss": "bacon",
+   "km": "សាច់ជ្រូកបីជាន់ឆ្អើរ",
+   "note": "Smoked pork belly; no common Khmer word."
+  },
+  {
+   "id": 487,
+   "gloss": "bark",
+   "km": "ព្រុស",
+   "note": "Dog barking. Not tree bark (សំបកឈើ)."
+  },
+  {
+   "id": 488,
+   "gloss": "bedroom",
+   "km": "បន្ទប់គេង",
+   "note": null
+  },
+  {
+   "id": 489,
+   "gloss": "beer",
+   "km": "ស្រាបៀរ",
+   "note": null
+  },
+  {
+   "id": 490,
+   "gloss": "belt",
+   "km": "ខ្សែក្រវាត់",
+   "note": null
+  },
+  {
+   "id": 491,
+   "gloss": "big",
+   "km": "ធំ",
+   "note": null
+  },
+  {
+   "id": 492,
+   "gloss": "bitter",
+   "km": "ល្វីង",
+   "note": null
+  },
+  {
+   "id": 493,
+   "gloss": "both",
+   "km": "ទាំងពីរ",
+   "note": null
+  },
+  {
+   "id": 494,
+   "gloss": "cake",
+   "km": "នំខេក",
+   "note": null
+  },
+  {
+   "id": 495,
+   "gloss": "california",
+   "km": "រដ្ឋកាលីហ្វ័រញ៉ា",
+   "note": null
+  },
+  {
+   "id": 496,
+   "gloss": "canada",
+   "km": "កាណាដា",
+   "note": null
+  },
+  {
+   "id": 497,
+   "gloss": "carrot",
+   "km": "ការ៉ុត",
+   "note": null
+  },
+  {
+   "id": 498,
+   "gloss": "cause",
+   "km": "បណ្តាល",
+   "note": "Also \"a cause\" (មូលហេតុ)."
+  },
+  {
+   "id": 499,
+   "gloss": "challenge",
+   "km": "ការប្រកួតប្រជែង",
+   "note": null
+  },
+  {
+   "id": 500,
+   "gloss": "cheap",
+   "km": "ថោក",
+   "note": null
+  },
+  {
+   "id": 501,
+   "gloss": "chocolate",
+   "km": "សូកូឡា",
+   "note": null
+  },
+  {
+   "id": 502,
+   "gloss": "clean",
+   "km": "ស្អាត",
+   "note": "Also \"to clean\" (សម្អាត)."
+  },
+  {
+   "id": 503,
+   "gloss": "cloud",
+   "km": "ពពក",
+   "note": null
+  },
+  {
+   "id": 504,
+   "gloss": "compare",
+   "km": "ប្រៀបធៀប",
+   "note": null
+  },
+  {
+   "id": 505,
+   "gloss": "complex",
+   "km": "ស្មុគស្មាញ",
+   "note": null
+  },
+  {
+   "id": 506,
+   "gloss": "contact",
+   "km": "ទំនាក់ទំនង",
+   "note": null
+  },
+  {
+   "id": 507,
+   "gloss": "continue",
+   "km": "បន្ត",
+   "note": null
+  },
+  {
+   "id": 508,
+   "gloss": "corner",
+   "km": "ជ្រុង",
+   "note": null
+  },
+  {
+   "id": 509,
+   "gloss": "correct",
+   "km": "ត្រឹមត្រូវ",
+   "note": null
+  },
+  {
+   "id": 510,
+   "gloss": "curse",
+   "km": "ជេរ",
+   "note": "Swearing. Also a magic curse (បណ្តាសា)."
+  },
+  {
+   "id": 511,
+   "gloss": "dead",
+   "km": "ស្លាប់",
+   "note": null
+  },
+  {
+   "id": 512,
+   "gloss": "demand",
+   "km": "ទាមទារ",
+   "note": null
+  },
+  {
+   "id": 513,
+   "gloss": "depend",
+   "km": "អាស្រ័យ",
+   "note": null
+  },
+  {
+   "id": 514,
+   "gloss": "desert",
+   "km": "វាលខ្សាច់",
+   "note": "Not \"to desert / abandon\" or dessert."
+  },
+  {
+   "id": 515,
+   "gloss": "desk",
+   "km": "តុធ្វើការ",
+   "note": null
+  },
+  {
+   "id": 516,
+   "gloss": "develop",
+   "km": "អភិវឌ្ឍ",
+   "note": null
+  },
+  {
+   "id": 517,
+   "gloss": "dictionary",
+   "km": "វចនានុក្រម",
+   "note": null
+  },
+  {
+   "id": 518,
+   "gloss": "doll",
+   "km": "តុក្កតា",
+   "note": null
+  },
+  {
+   "id": 519,
+   "gloss": "duty",
+   "km": "ភារកិច្ច",
+   "note": null
+  },
+  {
+   "id": 520,
+   "gloss": "easter",
+   "km": "បុណ្យអ៊ីស្ទ័រ",
+   "note": "Christian holiday."
+  },
+  {
+   "id": 521,
+   "gloss": "egypt",
+   "km": "អេហ្ស៊ីប",
+   "note": null
+  },
+  {
+   "id": 522,
+   "gloss": "elevator",
+   "km": "ជណ្តើរយន្ត",
+   "note": null
+  },
+  {
+   "id": 523,
+   "gloss": "email",
+   "km": "អ៊ីមែល",
+   "note": null
+  },
+  {
+   "id": 524,
+   "gloss": "end",
+   "km": "ចុង / ចប់",
+   "note": null
+  },
+  {
+   "id": 525,
+   "gloss": "enter",
+   "km": "ចូល",
+   "note": null
+  },
+  {
+   "id": 526,
+   "gloss": "europe",
+   "km": "អឺរ៉ុប",
+   "note": null
+  },
+  {
+   "id": 527,
+   "gloss": "event",
+   "km": "ព្រឹត្តិការណ៍",
+   "note": null
+  },
+  {
+   "id": 528,
+   "gloss": "exchange",
+   "km": "ប្តូរ",
+   "note": null
+  },
+  {
+   "id": 529,
+   "gloss": "experience",
+   "km": "បទពិសោធន៍",
+   "note": null
+  },
+  {
+   "id": 530,
+   "gloss": "face",
+   "km": "មុខ",
+   "note": null
+  },
+  {
+   "id": 531,
+   "gloss": "fail",
+   "km": "បរាជ័យ",
+   "note": "Failing an exam is ធ្លាក់."
+  },
+  {
+   "id": 532,
+   "gloss": "feed",
+   "km": "ឲ្យចំណី",
+   "note": "Feeding animals. Feeding a person is បញ្ចុក."
+  },
+  {
+   "id": 533,
+   "gloss": "few",
+   "km": "បន្តិចបន្តួច",
+   "note": null
+  },
+  {
+   "id": 534,
+   "gloss": "flag",
+   "km": "ទង់ជាតិ",
+   "note": "National flag. A flag in general is ទង់."
+  },
+  {
+   "id": 535,
+   "gloss": "food",
+   "km": "អាហារ",
+   "note": "Everyday: ម្ហូប."
+  },
+  {
+   "id": 536,
+   "gloss": "for",
+   "km": "សម្រាប់",
+   "note": null
+  },
+  {
+   "id": 537,
+   "gloss": "form",
+   "km": "ទម្រង់",
+   "note": "Ambiguous: a paper form (ពាក្យស្នើសុំ) or a shape."
+  },
+  {
+   "id": 538,
+   "gloss": "freeze",
+   "km": "កក",
+   "note": null
+  },
+  {
+   "id": 539,
+   "gloss": "friday",
+   "km": "ថ្ងៃសុក្រ",
+   "note": null
+  },
+  {
+   "id": 540,
+   "gloss": "front",
+   "km": "ខាងមុខ",
+   "note": null
+  },
+  {
+   "id": 541,
+   "gloss": "giraffe",
+   "km": "សត្វហ្សីរ៉ាហ្វ",
+   "note": null
+  },
+  {
+   "id": 542,
+   "gloss": "god",
+   "km": "ព្រះ",
+   "note": null
+  },
+  {
+   "id": 543,
+   "gloss": "grammar",
+   "km": "វេយ្យាករណ៍",
+   "note": null
+  },
+  {
+   "id": 544,
+   "gloss": "grandfather",
+   "km": "តា",
+   "note": null
+  },
+  {
+   "id": 545,
+   "gloss": "great",
+   "km": "អស្ចារ្យ",
+   "note": null
+  },
+  {
+   "id": 546,
+   "gloss": "greece",
+   "km": "ក្រិក",
+   "note": null
+  },
+  {
+   "id": 547,
+   "gloss": "guess",
+   "km": "ទាយ",
+   "note": null
+  },
+  {
+   "id": 548,
+   "gloss": "guitar",
+   "km": "ហ្គីតា",
+   "note": null
+  },
+  {
+   "id": 549,
+   "gloss": "hammer",
+   "km": "ញញួរ",
+   "note": null
+  },
+  {
+   "id": 550,
+   "gloss": "helicopter",
+   "km": "ឧទ្ធម្ភាគចក្រ",
+   "note": null
+  },
+  {
+   "id": 551,
+   "gloss": "high",
+   "km": "ខ្ពស់",
+   "note": null
+  },
+  {
+   "id": 552,
+   "gloss": "history",
+   "km": "ប្រវត្តិសាស្ត្រ",
+   "note": null
+  },
+  {
+   "id": 553,
+   "gloss": "hungry",
+   "km": "ឃ្លាន",
+   "note": null
+  },
+  {
+   "id": 554,
+   "gloss": "hurt",
+   "km": "ឈឺ",
+   "note": null
+  },
+  {
+   "id": 555,
+   "gloss": "introduce",
+   "km": "ណែនាំ",
+   "note": null
+  },
+  {
+   "id": 556,
+   "gloss": "invest",
+   "km": "វិនិយោគ",
+   "note": null
+  },
+  {
+   "id": 557,
+   "gloss": "lazy",
+   "km": "ខ្ជិល",
+   "note": null
+  },
+  {
+   "id": 558,
+   "gloss": "library",
+   "km": "បណ្ណាល័យ",
+   "note": null
+  },
+  {
+   "id": 559,
+   "gloss": "lie",
+   "km": "កុហក",
+   "note": "Ambiguous: \"tell a lie\". Lying down is ដេក."
+  },
+  {
+   "id": 560,
+   "gloss": "lobster",
+   "km": "បង្កងសមុទ្រ",
+   "note": null
+  },
+  {
+   "id": 561,
+   "gloss": "love",
+   "km": "ស្រឡាញ់",
+   "note": null
+  },
+  {
+   "id": 562,
+   "gloss": "lucky",
+   "km": "សំណាង",
+   "note": null
+  },
+  {
+   "id": 563,
+   "gloss": "magazine",
+   "km": "ទស្សនាវដ្តី",
+   "note": null
+  },
+  {
+   "id": 564,
+   "gloss": "measure",
+   "km": "វាស់",
+   "note": null
+  },
+  {
+   "id": 565,
+   "gloss": "microwave",
+   "km": "មីក្រូវ៉េវ",
+   "note": null
+  },
+  {
+   "id": 566,
+   "gloss": "my",
+   "km": "របស់ខ្ញុំ",
+   "note": null
+  },
+  {
+   "id": 567,
+   "gloss": "neighbor",
+   "km": "អ្នកជិតខាង",
+   "note": null
+  },
+  {
+   "id": 568,
+   "gloss": "number",
+   "km": "លេខ",
+   "note": null
+  },
+  {
+   "id": 569,
+   "gloss": "one",
+   "km": "មួយ",
+   "note": null
+  },
+  {
+   "id": 570,
+   "gloss": "outside",
+   "km": "ខាងក្រៅ",
+   "note": null
+  },
+  {
+   "id": 571,
+   "gloss": "peach",
+   "km": "ផ្លែប៉ែស",
+   "note": null
+  },
+  {
+   "id": 572,
+   "gloss": "pig",
+   "km": "ជ្រូក",
+   "note": null
+  },
+  {
+   "id": 573,
+   "gloss": "polite",
+   "km": "គួរសម",
+   "note": null
+  },
+  {
+   "id": 574,
+   "gloss": "postpone",
+   "km": "ពន្យារពេល",
+   "note": null
+  },
+  {
+   "id": 575,
+   "gloss": "power",
+   "km": "អំណាច",
+   "note": "Ambiguous: also electricity (ភ្លើង)."
+  },
+  {
+   "id": 576,
+   "gloss": "present",
+   "km": "អំណោយ",
+   "note": "Ambiguous: a gift. Also \"now\" (បច្ចុប្បន្ន) or \"to present\" (បង្ហាញ)."
+  },
+  {
+   "id": 577,
+   "gloss": "price",
+   "km": "តម្លៃ",
+   "note": null
+  },
+  {
+   "id": 578,
+   "gloss": "prison",
+   "km": "គុក",
+   "note": null
+  },
+  {
+   "id": 579,
+   "gloss": "push",
+   "km": "រុញ",
+   "note": null
+  },
+  {
+   "id": 580,
+   "gloss": "raccoon",
+   "km": "សត្វរ៉ាកូន",
+   "note": "No Khmer word; North American animal."
+  },
+  {
+   "id": 581,
+   "gloss": "really",
+   "km": "ពិតមែន",
+   "note": null
+  },
+  {
+   "id": 582,
+   "gloss": "reason",
+   "km": "មូលហេតុ",
+   "note": null
+  },
+  {
+   "id": 583,
+   "gloss": "religion",
+   "km": "សាសនា",
+   "note": null
+  },
+  {
+   "id": 584,
+   "gloss": "respect",
+   "km": "គោរព",
+   "note": null
+  },
+  {
+   "id": 585,
+   "gloss": "rule",
+   "km": "ច្បាប់",
+   "note": null
+  },
+  {
+   "id": 586,
+   "gloss": "salad",
+   "km": "សាឡាដ",
+   "note": null
+  },
+  {
+   "id": 587,
+   "gloss": "schedule",
+   "km": "កាលវិភាគ",
+   "note": null
+  },
+  {
+   "id": 588,
+   "gloss": "sell",
+   "km": "លក់",
+   "note": null
+  },
+  {
+   "id": 589,
+   "gloss": "serious",
+   "km": "ធ្ងន់ធ្ងរ / ម៉ឺងម៉ាត់",
+   "note": null
+  },
+  {
+   "id": 590,
+   "gloss": "shower",
+   "km": "ងូតទឹក",
+   "note": null
+  },
+  {
+   "id": 591,
+   "gloss": "single",
+   "km": "នៅលីវ",
+   "note": "Ambiguous: unmarried. Also \"one only\" (តែមួយ)."
+  },
+  {
+   "id": 592,
+   "gloss": "smart",
+   "km": "ឆ្លាត",
+   "note": null
+  },
+  {
+   "id": 593,
+   "gloss": "smile",
+   "km": "ញញឹម",
+   "note": null
+  },
+  {
+   "id": 594,
+   "gloss": "soft",
+   "km": "ទន់",
+   "note": null
+  },
+  {
+   "id": 595,
+   "gloss": "sound",
+   "km": "សំឡេង",
+   "note": null
+  },
+  {
+   "id": 596,
+   "gloss": "soup",
+   "km": "ស៊ុប / សម្ល",
+   "note": null
+  },
+  {
+   "id": 597,
+   "gloss": "spain",
+   "km": "អេស្ប៉ាញ",
+   "note": null
+  },
+  {
+   "id": 598,
+   "gloss": "spray",
+   "km": "បាញ់",
+   "note": null
+  },
+  {
+   "id": 599,
+   "gloss": "squirrel",
+   "km": "កំប្រុក",
+   "note": null
+  },
+  {
+   "id": 600,
+   "gloss": "stomach",
+   "km": "ពោះ",
+   "note": null
+  },
+  {
+   "id": 601,
+   "gloss": "story",
+   "km": "រឿង",
+   "note": null
+  },
+  {
+   "id": 602,
+   "gloss": "strange",
+   "km": "ចម្លែក",
+   "note": null
+  },
+  {
+   "id": 603,
+   "gloss": "street",
+   "km": "ផ្លូវ",
+   "note": null
+  },
+  {
+   "id": 604,
+   "gloss": "stress",
+   "km": "ស្ត្រេស / តានតឹង",
+   "note": null
+  },
+  {
+   "id": 605,
+   "gloss": "strict",
+   "km": "តឹងរ៉ឹង",
+   "note": null
+  },
+  {
+   "id": 606,
+   "gloss": "strong",
+   "km": "ខ្លាំង",
+   "note": null
+  },
+  {
+   "id": 607,
+   "gloss": "sugar",
+   "km": "ស្ករ",
+   "note": null
+  },
+  {
+   "id": 608,
+   "gloss": "summer",
+   "km": "រដូវក្តៅ",
+   "note": null
+  },
+  {
+   "id": 609,
+   "gloss": "suspect",
+   "km": "សង្ស័យ",
+   "note": null
+  },
+  {
+   "id": 610,
+   "gloss": "sweetheart",
+   "km": "សង្សារ",
+   "note": null
+  },
+  {
+   "id": 611,
+   "gloss": "tease",
+   "km": "ចំអក",
+   "note": null
+  },
+  {
+   "id": 612,
+   "gloss": "that",
+   "km": "នោះ",
+   "note": null
+  },
+  {
+   "id": 613,
+   "gloss": "themselves",
+   "km": "ខ្លួនឯង",
+   "note": null
+  },
+  {
+   "id": 614,
+   "gloss": "therapy",
+   "km": "ការព្យាបាល",
+   "note": null
+  },
+  {
+   "id": 615,
+   "gloss": "thirsty",
+   "km": "ស្រេកទឹក",
+   "note": null
+  },
+  {
+   "id": 616,
+   "gloss": "ticket",
+   "km": "សំបុត្រ",
+   "note": null
+  },
+  {
+   "id": 617,
+   "gloss": "top",
+   "km": "កំពូល / ខាងលើ",
+   "note": null
+  },
+  {
+   "id": 618,
+   "gloss": "tuesday",
+   "km": "ថ្ងៃអង្គារ",
+   "note": null
+  },
+  {
+   "id": 619,
+   "gloss": "turkey",
+   "km": "មាន់បារាំង",
+   "note": "Ambiguous: the bird. The country is តួកគី."
+  },
+  {
+   "id": 620,
+   "gloss": "university",
+   "km": "សាកលវិទ្យាល័យ",
+   "note": null
+  },
+  {
+   "id": 621,
+   "gloss": "until",
+   "km": "រហូតដល់",
+   "note": null
+  },
+  {
+   "id": 622,
+   "gloss": "watch",
+   "km": "មើល",
+   "note": "Ambiguous: also a wristwatch (នាឡិកាដៃ)."
+  },
+  {
+   "id": 623,
+   "gloss": "weak",
+   "km": "ខ្សោយ",
+   "note": null
+  },
+  {
+   "id": 624,
+   "gloss": "wedding",
+   "km": "អាពាហ៍ពិពាហ៍",
+   "note": "Everyday: ការរៀបការ."
+  },
+  {
+   "id": 625,
+   "gloss": "will",
+   "km": "នឹង",
+   "note": "Future marker. Not a legal will."
+  },
+  {
+   "id": 626,
+   "gloss": "wind",
+   "km": "ខ្យល់",
+   "note": null
+  },
+  {
+   "id": 627,
+   "gloss": "world",
+   "km": "ពិភពលោក",
+   "note": null
+  },
+  {
+   "id": 628,
+   "gloss": "worry",
+   "km": "ព្រួយបារម្ភ",
+   "note": null
+  },
+  {
+   "id": 629,
+   "gloss": "wow",
+   "km": "អូ៎!",
+   "note": null
+  },
+  {
+   "id": 630,
+   "gloss": "young",
+   "km": "ក្មេង",
+   "note": null
+  },
+  {
+   "id": 631,
+   "gloss": "add",
+   "km": "បន្ថែម",
+   "note": null
+  },
+  {
+   "id": 632,
+   "gloss": "airplane",
+   "km": "យន្តហោះ",
+   "note": null
+  },
+  {
+   "id": 633,
+   "gloss": "already",
+   "km": "រួចហើយ",
+   "note": null
+  },
+  {
+   "id": 634,
+   "gloss": "also",
+   "km": "ផងដែរ",
+   "note": null
+  },
+  {
+   "id": 635,
+   "gloss": "analyze",
+   "km": "វិភាគ",
+   "note": null
+  },
+  {
+   "id": 636,
+   "gloss": "and",
+   "km": "និង",
+   "note": null
+  },
+  {
+   "id": 637,
+   "gloss": "angry",
+   "km": "ខឹង",
+   "note": null
+  },
+  {
+   "id": 638,
+   "gloss": "appear",
+   "km": "លេចឡើង",
+   "note": null
+  },
+  {
+   "id": 639,
+   "gloss": "arm",
+   "km": "ដៃ",
+   "note": null
+  },
+  {
+   "id": 640,
+   "gloss": "army",
+   "km": "កងទ័ព",
+   "note": null
+  },
+  {
+   "id": 641,
+   "gloss": "arrest",
+   "km": "ចាប់ខ្លួន",
+   "note": null
+  },
+  {
+   "id": 642,
+   "gloss": "asia",
+   "km": "អាស៊ី",
+   "note": null
+  },
+  {
+   "id": 643,
+   "gloss": "ask",
+   "km": "សួរ",
+   "note": null
+  },
+  {
+   "id": 644,
+   "gloss": "attitude",
+   "km": "អាកប្បកិរិយា",
+   "note": null
+  },
+  {
+   "id": 645,
+   "gloss": "attract",
+   "km": "ទាក់ទាញ",
+   "note": null
+  },
+  {
+   "id": 646,
+   "gloss": "bald",
+   "km": "ទំពែក",
+   "note": null
+  },
+  {
+   "id": 647,
+   "gloss": "barely",
+   "km": "ស្ទើរតែមិន",
+   "note": null
+  },
+  {
+   "id": 648,
+   "gloss": "baseball",
+   "km": "បេស្បល",
+   "note": null
+  },
+  {
+   "id": 649,
+   "gloss": "beg",
+   "km": "អង្វរ",
+   "note": "Pleading. Begging for money is សុំទាន."
+  },
+  {
+   "id": 650,
+   "gloss": "benefit",
+   "km": "ផលប្រយោជន៍",
+   "note": null
+  },
+  {
+   "id": 651,
+   "gloss": "bite",
+   "km": "ខាំ",
+   "note": null
+  },
+  {
+   "id": 652,
+   "gloss": "blame",
+   "km": "បន្ទោស",
+   "note": null
+  },
+  {
+   "id": 653,
+   "gloss": "boat",
+   "km": "ទូក",
+   "note": null
+  },
+  {
+   "id": 654,
+   "gloss": "body",
+   "km": "រាងកាយ",
+   "note": null
+  },
+  {
+   "id": 655,
+   "gloss": "borrow",
+   "km": "ខ្ចី",
+   "note": null
+  },
+  {
+   "id": 656,
+   "gloss": "boss",
+   "km": "ចៅហ្វាយ",
+   "note": null
+  },
+  {
+   "id": 657,
+   "gloss": "bother",
+   "km": "រំខាន",
+   "note": null
+  },
+  {
+   "id": 658,
+   "gloss": "bottle",
+   "km": "ដប",
+   "note": null
+  },
+  {
+   "id": 659,
+   "gloss": "bottom",
+   "km": "បាត / ខាងក្រោម",
+   "note": null
+  },
+  {
+   "id": 660,
+   "gloss": "brag",
+   "km": "អួត",
+   "note": null
+  },
+  {
+   "id": 661,
+   "gloss": "build",
+   "km": "សាងសង់",
+   "note": null
+  },
+  {
+   "id": 662,
+   "gloss": "bus",
+   "km": "ឡានក្រុង",
+   "note": null
+  },
+  {
+   "id": 663,
+   "gloss": "butter",
+   "km": "ប៊ឺ",
+   "note": null
+  },
+  {
+   "id": 664,
+   "gloss": "calm",
+   "km": "ស្ងប់",
+   "note": null
+  },
+  {
+   "id": 665,
+   "gloss": "cancel",
+   "km": "លុបចោល",
+   "note": null
+  },
+  {
+   "id": 666,
+   "gloss": "candle",
+   "km": "ទៀន",
+   "note": null
+  },
+  {
+   "id": 667,
+   "gloss": "cards",
+   "km": "បៀ",
+   "note": "Playing cards."
+  },
+  {
+   "id": 668,
+   "gloss": "choice",
+   "km": "ជម្រើស",
+   "note": null
+  },
+  {
+   "id": 669,
+   "gloss": "comb",
+   "km": "ក្រាស់",
+   "note": "Also \"to comb\" (សិតសក់)."
+  },
+  {
+   "id": 670,
+   "gloss": "comfortable",
+   "km": "ស្រួល",
+   "note": null
+  },
+  {
+   "id": 671,
+   "gloss": "conflict",
+   "km": "ជម្លោះ",
+   "note": null
+  },
+  {
+   "id": 672,
+   "gloss": "cover",
+   "km": "គ្រប",
+   "note": null
+  },
+  {
+   "id": 673,
+   "gloss": "deodorant",
+   "km": "ថ្នាំបំបាត់ក្លិនខ្លួន",
+   "note": null
+  },
+  {
+   "id": 674,
+   "gloss": "dessert",
+   "km": "បង្អែម",
+   "note": null
+  },
+  {
+   "id": 675,
+   "gloss": "destroy",
+   "km": "បំផ្លាញ",
+   "note": null
+  },
+  {
+   "id": 676,
+   "gloss": "diamond",
+   "km": "ពេជ្រ",
+   "note": null
+  },
+  {
+   "id": 677,
+   "gloss": "dollar",
+   "km": "ដុល្លារ",
+   "note": null
+  },
+  {
+   "id": 678,
+   "gloss": "drawer",
+   "km": "ថត",
+   "note": "Desk drawer (ថតតុ)."
+  },
+  {
+   "id": 679,
+   "gloss": "dream",
+   "km": "សុបិន",
+   "note": "Everyday: យល់សប្តិ."
+  },
+  {
+   "id": 680,
+   "gloss": "drunk",
+   "km": "ស្រវឹង",
+   "note": null
+  },
+  {
+   "id": 681,
+   "gloss": "duck",
+   "km": "ទា",
+   "note": null
+  },
+  {
+   "id": 682,
+   "gloss": "during",
+   "km": "ក្នុងអំឡុង",
+   "note": null
+  },
+  {
+   "id": 683,
+   "gloss": "eagle",
+   "km": "ឥន្ទ្រី",
+   "note": null
+  },
+  {
+   "id": 684,
+   "gloss": "early",
+   "km": "ព្រឹក / មុនម៉ោង",
+   "note": "Ambiguous in Khmer: \"early\" is often មុនម៉ោង or ឆាប់."
+  },
+  {
+   "id": 685,
+   "gloss": "equal",
+   "km": "ស្មើ",
+   "note": null
+  },
+  {
+   "id": 686,
+   "gloss": "every",
+   "km": "រាល់",
+   "note": null
+  },
+  {
+   "id": 687,
+   "gloss": "excited",
+   "km": "រំភើប",
+   "note": null
+  },
+  {
+   "id": 688,
+   "gloss": "exercise",
+   "km": "ហាត់ប្រាណ",
+   "note": null
+  },
+  {
+   "id": 689,
+   "gloss": "experiment",
+   "km": "ពិសោធន៍",
+   "note": null
+  },
+  {
+   "id": 690,
+   "gloss": "expert",
+   "km": "អ្នកជំនាញ",
+   "note": null
+  },
+  {
+   "id": 691,
+   "gloss": "fact",
+   "km": "ការពិត",
+   "note": null
+  },
+  {
+   "id": 692,
+   "gloss": "fear",
+   "km": "ការភ័យខ្លាច",
+   "note": null
+  },
+  {
+   "id": 693,
+   "gloss": "feedback",
+   "km": "មតិកែលម្អ",
+   "note": null
+  },
+  {
+   "id": 694,
+   "gloss": "fold",
+   "km": "បត់",
+   "note": null
+  },
+  {
+   "id": 695,
+   "gloss": "forest",
+   "km": "ព្រៃ",
+   "note": null
+  },
+  {
+   "id": 696,
+   "gloss": "france",
+   "km": "បារាំង",
+   "note": null
+  },
+  {
+   "id": 697,
+   "gloss": "frog",
+   "km": "កង្កែប",
+   "note": null
+  },
+  {
+   "id": 698,
+   "gloss": "funny",
+   "km": "កំប្លែង",
+   "note": null
+  },
+  {
+   "id": 699,
+   "gloss": "garage",
+   "km": "យានដ្ឋាន",
+   "note": null
+  },
+  {
+   "id": 700,
+   "gloss": "goal",
+   "km": "គោលដៅ",
+   "note": "Ambiguous: also a sports goal (គ្រាប់បាល់)."
+  },
+  {
+   "id": 701,
+   "gloss": "golf",
+   "km": "វាយកូនហ្គោល",
+   "note": null
+  },
+  {
+   "id": 702,
+   "gloss": "gone",
+   "km": "បាត់ / ទៅបាត់",
+   "note": null
+  },
+  {
+   "id": 703,
+   "gloss": "gossip",
+   "km": "និយាយដើម",
+   "note": null
+  },
+  {
+   "id": 704,
+   "gloss": "grandmother",
+   "km": "យាយ",
+   "note": null
+  },
+  {
+   "id": 705,
+   "gloss": "grapes",
+   "km": "ទំពាំងបាយជូរ",
+   "note": null
+  },
+  {
+   "id": 706,
+   "gloss": "group",
+   "km": "ក្រុម",
+   "note": null
+  },
+  {
+   "id": 707,
+   "gloss": "guilty",
+   "km": "មានទោស",
+   "note": null
+  },
+  {
+   "id": 708,
+   "gloss": "hamburger",
+   "km": "ហាំប៊ឺហ្គឺ",
+   "note": null
+  },
+  {
+   "id": 709,
+   "gloss": "hate",
+   "km": "ស្អប់",
+   "note": null
+  },
+  {
+   "id": 710,
+   "gloss": "head",
+   "km": "ក្បាល",
+   "note": null
+  },
+  {
+   "id": 711,
+   "gloss": "her",
+   "km": "នាង / របស់នាង",
+   "note": null
+  },
+  {
+   "id": 712,
+   "gloss": "horse",
+   "km": "សេះ",
+   "note": null
+  },
+  {
+   "id": 713,
+   "gloss": "ignore",
+   "km": "មិនអើពើ",
+   "note": null
+  },
+  {
+   "id": 714,
+   "gloss": "impossible",
+   "km": "មិនអាចទៅរួច",
+   "note": null
+  },
+  {
+   "id": 715,
+   "gloss": "in",
+   "km": "ក្នុង",
+   "note": null
+  },
+  {
+   "id": 716,
+   "gloss": "independent",
+   "km": "ឯករាជ្យ",
+   "note": null
+  },
+  {
+   "id": 717,
+   "gloss": "inside",
+   "km": "ខាងក្នុង",
+   "note": null
+  },
+  {
+   "id": 718,
+   "gloss": "insurance",
+   "km": "ធានារ៉ាប់រង",
+   "note": null
+  },
+  {
+   "id": 719,
+   "gloss": "island",
+   "km": "កោះ",
+   "note": null
+  },
+  {
+   "id": 720,
+   "gloss": "lecture",
+   "km": "ការបង្រៀន",
+   "note": null
+  },
+  {
+   "id": 721,
+   "gloss": "lesson",
+   "km": "មេរៀន",
+   "note": null
+  },
+  {
+   "id": 722,
+   "gloss": "limit",
+   "km": "ដែនកំណត់",
+   "note": null
+  },
+  {
+   "id": 723,
+   "gloss": "lion",
+   "km": "សិង្ហ",
+   "note": "Everyday: តោ."
+  },
+  {
+   "id": 724,
+   "gloss": "listen",
+   "km": "ស្តាប់",
+   "note": null
+  },
+  {
+   "id": 725,
+   "gloss": "march",
+   "km": "ខែមីនា",
+   "note": "Ambiguous: the month. Also \"to march\" (ដើរក្បួន)."
+  },
+  {
+   "id": 726,
+   "gloss": "math",
+   "km": "គណិតវិទ្យា",
+   "note": null
+  },
+  {
+   "id": 727,
+   "gloss": "maybe",
+   "km": "ប្រហែល",
+   "note": null
+  },
+  {
+   "id": 728,
+   "gloss": "mechanic",
+   "km": "ជាងម៉ាស៊ីន",
+   "note": null
+  },
+  {
+   "id": 729,
+   "gloss": "mom",
+   "km": "ម៉ាក់",
+   "note": null
+  },
+  {
+   "id": 730,
+   "gloss": "mouse",
+   "km": "កណ្តុរ",
+   "note": "Ambiguous: also a computer mouse (ម៉ៅស៍)."
+  },
+  {
+   "id": 731,
+   "gloss": "much",
+   "km": "ច្រើន",
+   "note": null
+  },
+  {
+   "id": 732,
+   "gloss": "muscle",
+   "km": "សាច់ដុំ",
+   "note": null
+  },
+  {
+   "id": 733,
+   "gloss": "museum",
+   "km": "សារមន្ទីរ",
+   "note": null
+  },
+  {
+   "id": 734,
+   "gloss": "must",
+   "km": "ត្រូវតែ",
+   "note": null
+  },
+  {
+   "id": 735,
+   "gloss": "mustache",
+   "km": "ពុកមាត់",
+   "note": null
+  },
+  {
+   "id": 736,
+   "gloss": "negative",
+   "km": "អវិជ្ជមាន",
+   "note": null
+  },
+  {
+   "id": 737,
+   "gloss": "nervous",
+   "km": "ភ័យ",
+   "note": null
+  },
+  {
+   "id": 738,
+   "gloss": "neutral",
+   "km": "អព្យាក្រឹត",
+   "note": null
+  },
+  {
+   "id": 739,
+   "gloss": "nose",
+   "km": "ច្រមុះ",
+   "note": null
+  },
+  {
+   "id": 740,
+   "gloss": "often",
+   "km": "ញឹកញាប់",
+   "note": null
+  },
+  {
+   "id": 741,
+   "gloss": "operate",
+   "km": "វះកាត់",
+   "note": "Ambiguous: surgery. Operating a machine is បញ្ជា / ប្រើ."
+  },
+  {
+   "id": 742,
+   "gloss": "opinion",
+   "km": "មតិ",
+   "note": null
+  },
+  {
+   "id": 743,
+   "gloss": "other",
+   "km": "ផ្សេង",
+   "note": null
+  },
+  {
+   "id": 744,
+   "gloss": "pass",
+   "km": "ឆ្លង / ជាប់",
+   "note": "Ambiguous: pass by (ឆ្លង), pass an exam (ជាប់), hand over (ហុច)."
+  },
+  {
+   "id": 745,
+   "gloss": "pillow",
+   "km": "ខ្នើយ",
+   "note": null
+  },
+  {
+   "id": 746,
+   "gloss": "prepare",
+   "km": "រៀបចំ",
+   "note": null
+  },
+  {
+   "id": 747,
+   "gloss": "pretty",
+   "km": "ស្អាត",
+   "note": null
+  },
+  {
+   "id": 748,
+   "gloss": "priest",
+   "km": "បូជាចារ្យ",
+   "note": "Christian priest. A Buddhist monk is ព្រះសង្ឃ."
+  },
+  {
+   "id": 749,
+   "gloss": "program",
+   "km": "កម្មវិធី",
+   "note": null
+  },
+  {
+   "id": 750,
+   "gloss": "promise",
+   "km": "សន្យា",
+   "note": null
+  },
+  {
+   "id": 751,
+   "gloss": "put",
+   "km": "ដាក់",
+   "note": null
+  },
+  {
+   "id": 752,
+   "gloss": "queen",
+   "km": "មហាក្សត្រី",
+   "note": null
+  },
+  {
+   "id": 753,
+   "gloss": "quit",
+   "km": "ឈប់",
+   "note": null
+  },
+  {
+   "id": 754,
+   "gloss": "radio",
+   "km": "វិទ្យុ",
+   "note": null
+  },
+  {
+   "id": 755,
+   "gloss": "rat",
+   "km": "កណ្តុរ",
+   "note": "Same Khmer word as mouse."
+  },
+  {
+   "id": 756,
+   "gloss": "reject",
+   "km": "បដិសេធ",
+   "note": null
+  },
+  {
+   "id": 757,
+   "gloss": "require",
+   "km": "តម្រូវ",
+   "note": null
+  },
+  {
+   "id": 758,
+   "gloss": "rest",
+   "km": "សម្រាក",
+   "note": null
+  },
+  {
+   "id": 759,
+   "gloss": "retire",
+   "km": "ចូលនិវត្តន៍",
+   "note": null
+  },
+  {
+   "id": 760,
+   "gloss": "rise",
+   "km": "ឡើង",
+   "note": null
+  },
+  {
+   "id": 761,
+   "gloss": "river",
+   "km": "ទន្លេ",
+   "note": null
+  },
+  {
+   "id": 762,
+   "gloss": "rough",
+   "km": "គ្រើម",
+   "note": null
+  },
+  {
+   "id": 763,
+   "gloss": "see",
+   "km": "ឃើញ",
+   "note": null
+  },
+  {
+   "id": 764,
+   "gloss": "seem",
+   "km": "ហាក់ដូចជា",
+   "note": null
+  },
+  {
+   "id": 765,
+   "gloss": "send",
+   "km": "ផ្ញើ",
+   "note": null
+  },
+  {
+   "id": 766,
+   "gloss": "sew",
+   "km": "ដេរ",
+   "note": null
+  },
+  {
+   "id": 767,
+   "gloss": "sheep",
+   "km": "ចៀម",
+   "note": null
+  },
+  {
+   "id": 768,
+   "gloss": "shine",
+   "km": "ភ្លឺ",
+   "note": null
+  },
+  {
+   "id": 769,
+   "gloss": "shock",
+   "km": "ភ្ញាក់ផ្អើល",
+   "note": null
+  },
+  {
+   "id": 770,
+   "gloss": "should",
+   "km": "គួរ",
+   "note": null
+  },
+  {
+   "id": 771,
+   "gloss": "silent",
+   "km": "ស្ងៀម",
+   "note": null
+  },
+  {
+   "id": 772,
+   "gloss": "skinny",
+   "km": "ស្គម",
+   "note": null
+  },
+  {
+   "id": 773,
+   "gloss": "skirt",
+   "km": "សំពត់",
+   "note": null
+  },
+  {
+   "id": 774,
+   "gloss": "sky",
+   "km": "មេឃ",
+   "note": null
+  },
+  {
+   "id": 775,
+   "gloss": "sour",
+   "km": "ជូរ",
+   "note": null
+  },
+  {
+   "id": 776,
+   "gloss": "special",
+   "km": "ពិសេស",
+   "note": null
+  },
+  {
+   "id": 777,
+   "gloss": "spirit",
+   "km": "វិញ្ញាណ",
+   "note": null
+  },
+  {
+   "id": 778,
+   "gloss": "staff",
+   "km": "បុគ្គលិក",
+   "note": null
+  },
+  {
+   "id": 779,
+   "gloss": "stand",
+   "km": "ឈរ",
+   "note": null
+  },
+  {
+   "id": 780,
+   "gloss": "steal",
+   "km": "លួច",
+   "note": null
+  },
+  {
+   "id": 781,
+   "gloss": "stop",
+   "km": "ឈប់",
+   "note": null
+  },
+  {
+   "id": 782,
+   "gloss": "stupid",
+   "km": "ល្ងង់",
+   "note": null
+  },
+  {
+   "id": 783,
+   "gloss": "summon",
+   "km": "កោះហៅ",
+   "note": null
+  },
+  {
+   "id": 784,
+   "gloss": "sunrise",
+   "km": "ថ្ងៃរះ",
+   "note": null
+  },
+  {
+   "id": 785,
+   "gloss": "swallow",
+   "km": "លេប",
+   "note": "Verb. Not the bird."
+  },
+  {
+   "id": 786,
+   "gloss": "television",
+   "km": "ទូរទស្សន៍",
+   "note": null
+  },
+  {
+   "id": 787,
+   "gloss": "to",
+   "km": "ទៅ / ដល់",
+   "note": null
+  },
+  {
+   "id": 788,
+   "gloss": "together",
+   "km": "ជាមួយគ្នា",
+   "note": null
+  },
+  {
+   "id": 789,
+   "gloss": "translate",
+   "km": "បកប្រែ",
+   "note": null
+  },
+  {
+   "id": 790,
+   "gloss": "triangle",
+   "km": "ត្រីកោណ",
+   "note": null
+  },
+  {
+   "id": 791,
+   "gloss": "turtle",
+   "km": "អណ្តើក",
+   "note": null
+  },
+  {
+   "id": 792,
+   "gloss": "underwear",
+   "km": "ខោអាវទ្រនាប់",
+   "note": null
+  },
+  {
+   "id": 793,
+   "gloss": "up",
+   "km": "ឡើង / លើ",
+   "note": null
+  },
+  {
+   "id": 794,
+   "gloss": "upset",
+   "km": "ខកចិត្ត",
+   "note": null
+  },
+  {
+   "id": 795,
+   "gloss": "violin",
+   "km": "វីយូឡុង",
+   "note": null
+  },
+  {
+   "id": 796,
+   "gloss": "volunteer",
+   "km": "ស្ម័គ្រចិត្ត",
+   "note": null
+  },
+  {
+   "id": 797,
+   "gloss": "warm",
+   "km": "កក់ក្តៅ",
+   "note": null
+  },
+  {
+   "id": 798,
+   "gloss": "warn",
+   "km": "ព្រមាន",
+   "note": null
+  },
+  {
+   "id": 799,
+   "gloss": "wash",
+   "km": "លាង",
+   "note": "Washing clothes is បោក."
+  },
+  {
+   "id": 800,
+   "gloss": "wine",
+   "km": "ស្រាទំពាំងបាយជូរ",
+   "note": null
+  },
+  {
+   "id": 801,
+   "gloss": "witness",
+   "km": "សាក្សី",
+   "note": null
+  },
+  {
+   "id": 802,
+   "gloss": "wood",
+   "km": "ឈើ",
+   "note": null
+  },
+  {
+   "id": 803,
+   "gloss": "zero",
+   "km": "សូន្យ",
+   "note": null
+  },
+  {
+   "id": 804,
+   "gloss": "across",
+   "km": "ឆ្លងកាត់",
+   "note": null
+  },
+  {
+   "id": 805,
+   "gloss": "actor",
+   "km": "តារាសម្តែង",
+   "note": null
+  },
+  {
+   "id": 806,
+   "gloss": "agree",
+   "km": "យល់ព្រម",
+   "note": null
+  },
+  {
+   "id": 807,
+   "gloss": "alarm",
+   "km": "សំឡេងរោទ៍",
+   "note": null
+  },
+  {
+   "id": 808,
+   "gloss": "allergy",
+   "km": "អាឡែហ្ស៊ី",
+   "note": null
+  },
+  {
+   "id": 809,
+   "gloss": "almost",
+   "km": "ស្ទើរតែ",
+   "note": null
+  },
+  {
+   "id": 810,
+   "gloss": "announce",
+   "km": "ប្រកាស",
+   "note": null
+  },
+  {
+   "id": 811,
+   "gloss": "apartment",
+   "km": "ផ្ទះល្វែង",
+   "note": "Also ខុនដូ / អាផាតមិន."
+  },
+  {
+   "id": 812,
+   "gloss": "attention",
+   "km": "ការយកចិត្តទុកដាក់",
+   "note": null
+  },
+  {
+   "id": 813,
+   "gloss": "audience",
+   "km": "ទស្សនិកជន",
+   "note": null
+  },
+  {
+   "id": 814,
+   "gloss": "august",
+   "km": "ខែសីហា",
+   "note": null
+  },
+  {
+   "id": 815,
+   "gloss": "autumn",
+   "km": "រដូវស្លឹកឈើជ្រុះ",
+   "note": "Cambodia has no autumn season."
+  },
+  {
+   "id": 816,
+   "gloss": "away",
+   "km": "ឆ្ងាយ / ចេញ",
+   "note": null
+  },
+  {
+   "id": 817,
+   "gloss": "beautiful",
+   "km": "ស្អាត",
+   "note": null
+  },
+  {
+   "id": 818,
+   "gloss": "become",
+   "km": "ក្លាយជា",
+   "note": null
+  },
+  {
+   "id": 819,
+   "gloss": "below",
+   "km": "ខាងក្រោម",
+   "note": null
+  },
+  {
+   "id": 820,
+   "gloss": "best",
+   "km": "ល្អបំផុត",
+   "note": null
+  },
+  {
+   "id": 821,
+   "gloss": "bet",
+   "km": "ភ្នាល់",
+   "note": null
+  },
+  {
+   "id": 822,
+   "gloss": "bicycle",
+   "km": "កង់",
+   "note": null
+  },
+  {
+   "id": 823,
+   "gloss": "biology",
+   "km": "ជីវវិទ្យា",
+   "note": null
+  },
+  {
+   "id": 824,
+   "gloss": "boyfriend",
+   "km": "សង្សារប្រុស",
+   "note": null
+  },
+  {
+   "id": 825,
+   "gloss": "break",
+   "km": "បំបែក",
+   "note": "Ambiguous: also \"take a break\" (សម្រាក)."
+  },
+  {
+   "id": 826,
+   "gloss": "bridge",
+   "km": "ស្ពាន",
+   "note": null
+  },
+  {
+   "id": 827,
+   "gloss": "brush",
+   "km": "ច្រាស",
+   "note": null
+  },
+  {
+   "id": 828,
+   "gloss": "building",
+   "km": "អគារ",
+   "note": null
+  },
+  {
+   "id": 829,
+   "gloss": "busy",
+   "km": "រវល់",
+   "note": null
+  },
+  {
+   "id": 830,
+   "gloss": "camera",
+   "km": "កាមេរ៉ា",
+   "note": null
+  },
+  {
+   "id": 831,
+   "gloss": "camp",
+   "km": "បោះជំរំ",
+   "note": null
+  },
+  {
+   "id": 832,
+   "gloss": "caption",
+   "km": "ចំណងជើងរង",
+   "note": "Subtitles / captions on video."
+  },
+  {
+   "id": 833,
+   "gloss": "care",
+   "km": "យកចិត្តទុកដាក់",
+   "note": "Also \"take care of\" (មើលថែ)."
+  },
+  {
+   "id": 834,
+   "gloss": "carry",
+   "km": "កាន់ / យួរ",
+   "note": null
+  },
+  {
+   "id": 835,
+   "gloss": "celebrate",
+   "km": "អបអរ",
+   "note": null
+  },
+  {
+   "id": 836,
+   "gloss": "certificate",
+   "km": "វិញ្ញាបនបត្រ",
+   "note": null
+  },
+  {
+   "id": 837,
+   "gloss": "chain",
+   "km": "ច្រវាក់",
+   "note": null
+  },
+  {
+   "id": 838,
+   "gloss": "chance",
+   "km": "ឱកាស",
+   "note": null
+  },
+  {
+   "id": 839,
+   "gloss": "character",
+   "km": "តួអង្គ",
+   "note": "Ambiguous: a story character. Personality is ចរិត."
+  },
+  {
+   "id": 840,
+   "gloss": "chase",
+   "km": "ដេញ",
+   "note": null
+  },
+  {
+   "id": 841,
+   "gloss": "classroom",
+   "km": "ថ្នាក់រៀន",
+   "note": null
+  },
+  {
+   "id": 842,
+   "gloss": "clear",
+   "km": "ច្បាស់",
+   "note": null
+  },
+  {
+   "id": 843,
+   "gloss": "climb",
+   "km": "ឡើង",
+   "note": null
+  },
+  {
+   "id": 844,
+   "gloss": "command",
+   "km": "បញ្ជា",
+   "note": null
+  },
+  {
+   "id": 845,
+   "gloss": "community",
+   "km": "សហគមន៍",
+   "note": null
+  },
+  {
+   "id": 846,
+   "gloss": "complain",
+   "km": "ត្អូញត្អែរ",
+   "note": null
+  },
+  {
+   "id": 847,
+   "gloss": "compromise",
+   "km": "សម្របសម្រួល",
+   "note": null
+  },
+  {
+   "id": 848,
+   "gloss": "contribute",
+   "km": "រួមចំណែក",
+   "note": null
+  },
+  {
+   "id": 849,
+   "gloss": "cop",
+   "km": "ប៉ូលិស",
+   "note": null
+  },
+  {
+   "id": 850,
+   "gloss": "cost",
+   "km": "តម្លៃ",
+   "note": null
+  },
+  {
+   "id": 851,
+   "gloss": "couch",
+   "km": "សាឡុង",
+   "note": null
+  },
+  {
+   "id": 852,
+   "gloss": "cracker",
+   "km": "នំក្រៀប",
+   "note": null
+  },
+  {
+   "id": 853,
+   "gloss": "curious",
+   "km": "ចង់ដឹង",
+   "note": null
+  },
+  {
+   "id": 854,
+   "gloss": "curriculum",
+   "km": "កម្មវិធីសិក្សា",
+   "note": null
+  },
+  {
+   "id": 855,
+   "gloss": "dad",
+   "km": "ប៉ា",
+   "note": null
+  },
+  {
+   "id": 856,
+   "gloss": "deny",
+   "km": "បដិសេធ",
+   "note": null
+  },
+  {
+   "id": 857,
+   "gloss": "describe",
+   "km": "ពិពណ៌នា",
+   "note": null
+  },
+  {
+   "id": 858,
+   "gloss": "diaper",
+   "km": "កន្ទបទារក",
+   "note": null
+  },
+  {
+   "id": 859,
+   "gloss": "diarrhea",
+   "km": "រាគ",
+   "note": null
+  },
+  {
+   "id": 860,
+   "gloss": "disagree",
+   "km": "មិនយល់ស្រប",
+   "note": null
+  },
+  {
+   "id": 861,
+   "gloss": "dissolve",
+   "km": "រលាយ",
+   "note": null
+  },
+  {
+   "id": 862,
+   "gloss": "divide",
+   "km": "ចែក",
+   "note": null
+  },
+  {
+   "id": 863,
+   "gloss": "dolphin",
+   "km": "ផ្សោត",
+   "note": null
+  },
+  {
+   "id": 864,
+   "gloss": "double",
+   "km": "ទ្វេដង",
+   "note": null
+  },
+  {
+   "id": 865,
+   "gloss": "doubt",
+   "km": "សង្ស័យ",
+   "note": null
+  },
+  {
+   "id": 866,
+   "gloss": "dumb",
+   "km": "ល្ងង់",
+   "note": "Means \"stupid\". Do not use for people who cannot speak."
+  },
+  {
+   "id": 867,
+   "gloss": "earth",
+   "km": "ផែនដី",
+   "note": "Ambiguous: planet. Soil is ដី."
+  },
+  {
+   "id": 868,
+   "gloss": "earthquake",
+   "km": "រញ្ជួយដី",
+   "note": null
+  },
+  {
+   "id": 869,
+   "gloss": "eight",
+   "km": "ប្រាំបី",
+   "note": null
+  },
+  {
+   "id": 870,
+   "gloss": "embarrass",
+   "km": "ខ្មាស់",
+   "note": null
+  },
+  {
+   "id": 871,
+   "gloss": "emotion",
+   "km": "អារម្មណ៍",
+   "note": null
+  },
+  {
+   "id": 872,
+   "gloss": "encourage",
+   "km": "លើកទឹកចិត្ត",
+   "note": null
+  },
+  {
+   "id": 873,
+   "gloss": "energy",
+   "km": "ថាមពល",
+   "note": null
+  },
+  {
+   "id": 874,
+   "gloss": "enough",
+   "km": "គ្រប់គ្រាន់",
+   "note": null
+  },
+  {
+   "id": 875,
+   "gloss": "evaluate",
+   "km": "វាយតម្លៃ",
+   "note": null
+  },
+  {
+   "id": 876,
+   "gloss": "evidence",
+   "km": "ភស្តុតាង",
+   "note": null
+  },
+  {
+   "id": 877,
+   "gloss": "exact",
+   "km": "ពិតប្រាកដ",
+   "note": null
+  },
+  {
+   "id": 878,
+   "gloss": "exaggerate",
+   "km": "និយាយបំផ្លើស",
+   "note": null
+  },
+  {
+   "id": 879,
+   "gloss": "expect",
+   "km": "រំពឹង",
+   "note": null
+  },
+  {
+   "id": 880,
+   "gloss": "fancy",
+   "km": "ប្រណិត",
+   "note": null
+  },
+  {
+   "id": 881,
+   "gloss": "favorite",
+   "km": "ដែលចូលចិត្តបំផុត",
+   "note": null
+  },
+  {
+   "id": 882,
+   "gloss": "finally",
+   "km": "ទីបំផុត",
+   "note": null
+  },
+  {
+   "id": 883,
+   "gloss": "fox",
+   "km": "កញ្ជ្រោង",
+   "note": null
+  },
+  {
+   "id": 884,
+   "gloss": "french",
+   "km": "ភាសាបារាំង",
+   "note": "Also \"French person\" (ជនជាតិបារាំង)."
+  },
+  {
+   "id": 885,
+   "gloss": "fruit",
+   "km": "ផ្លែឈើ",
+   "note": null
+  },
+  {
+   "id": 886,
+   "gloss": "function",
+   "km": "មុខងារ",
+   "note": null
+  },
+  {
+   "id": 887,
+   "gloss": "gather",
+   "km": "ប្រមូលផ្តុំ",
+   "note": null
+  },
+  {
+   "id": 888,
+   "gloss": "germany",
+   "km": "អាល្លឺម៉ង់",
+   "note": null
+  },
+  {
+   "id": 889,
+   "gloss": "gloves",
+   "km": "ស្រោមដៃ",
+   "note": null
+  },
+  {
+   "id": 890,
+   "gloss": "goat",
+   "km": "ពពែ",
+   "note": null
+  },
+  {
+   "id": 891,
+   "gloss": "goodbye",
+   "km": "លាហើយ",
+   "note": null
+  },
+  {
+   "id": 892,
+   "gloss": "grow",
+   "km": "លូតលាស់",
+   "note": null
+  },
+  {
+   "id": 893,
+   "gloss": "gum",
+   "km": "ស្ករកៅស៊ូ",
+   "note": "Chewing gum. Not gums (អញ្ចាញធ្មេញ)."
+  },
+  {
+   "id": 894,
+   "gloss": "half",
+   "km": "ពាក់កណ្តាល",
+   "note": null
+  },
+  {
+   "id": 895,
+   "gloss": "hawaii",
+   "km": "ហាវ៉ៃ",
+   "note": null
+  },
+  {
+   "id": 896,
+   "gloss": "herself",
+   "km": "ខ្លួននាង",
+   "note": null
+  },
+  {
+   "id": 897,
+   "gloss": "highway",
+   "km": "ផ្លូវជាតិ",
+   "note": null
+  },
+  {
+   "id": 898,
+   "gloss": "homework",
+   "km": "កិច្ចការផ្ទះ",
+   "note": null
+  },
+  {
+   "id": 899,
+   "gloss": "honor",
+   "km": "កិត្តិយស",
+   "note": null
+  },
+  {
+   "id": 900,
+   "gloss": "ice cream",
+   "km": "ការ៉េម",
+   "note": null
+  },
+  {
+   "id": 901,
+   "gloss": "if",
+   "km": "បើ",
+   "note": null
+  },
+  {
+   "id": 902,
+   "gloss": "increase",
+   "km": "កើនឡើង",
+   "note": null
+  },
+  {
+   "id": 903,
+   "gloss": "india",
+   "km": "ឥណ្ឌា",
+   "note": null
+  },
+  {
+   "id": 904,
+   "gloss": "information",
+   "km": "ព័ត៌មាន",
+   "note": null
+  },
+  {
+   "id": 905,
+   "gloss": "interpret",
+   "km": "បកប្រែ",
+   "note": "Interpreting between languages, incl. sign language."
+  },
+  {
+   "id": 906,
+   "gloss": "interview",
+   "km": "សម្ភាសន៍",
+   "note": null
+  },
+  {
+   "id": 907,
+   "gloss": "invite",
+   "km": "អញ្ជើញ",
+   "note": null
+  },
+  {
+   "id": 908,
+   "gloss": "israel",
+   "km": "អ៊ីស្រាអែល",
+   "note": null
+  },
+  {
+   "id": 909,
+   "gloss": "jesus",
+   "km": "ព្រះយេស៊ូ",
+   "note": null
+  },
+  {
+   "id": 910,
+   "gloss": "keep",
+   "km": "រក្សា / ទុក",
+   "note": null
+  },
+  {
+   "id": 911,
+   "gloss": "keyboard",
+   "km": "ក្តារចុច",
+   "note": null
+  },
+  {
+   "id": 912,
+   "gloss": "land",
+   "km": "ដី",
+   "note": "Ambiguous: also \"to land\" (ចុះចត)."
+  },
+  {
+   "id": 913,
+   "gloss": "lawyer",
+   "km": "មេធាវី",
+   "note": null
+  },
+  {
+   "id": 914,
+   "gloss": "lead",
+   "km": "ដឹកនាំ",
+   "note": null
+  },
+  {
+   "id": 915,
+   "gloss": "lesbian",
+   "km": "ស្ត្រីស្រឡាញ់ភេទដូចគ្នា",
+   "note": null
+  },
+  {
+   "id": 916,
+   "gloss": "line",
+   "km": "បន្ទាត់",
+   "note": "Ambiguous: also a queue (ជួរ)."
+  },
+  {
+   "id": 917,
+   "gloss": "lock",
+   "km": "ចាក់សោ",
+   "note": null
+  },
+  {
+   "id": 918,
+   "gloss": "loud",
+   "km": "ខ្លាំង / លឺខ្លាំង",
+   "note": null
+  },
+  {
+   "id": 919,
+   "gloss": "lousy",
+   "km": "អន់",
+   "note": null
+  },
+  {
+   "id": 920,
+   "gloss": "lunch",
+   "km": "អាហារថ្ងៃត្រង់",
+   "note": null
+  },
+  {
+   "id": 921,
+   "gloss": "machine",
+   "km": "ម៉ាស៊ីន",
+   "note": null
+  },
+  {
+   "id": 922,
+   "gloss": "mad",
+   "km": "ខឹង",
+   "note": "\"Angry\". Not \"insane\" (ឆ្កួត)."
+  },
+  {
+   "id": 923,
+   "gloss": "memorize",
+   "km": "ទន្ទេញ",
+   "note": null
+  },
+  {
+   "id": 924,
+   "gloss": "minus",
+   "km": "ដក",
+   "note": null
+  },
+  {
+   "id": 925,
+   "gloss": "monday",
+   "km": "ថ្ងៃច័ន្ទ",
+   "note": null
+  },
+  {
+   "id": 926,
+   "gloss": "mountain",
+   "km": "ភ្នំ",
+   "note": null
+  },
+  {
+   "id": 927,
+   "gloss": "mouth",
+   "km": "មាត់",
+   "note": null
+  },
+  {
+   "id": 928,
+   "gloss": "mushroom",
+   "km": "ផ្សិត",
+   "note": null
+  },
+  {
+   "id": 929,
+   "gloss": "napkin",
+   "km": "ក្រដាសជូតមាត់",
+   "note": null
+  },
+  {
+   "id": 930,
+   "gloss": "neck",
+   "km": "ក",
+   "note": null
+  },
+  {
+   "id": 931,
+   "gloss": "next",
+   "km": "បន្ទាប់",
+   "note": null
+  },
+  {
+   "id": 932,
+   "gloss": "ocean",
+   "km": "មហាសមុទ្រ",
+   "note": null
+  },
+  {
+   "id": 933,
+   "gloss": "open",
+   "km": "បើក",
+   "note": null
+  },
+  {
+   "id": 934,
+   "gloss": "overwhelm",
+   "km": "លើសកម្លាំង",
+   "note": "Feeling overwhelmed."
+  },
+  {
+   "id": 935,
+   "gloss": "owe",
+   "km": "ជំពាក់",
+   "note": null
+  },
+  {
+   "id": 936,
+   "gloss": "page",
+   "km": "ទំព័រ",
+   "note": null
+  },
+  {
+   "id": 937,
+   "gloss": "pain",
+   "km": "ការឈឺចាប់",
+   "note": null
+  },
+  {
+   "id": 938,
+   "gloss": "parade",
+   "km": "ក្បួនដង្ហែ",
+   "note": null
+  },
+  {
+   "id": 939,
+   "gloss": "parents",
+   "km": "ឪពុកម្តាយ",
+   "note": null
+  },
+  {
+   "id": 940,
+   "gloss": "perfect",
+   "km": "ល្អឥតខ្ចោះ",
+   "note": null
+  },
+  {
+   "id": 941,
+   "gloss": "period",
+   "km": "រយៈពេល",
+   "note": "Ambiguous: a time period, full stop (ចុច) or menstruation (រដូវ)."
+  },
+  {
+   "id": 942,
+   "gloss": "philosophy",
+   "km": "ទស្សនវិជ្ជា",
+   "note": null
+  },
+  {
+   "id": 943,
+   "gloss": "photographer",
+   "km": "អ្នកថតរូប",
+   "note": null
+  },
+  {
+   "id": 944,
+   "gloss": "place",
+   "km": "កន្លែង",
+   "note": null
+  },
+  {
+   "id": 945,
+   "gloss": "policy",
+   "km": "គោលនយោបាយ",
+   "note": null
+  },
+  {
+   "id": 946,
+   "gloss": "popular",
+   "km": "ពេញនិយម",
+   "note": null
+  },
+  {
+   "id": 947,
+   "gloss": "pray",
+   "km": "អធិស្ឋាន",
+   "note": null
+  },
+  {
+   "id": 948,
+   "gloss": "predict",
+   "km": "ទស្សន៍ទាយ",
+   "note": null
+  },
+  {
+   "id": 949,
+   "gloss": "presentation",
+   "km": "បទបង្ហាញ",
+   "note": null
+  },
+  {
+   "id": 950,
+   "gloss": "print",
+   "km": "បោះពុម្ព",
+   "note": null
+  },
+  {
+   "id": 951,
+   "gloss": "printer",
+   "km": "ម៉ាស៊ីនបោះពុម្ព",
+   "note": null
+  },
+  {
+   "id": 952,
+   "gloss": "private",
+   "km": "ឯកជន",
+   "note": null
+  },
+  {
+   "id": 953,
+   "gloss": "procrastinate",
+   "km": "ពន្យារពេលធ្វើ",
+   "note": null
+  },
+  {
+   "id": 954,
+   "gloss": "project",
+   "km": "គម្រោង",
+   "note": null
+  },
+  {
+   "id": 955,
+   "gloss": "protect",
+   "km": "ការពារ",
+   "note": null
+  },
+  {
+   "id": 956,
+   "gloss": "prove",
+   "km": "បញ្ជាក់",
+   "note": null
+  },
+  {
+   "id": 957,
+   "gloss": "provide",
+   "km": "ផ្តល់",
+   "note": null
+  },
+  {
+   "id": 958,
+   "gloss": "psychology",
+   "km": "ចិត្តវិទ្យា",
+   "note": null
+  },
+  {
+   "id": 959,
+   "gloss": "punish",
+   "km": "ដាក់ទោស",
+   "note": null
+  },
+  {
+   "id": 960,
+   "gloss": "puzzled",
+   "km": "ងឿងឆ្ងល់",
+   "note": null
+  },
+  {
+   "id": 961,
+   "gloss": "question",
+   "km": "សំណួរ",
+   "note": null
+  },
+  {
+   "id": 962,
+   "gloss": "quick",
+   "km": "រហ័ស",
+   "note": null
+  },
+  {
+   "id": 963,
+   "gloss": "rainbow",
+   "km": "ឥន្ទធនូ",
+   "note": null
+  },
+  {
+   "id": 964,
+   "gloss": "rake",
+   "km": "ឈ្នាស",
+   "note": null
+  },
+  {
+   "id": 965,
+   "gloss": "rehearse",
+   "km": "សមសម្តែង",
+   "note": null
+  },
+  {
+   "id": 966,
+   "gloss": "remove",
+   "km": "ដកចេញ",
+   "note": null
+  },
+  {
+   "id": 967,
+   "gloss": "revenge",
+   "km": "សងសឹក",
+   "note": null
+  },
+  {
+   "id": 968,
+   "gloss": "review",
+   "km": "ពិនិត្យឡើងវិញ",
+   "note": "Also \"revise for exams\" (រំលឹកមេរៀន)."
+  },
+  {
+   "id": 969,
+   "gloss": "rich",
+   "km": "អ្នកមាន",
+   "note": null
+  },
+  {
+   "id": 970,
+   "gloss": "roof",
+   "km": "ដំបូល",
+   "note": null
+  },
+  {
+   "id": 971,
+   "gloss": "rooster",
+   "km": "មាន់ឈ្មោល",
+   "note": null
+  },
+  {
+   "id": 972,
+   "gloss": "rude",
+   "km": "គ្មានសុជីវធម៌",
+   "note": null
+  },
+  {
+   "id": 973,
+   "gloss": "say",
+   "km": "និយាយ",
+   "note": null
+  },
+  {
+   "id": 974,
+   "gloss": "scientist",
+   "km": "អ្នកវិទ្យាសាស្ត្រ",
+   "note": null
+  },
+  {
+   "id": 975,
+   "gloss": "scotland",
+   "km": "ស្កុតឡែន",
+   "note": null
+  },
+  {
+   "id": 976,
+   "gloss": "screwdriver",
+   "km": "ទួណឺវីស",
+   "note": null
+  },
+  {
+   "id": 977,
+   "gloss": "second",
+   "km": "វិនាទី / ទីពីរ",
+   "note": "Ambiguous: time unit (វិនាទី) or \"2nd\" (ទីពីរ)."
+  },
+  {
+   "id": 978,
+   "gloss": "senate",
+   "km": "ព្រឹទ្ធសភា",
+   "note": null
+  },
+  {
+   "id": 979,
+   "gloss": "separate",
+   "km": "បំបែក / ដាច់ដោយឡែក",
+   "note": null
+  },
+  {
+   "id": 980,
+   "gloss": "service",
+   "km": "សេវាកម្ម",
+   "note": null
+  },
+  {
+   "id": 981,
+   "gloss": "shrimp",
+   "km": "បង្គា",
+   "note": null
+  },
+  {
+   "id": 982,
+   "gloss": "shy",
+   "km": "អៀន",
+   "note": null
+  },
+  {
+   "id": 983,
+   "gloss": "side",
+   "km": "ខាង",
+   "note": null
+  },
+  {
+   "id": 984,
+   "gloss": "situation",
+   "km": "ស្ថានភាព",
+   "note": null
+  },
+  {
+   "id": 985,
+   "gloss": "slave",
+   "km": "ទាសករ",
+   "note": null
+  },
+  {
+   "id": 986,
+   "gloss": "soccer",
+   "km": "បាល់ទាត់",
+   "note": null
+  },
+  {
+   "id": 987,
+   "gloss": "socks",
+   "km": "ស្រោមជើង",
+   "note": null
+  },
+  {
+   "id": 988,
+   "gloss": "solid",
+   "km": "រឹង",
+   "note": null
+  },
+  {
+   "id": 989,
+   "gloss": "sometimes",
+   "km": "ពេលខ្លះ",
+   "note": null
+  },
+  {
+   "id": 990,
+   "gloss": "spider",
+   "km": "សត្វពីងពាង",
+   "note": null
+  },
+  {
+   "id": 991,
+   "gloss": "spin",
+   "km": "វិល",
+   "note": null
+  },
+  {
+   "id": 992,
+   "gloss": "square",
+   "km": "ការ៉េ",
+   "note": null
+  },
+  {
+   "id": 993,
+   "gloss": "stairs",
+   "km": "ជណ្តើរ",
+   "note": null
+  },
+  {
+   "id": 994,
+   "gloss": "stare",
+   "km": "សម្លឹង",
+   "note": null
+  },
+  {
+   "id": 995,
+   "gloss": "start",
+   "km": "ចាប់ផ្តើម",
+   "note": null
+  },
+  {
+   "id": 996,
+   "gloss": "store",
+   "km": "ហាង",
+   "note": null
+  },
+  {
+   "id": 997,
+   "gloss": "straw",
+   "km": "បំពង់បឺត",
+   "note": "Drinking straw. Rice straw is ចំបើង."
+  },
+  {
+   "id": 998,
+   "gloss": "structure",
+   "km": "រចនាសម្ព័ន្ធ",
+   "note": null
+  },
+  {
+   "id": 999,
+   "gloss": "suggest",
+   "km": "ស្នើ",
+   "note": null
+  },
+  {
+   "id": 1000,
+   "gloss": "sun",
+   "km": "ព្រះអាទិត្យ",
+   "note": null
+  },
+  {
+   "id": 1001,
+   "gloss": "support",
+   "km": "គាំទ្រ",
+   "note": null
+  },
+  {
+   "id": 1002,
+   "gloss": "suppose",
+   "km": "ឧបមា",
+   "note": "\"Suppose / assume\". Everyday: ឧបមាថា."
+  },
+  {
+   "id": 1003,
+   "gloss": "sure",
+   "km": "ប្រាកដ",
+   "note": null
+  },
+  {
+   "id": 1004,
+   "gloss": "surprise",
+   "km": "ភ្ញាក់ផ្អើល",
+   "note": null
+  },
+  {
+   "id": 1005,
+   "gloss": "sweater",
+   "km": "អាវយឺតរងា",
+   "note": null
+  },
+  {
+   "id": 1006,
+   "gloss": "swim",
+   "km": "ហែលទឹក",
+   "note": null
+  },
+  {
+   "id": 1007,
+   "gloss": "symbol",
+   "km": "និមិត្តសញ្ញា",
+   "note": null
+  },
+  {
+   "id": 1008,
+   "gloss": "taste",
+   "km": "ភ្លក់ / រសជាតិ",
+   "note": "Verb (ភ្លក់) or noun (រសជាតិ)."
+  },
+  {
+   "id": 1009,
+   "gloss": "team",
+   "km": "ក្រុម",
+   "note": null
+  },
+  {
+   "id": 1010,
+   "gloss": "telephone",
+   "km": "ទូរស័ព្ទ",
+   "note": null
+  },
+  {
+   "id": 1011,
+   "gloss": "tennis",
+   "km": "កីឡាវាយកូនបាល់",
+   "note": null
+  },
+  {
+   "id": 1012,
+   "gloss": "their",
+   "km": "របស់ពួកគេ",
+   "note": null
+  },
+  {
+   "id": 1013,
+   "gloss": "then",
+   "km": "បន្ទាប់មក",
+   "note": null
+  },
+  {
+   "id": 1014,
+   "gloss": "thermometer",
+   "km": "ទែម៉ូម៉ែត្រ",
+   "note": null
+  },
+  {
+   "id": 1015,
+   "gloss": "thing",
+   "km": "របស់",
+   "note": null
+  },
+  {
+   "id": 1016,
+   "gloss": "third",
+   "km": "ទីបី",
+   "note": null
+  },
+  {
+   "id": 1017,
+   "gloss": "thousand",
+   "km": "ពាន់",
+   "note": null
+  },
+  {
+   "id": 1018,
+   "gloss": "three",
+   "km": "បី",
+   "note": null
+  },
+  {
+   "id": 1019,
+   "gloss": "tie",
+   "km": "ក្រវ៉ាត់ក",
+   "note": "Ambiguous: necktie. \"To tie\" is ចង."
+  },
+  {
+   "id": 1020,
+   "gloss": "topic",
+   "km": "ប្រធានបទ",
+   "note": null
+  },
+  {
+   "id": 1021,
+   "gloss": "touch",
+   "km": "ប៉ះ",
+   "note": null
+  },
+  {
+   "id": 1022,
+   "gloss": "tournament",
+   "km": "ការប្រកួត",
+   "note": null
+  },
+  {
+   "id": 1023,
+   "gloss": "try",
+   "km": "ព្យាយាម / សាក",
+   "note": null
+  },
+  {
+   "id": 1024,
+   "gloss": "two",
+   "km": "ពីរ",
+   "note": null
+  },
+  {
+   "id": 1025,
+   "gloss": "type",
+   "km": "វាយអក្សរ",
+   "note": "Ambiguous: typing. Also \"a kind\" (ប្រភេទ)."
+  },
+  {
+   "id": 1026,
+   "gloss": "umbrella",
+   "km": "ឆ័ត្រ",
+   "note": null
+  },
+  {
+   "id": 1027,
+   "gloss": "vegetable",
+   "km": "បន្លែ",
+   "note": null
+  },
+  {
+   "id": 1028,
+   "gloss": "vocabulary",
+   "km": "វាក្យសព្ទ",
+   "note": null
+  },
+  {
+   "id": 1029,
+   "gloss": "waste",
+   "km": "ខ្ជះខ្ជាយ",
+   "note": "Also rubbish (សំរាម)."
+  },
+  {
+   "id": 1030,
+   "gloss": "we",
+   "km": "យើង",
+   "note": null
+  },
+  {
+   "id": 1031,
+   "gloss": "wear",
+   "km": "ពាក់ / ស្លៀក",
+   "note": "ពាក់ for tops/accessories, ស្លៀក for trousers/skirts."
+  },
+  {
+   "id": 1032,
+   "gloss": "weekly",
+   "km": "រៀងរាល់សប្តាហ៍",
+   "note": null
+  },
+  {
+   "id": 1033,
+   "gloss": "welcome",
+   "km": "សូមស្វាគមន៍",
+   "note": null
+  },
+  {
+   "id": 1034,
+   "gloss": "winter",
+   "km": "រដូវរងា",
+   "note": null
+  },
+  {
+   "id": 1035,
+   "gloss": "without",
+   "km": "ដោយគ្មាន",
+   "note": null
+  },
+  {
+   "id": 1036,
+   "gloss": "wolf",
+   "km": "ចចក",
+   "note": null
+  },
+  {
+   "id": 1037,
+   "gloss": "worm",
+   "km": "ដង្កូវ",
+   "note": null
+  },
+  {
+   "id": 1038,
+   "gloss": "wristwatch",
+   "km": "នាឡិកាដៃ",
+   "note": null
+  },
+  {
+   "id": 1039,
+   "gloss": "yourself",
+   "km": "ខ្លួនអ្នក",
+   "note": null
+  },
+  {
+   "id": 1040,
+   "gloss": "above",
+   "km": "ខាងលើ",
+   "note": null
+  },
+  {
+   "id": 1041,
+   "gloss": "accomplish",
+   "km": "សម្រេចបាន",
+   "note": null
+  },
+  {
+   "id": 1042,
+   "gloss": "adopt",
+   "km": "សុំកូនចិញ្ចឹម",
+   "note": "Adopting a child. Adopting an idea is អនុម័ត."
+  },
+  {
+   "id": 1043,
+   "gloss": "advantage",
+   "km": "គុណសម្បត្តិ",
+   "note": null
+  },
+  {
+   "id": 1044,
+   "gloss": "alphabet",
+   "km": "អក្សរក្រម",
+   "note": null
+  },
+  {
+   "id": 1045,
+   "gloss": "anniversary",
+   "km": "ខួប",
+   "note": null
+  },
+  {
+   "id": 1046,
+   "gloss": "another",
+   "km": "មួយទៀត",
+   "note": null
+  },
+  {
+   "id": 1047,
+   "gloss": "appropriate",
+   "km": "សមរម្យ",
+   "note": null
+  },
+  {
+   "id": 1048,
+   "gloss": "arrogant",
+   "km": "ក្រអឺតក្រទម",
+   "note": null
+  },
+  {
+   "id": 1049,
+   "gloss": "artist",
+   "km": "សិល្បករ",
+   "note": null
+  },
+  {
+   "id": 1050,
+   "gloss": "background",
+   "km": "ផ្ទៃខាងក្រោយ",
+   "note": "Ambiguous: also a person's background (ប្រវត្តិ)."
+  },
+  {
+   "id": 1051,
+   "gloss": "bee",
+   "km": "ឃ្មុំ",
+   "note": null
+  },
+  {
+   "id": 1052,
+   "gloss": "behavior",
+   "km": "អាកប្បកិរិយា",
+   "note": null
+  },
+  {
+   "id": 1053,
+   "gloss": "bell",
+   "km": "កណ្តឹង",
+   "note": null
+  },
+  {
+   "id": 1054,
+   "gloss": "birth",
+   "km": "កំណើត",
+   "note": null
+  },
+  {
+   "id": 1055,
+   "gloss": "bless",
+   "km": "ប្រទានពរ",
+   "note": null
+  },
+  {
+   "id": 1056,
+   "gloss": "blood",
+   "km": "ឈាម",
+   "note": null
+  },
+  {
+   "id": 1057,
+   "gloss": "boots",
+   "km": "ស្បែកជើងកវែង",
+   "note": null
+  },
+  {
+   "id": 1058,
+   "gloss": "brave",
+   "km": "ក្លាហាន",
+   "note": null
+  },
+  {
+   "id": 1059,
+   "gloss": "breathe",
+   "km": "ដកដង្ហើម",
+   "note": null
+  },
+  {
+   "id": 1060,
+   "gloss": "bright",
+   "km": "ភ្លឺ",
+   "note": null
+  },
+  {
+   "id": 1061,
+   "gloss": "bull",
+   "km": "គោឈ្មោល",
+   "note": null
+  },
+  {
+   "id": 1062,
+   "gloss": "butterfly",
+   "km": "មេអំបៅ",
+   "note": null
+  },
+  {
+   "id": 1063,
+   "gloss": "card",
+   "km": "កាត",
+   "note": null
+  },
+  {
+   "id": 1064,
+   "gloss": "category",
+   "km": "ប្រភេទ",
+   "note": null
+  },
+  {
+   "id": 1065,
+   "gloss": "catholic",
+   "km": "កាតូលិក",
+   "note": null
+  },
+  {
+   "id": 1066,
+   "gloss": "cent",
+   "km": "សេន",
+   "note": null
+  },
+  {
+   "id": 1067,
+   "gloss": "chemistry",
+   "km": "គីមីវិទ្យា",
+   "note": null
+  },
+  {
+   "id": 1068,
+   "gloss": "cherry",
+   "km": "ផ្លែឆឺរី",
+   "note": null
+  },
+  {
+   "id": 1069,
+   "gloss": "china",
+   "km": "ចិន",
+   "note": null
+  },
+  {
+   "id": 1070,
+   "gloss": "chop",
+   "km": "ចិញ្ច្រាំ / កាប់",
+   "note": "Chopping food (ចិញ្ច្រាំ) or wood (កាប់)."
+  },
+  {
+   "id": 1071,
+   "gloss": "christian",
+   "km": "គ្រិស្តសាសនិក",
+   "note": null
+  },
+  {
+   "id": 1072,
+   "gloss": "cigarette",
+   "km": "បារី",
+   "note": null
+  },
+  {
+   "id": 1073,
+   "gloss": "clever",
+   "km": "ឆ្លាត",
+   "note": null
+  },
+  {
+   "id": 1074,
+   "gloss": "clown",
+   "km": "តួកំប្លែង",
+   "note": null
+  },
+  {
+   "id": 1075,
+   "gloss": "coach",
+   "km": "គ្រូបង្វឹក",
+   "note": null
+  },
+  {
+   "id": 1076,
+   "gloss": "coat",
+   "km": "អាវធំ",
+   "note": null
+  },
+  {
+   "id": 1077,
+   "gloss": "cochlear implant",
+   "km": "ឧបករណ៍ដាក់ក្នុងត្រចៀក (cochlear implant)",
+   "note": "Medical device; no common Khmer word."
+  },
+  {
+   "id": 1078,
+   "gloss": "coconut",
+   "km": "ដូង",
+   "note": null
+  },
+  {
+   "id": 1079,
+   "gloss": "common",
+   "km": "ធម្មតា / ទូទៅ",
+   "note": null
+  },
+  {
+   "id": 1080,
+   "gloss": "commute",
+   "km": "ធ្វើដំណើរទៅធ្វើការ",
+   "note": null
+  },
+  {
+   "id": 1081,
+   "gloss": "control",
+   "km": "គ្រប់គ្រង",
+   "note": null
+  },
+  {
+   "id": 1082,
+   "gloss": "count",
+   "km": "រាប់",
+   "note": null
+  },
+  {
+   "id": 1083,
+   "gloss": "culture",
+   "km": "វប្បធម៌",
+   "note": null
+  },
+  {
+   "id": 1084,
+   "gloss": "daily",
+   "km": "រាល់ថ្ងៃ",
+   "note": null
+  },
+  {
+   "id": 1085,
+   "gloss": "defend",
+   "km": "ការពារ",
+   "note": null
+  },
+  {
+   "id": 1086,
+   "gloss": "degree",
+   "km": "សញ្ញាបត្រ",
+   "note": "Ambiguous: academic degree. Temperature degree is អង្សា."
+  },
+  {
+   "id": 1087,
+   "gloss": "demonstrate",
+   "km": "បង្ហាញ",
+   "note": "Ambiguous: also \"to protest\" (ធ្វើបាតុកម្ម)."
+  },
+  {
+   "id": 1088,
+   "gloss": "department",
+   "km": "ផ្នែក / នាយកដ្ឋាន",
+   "note": null
+  },
+  {
+   "id": 1089,
+   "gloss": "die",
+   "km": "ស្លាប់",
+   "note": null
+  },
+  {
+   "id": 1090,
+   "gloss": "dig",
+   "km": "ជីក",
+   "note": null
+  },
+  {
+   "id": 1091,
+   "gloss": "dinner",
+   "km": "អាហារពេលល្ងាច",
+   "note": null
+  },
+  {
+   "id": 1092,
+   "gloss": "dinosaur",
+   "km": "ដាយណូស័រ",
+   "note": null
+  },
+  {
+   "id": 1093,
+   "gloss": "diploma",
+   "km": "សញ្ញាបត្រ",
+   "note": null
+  },
+  {
+   "id": 1094,
+   "gloss": "director",
+   "km": "នាយក",
+   "note": null
+  },
+  {
+   "id": 1095,
+   "gloss": "disconnect",
+   "km": "ផ្តាច់",
+   "note": null
+  },
+  {
+   "id": 1096,
+   "gloss": "discover",
+   "km": "រកឃើញ",
+   "note": null
+  },
+  {
+   "id": 1097,
+   "gloss": "don't want",
+   "km": "មិនចង់",
+   "note": null
+  },
+  {
+   "id": 1098,
+   "gloss": "drum",
+   "km": "ស្គរ",
+   "note": null
+  },
+  {
+   "id": 1099,
+   "gloss": "each",
+   "km": "នីមួយៗ",
+   "note": null
+  },
+  {
+   "id": 1100,
+   "gloss": "educate",
+   "km": "អប់រំ",
+   "note": null
+  },
+  {
+   "id": 1101,
+   "gloss": "electrician",
+   "km": "ជាងភ្លើង",
+   "note": null
+  },
+  {
+   "id": 1102,
+   "gloss": "empty",
+   "km": "ទទេ",
+   "note": null
+  },
+  {
+   "id": 1103,
+   "gloss": "england",
+   "km": "អង់គ្លេស",
+   "note": null
+  },
+  {
+   "id": 1104,
+   "gloss": "establish",
+   "km": "បង្កើត",
+   "note": null
+  },
+  {
+   "id": 1105,
+   "gloss": "excuse",
+   "km": "លេស",
+   "note": "Ambiguous: an excuse. \"Excuse me\" is សុំទោស."
+  },
+  {
+   "id": 1106,
+   "gloss": "eyeglasses",
+   "km": "វ៉ែនតា",
+   "note": null
+  },
+  {
+   "id": 1107,
+   "gloss": "faculty",
+   "km": "សាស្ត្រាចារ្យ",
+   "note": "Teaching staff. A university faculty (division) is មហាវិទ្យាល័យ."
+  },
+  {
+   "id": 1108,
+   "gloss": "fall in love",
+   "km": "លង់ស្នេហ៍",
+   "note": null
+  },
+  {
+   "id": 1109,
+   "gloss": "famous",
+   "km": "ល្បី",
+   "note": null
+  },
+  {
+   "id": 1110,
+   "gloss": "farm",
+   "km": "កសិដ្ឋាន",
+   "note": null
+  },
+  {
+   "id": 1111,
+   "gloss": "fence",
+   "km": "របង",
+   "note": null
+  },
+  {
+   "id": 1112,
+   "gloss": "fix",
+   "km": "ជួសជុល",
+   "note": null
+  },
+  {
+   "id": 1113,
+   "gloss": "flexible",
+   "km": "បត់បែន",
+   "note": null
+  },
+  {
+   "id": 1114,
+   "gloss": "flirt",
+   "km": "ចែចង់",
+   "note": null
+  },
+  {
+   "id": 1115,
+   "gloss": "flood",
+   "km": "ទឹកជំនន់",
+   "note": null
+  },
+  {
+   "id": 1116,
+   "gloss": "fork",
+   "km": "សម",
+   "note": null
+  },
+  {
+   "id": 1117,
+   "gloss": "four",
+   "km": "បួន",
+   "note": null
+  },
+  {
+   "id": 1118,
+   "gloss": "fun",
+   "km": "សប្បាយ",
+   "note": null
+  },
+  {
+   "id": 1119,
+   "gloss": "funeral",
+   "km": "បុណ្យសព",
+   "note": null
+  },
+  {
+   "id": 1120,
+   "gloss": "furniture",
+   "km": "គ្រឿងសង្ហារិម",
+   "note": null
+  },
+  {
+   "id": 1121,
+   "gloss": "gallaudet",
+   "km": "សាកលវិទ្យាល័យ Gallaudet",
+   "note": "University for Deaf students in the US; name sign."
+  },
+  {
+   "id": 1122,
+   "gloss": "general",
+   "km": "ទូទៅ",
+   "note": "Ambiguous: also an army general (ឧត្តមសេនីយ៍)."
+  },
+  {
+   "id": 1123,
+   "gloss": "ghost",
+   "km": "ខ្មោច",
+   "note": null
+  },
+  {
+   "id": 1124,
+   "gloss": "give up",
+   "km": "បោះបង់",
+   "note": null
+  },
+  {
+   "id": 1125,
+   "gloss": "glass",
+   "km": "កែវ",
+   "note": "Drinking glass. Window glass is កញ្ចក់."
+  },
+  {
+   "id": 1126,
+   "gloss": "gorilla",
+   "km": "ស្វាហ្គរីឡា",
+   "note": null
+  },
+  {
+   "id": 1127,
+   "gloss": "gray",
+   "km": "ពណ៌ប្រផេះ",
+   "note": null
+  },
+  {
+   "id": 1128,
+   "gloss": "guide",
+   "km": "មគ្គុទ្ទេសក៍ / នាំផ្លូវ",
+   "note": null
+  },
+  {
+   "id": 1129,
+   "gloss": "habit",
+   "km": "ទម្លាប់",
+   "note": null
+  },
+  {
+   "id": 1130,
+   "gloss": "health",
+   "km": "សុខភាព",
+   "note": null
+  },
+  {
+   "id": 1131,
+   "gloss": "hearing aid",
+   "km": "ឧបករណ៍ជំនួយការស្តាប់",
+   "note": null
+  },
+  {
+   "id": 1132,
+   "gloss": "heaven",
+   "km": "ឋានសួគ៌",
+   "note": null
+  },
+  {
+   "id": 1133,
+   "gloss": "heavy",
+   "km": "ធ្ងន់",
+   "note": null
+  },
+  {
+   "id": 1134,
+   "gloss": "helmet",
+   "km": "មួកសុវត្ថិភាព",
+   "note": null
+  },
+  {
+   "id": 1135,
+   "gloss": "hide",
+   "km": "លាក់",
+   "note": null
+  },
+  {
+   "id": 1136,
+   "gloss": "high school",
+   "km": "វិទ្យាល័យ",
+   "note": null
+  },
+  {
+   "id": 1137,
+   "gloss": "hockey",
+   "km": "ហុកគី",
+   "note": null
+  },
+  {
+   "id": 1138,
+   "gloss": "hold",
+   "km": "កាន់",
+   "note": null
+  },
+  {
+   "id": 1139,
+   "gloss": "honest",
+   "km": "ស្មោះត្រង់",
+   "note": null
+  },
+  {
+   "id": 1140,
+   "gloss": "hug",
+   "km": "ឱប",
+   "note": null
+  },
+  {
+   "id": 1141,
+   "gloss": "hunt",
+   "km": "បរបាញ់",
+   "note": null
+  },
+  {
+   "id": 1142,
+   "gloss": "image",
+   "km": "រូបភាព",
+   "note": null
+  },
+  {
+   "id": 1143,
+   "gloss": "influence",
+   "km": "ឥទ្ធិពល",
+   "note": null
+  },
+  {
+   "id": 1144,
+   "gloss": "interesting",
+   "km": "គួរឲ្យចាប់អារម្មណ៍",
+   "note": null
+  },
+  {
+   "id": 1145,
+   "gloss": "interpreter",
+   "km": "អ្នកបកប្រែផ្ទាល់មាត់",
+   "note": "Also sign-language interpreter (អ្នកបកប្រែភាសាសញ្ញា)."
+  },
+  {
+   "id": 1146,
+   "gloss": "iran",
+   "km": "អ៊ីរ៉ង់",
+   "note": null
+  },
+  {
+   "id": 1147,
+   "gloss": "italy",
+   "km": "អ៊ីតាលី",
+   "note": null
+  },
+  {
+   "id": 1148,
+   "gloss": "jewish",
+   "km": "ជនជាតិយូដា",
+   "note": null
+  },
+  {
+   "id": 1149,
+   "gloss": "judge",
+   "km": "ចៅក្រម",
+   "note": "Ambiguous: a judge. \"To judge\" is វិនិច្ឆ័យ."
+  },
+  {
+   "id": 1150,
+   "gloss": "key",
+   "km": "សោ",
+   "note": null
+  },
+  {
+   "id": 1151,
+   "gloss": "label",
+   "km": "ស្លាក",
+   "note": null
+  },
+  {
+   "id": 1152,
+   "gloss": "leaf",
+   "km": "ស្លឹកឈើ",
+   "note": null
+  },
+  {
+   "id": 1153,
+   "gloss": "left",
+   "km": "ឆ្វេង",
+   "note": "Ambiguous: also \"left / departed\" (ចេញទៅ)."
+  },
+  {
+   "id": 1154,
+   "gloss": "lend",
+   "km": "ឲ្យខ្ចី",
+   "note": null
+  },
+  {
+   "id": 1155,
+   "gloss": "less",
+   "km": "តិចជាង",
+   "note": null
+  },
+  {
+   "id": 1156,
+   "gloss": "linguistics",
+   "km": "ភាសាវិទ្យា",
+   "note": null
+  },
+  {
+   "id": 1157,
+   "gloss": "lonely",
+   "km": "ឯកា",
+   "note": null
+  },
+  {
+   "id": 1158,
+   "gloss": "long",
+   "km": "វែង",
+   "note": "Length. A long time is យូរ."
+  },
+  {
+   "id": 1159,
+   "gloss": "magic",
+   "km": "វេទមន្ត",
+   "note": null
+  },
+  {
+   "id": 1160,
+   "gloss": "mainstream",
+   "km": "ចរន្តទូទៅ",
+   "note": "In Deaf education: studying in a regular (hearing) school."
+  },
+  {
+   "id": 1161,
+   "gloss": "major",
+   "km": "មុខជំនាញ",
+   "note": "Ambiguous: a university major. Also \"main / important\" (ធំ / សំខាន់)."
+  },
+  {
+   "id": 1162,
+   "gloss": "manager",
+   "km": "អ្នកគ្រប់គ្រង",
+   "note": null
+  },
+  {
+   "id": 1163,
+   "gloss": "maximum",
+   "km": "អតិបរមា",
+   "note": null
+  },
+  {
+   "id": 1164,
+   "gloss": "me",
+   "km": "ខ្ញុំ",
+   "note": null
+  },
+  {
+   "id": 1165,
+   "gloss": "mexico",
+   "km": "ម៉ិកស៊ិក",
+   "note": null
+  },
+  {
+   "id": 1166,
+   "gloss": "middle",
+   "km": "កណ្តាល",
+   "note": null
+  },
+  {
+   "id": 1167,
+   "gloss": "mind",
+   "km": "ចិត្ត / គំនិត",
+   "note": null
+  },
+  {
+   "id": 1168,
+   "gloss": "misunderstand",
+   "km": "យល់ខុស",
+   "note": null
+  },
+  {
+   "id": 1169,
+   "gloss": "monster",
+   "km": "បិសាច",
+   "note": null
+  },
+  {
+   "id": 1170,
+   "gloss": "multiply",
+   "km": "គុណ",
+   "note": null
+  },
+  {
+   "id": 1171,
+   "gloss": "myself",
+   "km": "ខ្លួនខ្ញុំ",
+   "note": null
+  },
+  {
+   "id": 1172,
+   "gloss": "nothing",
+   "km": "គ្មានអ្វី",
+   "note": null
+  },
+  {
+   "id": 1173,
+   "gloss": "october",
+   "km": "ខែតុលា",
+   "note": null
+  },
+  {
+   "id": 1174,
+   "gloss": "odd",
+   "km": "ចម្លែក",
+   "note": "Ambiguous: also odd number (លេខសេស)."
+  },
+  {
+   "id": 1175,
+   "gloss": "offer",
+   "km": "ផ្តល់ជូន",
+   "note": null
+  },
+  {
+   "id": 1176,
+   "gloss": "on",
+   "km": "លើ",
+   "note": "Ambiguous: also \"turned on\" (បើក)."
+  },
+  {
+   "id": 1177,
+   "gloss": "only",
+   "km": "តែ",
+   "note": null
+  },
+  {
+   "id": 1178,
+   "gloss": "opposite",
+   "km": "ផ្ទុយ",
+   "note": null
+  },
+  {
+   "id": 1179,
+   "gloss": "out",
+   "km": "ចេញ / ខាងក្រៅ",
+   "note": null
+  },
+  {
+   "id": 1180,
+   "gloss": "overlook",
+   "km": "មើលរំលង",
+   "note": null
+  },
+  {
+   "id": 1181,
+   "gloss": "path",
+   "km": "ផ្លូវលំ",
+   "note": null
+  },
+  {
+   "id": 1182,
+   "gloss": "percent",
+   "km": "ភាគរយ",
+   "note": null
+  },
+  {
+   "id": 1183,
+   "gloss": "physics",
+   "km": "រូបវិទ្យា",
+   "note": null
+  },
+  {
+   "id": 1184,
+   "gloss": "piano",
+   "km": "ព្យ៉ាណូ",
+   "note": null
+  },
+  {
+   "id": 1185,
+   "gloss": "pick",
+   "km": "រើស",
+   "note": null
+  },
+  {
+   "id": 1186,
+   "gloss": "pie",
+   "km": "នំប៉ាយ",
+   "note": null
+  },
+  {
+   "id": 1187,
+   "gloss": "plate",
+   "km": "ចាន",
+   "note": null
+  },
+  {
+   "id": 1188,
+   "gloss": "pocket",
+   "km": "ហោប៉ៅ",
+   "note": null
+  },
+  {
+   "id": 1189,
+   "gloss": "popcorn",
+   "km": "ពោតលីង",
+   "note": null
+  },
+  {
+   "id": 1190,
+   "gloss": "positive",
+   "km": "វិជ្ជមាន",
+   "note": null
+  },
+  {
+   "id": 1191,
+   "gloss": "pregnant",
+   "km": "មានផ្ទៃពោះ",
+   "note": null
+  },
+  {
+   "id": 1192,
+   "gloss": "prevent",
+   "km": "ការពារ",
+   "note": null
+  },
+  {
+   "id": 1193,
+   "gloss": "proof",
+   "km": "ភស្តុតាង",
+   "note": null
+  },
+  {
+   "id": 1194,
+   "gloss": "pumpkin",
+   "km": "ល្ពៅ",
+   "note": null
+  },
+  {
+   "id": 1195,
+   "gloss": "purpose",
+   "km": "គោលបំណង",
+   "note": null
+  },
+  {
+   "id": 1196,
+   "gloss": "race",
+   "km": "ប្រណាំង",
+   "note": "Ambiguous: a contest. Ethnic race is ពូជសាសន៍."
+  },
+  {
+   "id": 1197,
+   "gloss": "realize",
+   "km": "ដឹងខ្លួន",
+   "note": null
+  },
+  {
+   "id": 1198,
+   "gloss": "recognize",
+   "km": "ស្គាល់",
+   "note": null
+  },
+  {
+   "id": 1199,
+   "gloss": "refuse",
+   "km": "បដិសេធ",
+   "note": null
+  },
+  {
+   "id": 1200,
+   "gloss": "relationship",
+   "km": "ទំនាក់ទំនង",
+   "note": null
+  },
+  {
+   "id": 1201,
+   "gloss": "repeat",
+   "km": "ធ្វើម្តងទៀត",
+   "note": null
+  },
+  {
+   "id": 1202,
+   "gloss": "replace",
+   "km": "ជំនួស",
+   "note": null
+  },
+  {
+   "id": 1203,
+   "gloss": "report",
+   "km": "របាយការណ៍",
+   "note": null
+  },
+  {
+   "id": 1204,
+   "gloss": "represent",
+   "km": "តំណាង",
+   "note": null
+  },
+  {
+   "id": 1205,
+   "gloss": "request",
+   "km": "ស្នើសុំ",
+   "note": null
+  },
+  {
+   "id": 1206,
+   "gloss": "responsibility",
+   "km": "ទំនួលខុសត្រូវ",
+   "note": null
+  },
+  {
+   "id": 1207,
+   "gloss": "result",
+   "km": "លទ្ធផល",
+   "note": null
+  },
+  {
+   "id": 1208,
+   "gloss": "reveal",
+   "km": "បង្ហាញ",
+   "note": null
+  },
+  {
+   "id": 1209,
+   "gloss": "ring",
+   "km": "ចិញ្ចៀន",
+   "note": "Ambiguous: also a ringing phone/bell (រោទ៍)."
+  },
+  {
+   "id": 1210,
+   "gloss": "rob",
+   "km": "ប្លន់",
+   "note": null
+  },
+  {
+   "id": 1211,
+   "gloss": "rock",
+   "km": "ថ្ម",
+   "note": "Ambiguous: also rock music or \"to rock\" (យោល)."
+  },
+  {
+   "id": 1212,
+   "gloss": "role",
+   "km": "តួនាទី",
+   "note": null
+  },
+  {
+   "id": 1213,
+   "gloss": "rope",
+   "km": "ខ្សែពួរ",
+   "note": null
+  },
+  {
+   "id": 1214,
+   "gloss": "rush",
+   "km": "ប្រញាប់",
+   "note": null
+  },
+  {
+   "id": 1215,
+   "gloss": "salute",
+   "km": "គោរព",
+   "note": "Military salute."
+  },
+  {
+   "id": 1216,
+   "gloss": "satisfy",
+   "km": "ពេញចិត្ត",
+   "note": null
+  },
+  {
+   "id": 1217,
+   "gloss": "search",
+   "km": "ស្វែងរក",
+   "note": null
+  },
+  {
+   "id": 1218,
+   "gloss": "selfish",
+   "km": "អាត្មានិយម",
+   "note": null
+  },
+  {
+   "id": 1219,
+   "gloss": "sensitive",
+   "km": "ងាយខ្វល់",
+   "note": null
+  },
+  {
+   "id": 1220,
+   "gloss": "serve",
+   "km": "បម្រើ",
+   "note": null
+  },
+  {
+   "id": 1221,
+   "gloss": "seven",
+   "km": "ប្រាំពីរ",
+   "note": null
+  },
+  {
+   "id": 1222,
+   "gloss": "shampoo",
+   "km": "សាប៊ូកក់សក់",
+   "note": null
+  },
+  {
+   "id": 1223,
+   "gloss": "she",
+   "km": "នាង",
+   "note": null
+  },
+  {
+   "id": 1224,
+   "gloss": "shelf",
+   "km": "ធ្នើ",
+   "note": null
+  },
+  {
+   "id": 1225,
+   "gloss": "shopping",
+   "km": "ទិញឥវ៉ាន់",
+   "note": null
+  },
+  {
+   "id": 1226,
+   "gloss": "sign language",
+   "km": "ភាសាសញ្ញា",
+   "note": null
+  },
+  {
+   "id": 1227,
+   "gloss": "similar",
+   "km": "ស្រដៀង",
+   "note": null
+  },
+  {
+   "id": 1228,
+   "gloss": "sing",
+   "km": "ច្រៀង",
+   "note": null
+  },
+  {
+   "id": 1229,
+   "gloss": "six",
+   "km": "ប្រាំមួយ",
+   "note": null
+  },
+  {
+   "id": 1230,
+   "gloss": "skeleton",
+   "km": "គ្រោងឆ្អឹង",
+   "note": null
+  },
+  {
+   "id": 1231,
+   "gloss": "sketch",
+   "km": "គូរព្រាង",
+   "note": null
+  },
+  {
+   "id": 1232,
+   "gloss": "skill",
+   "km": "ជំនាញ",
+   "note": null
+  },
+  {
+   "id": 1233,
+   "gloss": "sleepy",
+   "km": "ងងុយគេង",
+   "note": null
+  },
+  {
+   "id": 1234,
+   "gloss": "slip",
+   "km": "រអិល",
+   "note": null
+  },
+  {
+   "id": 1235,
+   "gloss": "smell",
+   "km": "ធុំក្លិន / ក្លិន",
+   "note": "Verb (ធុំក្លិន) or noun (ក្លិន)."
+  },
+  {
+   "id": 1236,
+   "gloss": "sneeze",
+   "km": "កណ្តាស់",
+   "note": null
+  },
+  {
+   "id": 1237,
+   "gloss": "snob",
+   "km": "អ្នកក្រអឺតក្រទម",
+   "note": null
+  },
+  {
+   "id": 1238,
+   "gloss": "specific",
+   "km": "ជាក់លាក់",
+   "note": null
+  },
+  {
+   "id": 1239,
+   "gloss": "stamp",
+   "km": "តែម",
+   "note": "Ambiguous: postage stamp. A rubber stamp is ត្រា."
+  },
+  {
+   "id": 1240,
+   "gloss": "steel",
+   "km": "ដែកថែប",
+   "note": null
+  },
+  {
+   "id": 1241,
+   "gloss": "strawberry",
+   "km": "ស្ត្របឺរី",
+   "note": null
+  },
+  {
+   "id": 1242,
+   "gloss": "subtract",
+   "km": "ដក",
+   "note": null
+  },
+  {
+   "id": 1243,
+   "gloss": "subway",
+   "km": "រថភ្លើងក្រោមដី",
+   "note": null
+  },
+  {
+   "id": 1244,
+   "gloss": "suffer",
+   "km": "រងទុក្ខ",
+   "note": null
+  },
+  {
+   "id": 1245,
+   "gloss": "surface",
+   "km": "ផ្ទៃ",
+   "note": null
+  },
+  {
+   "id": 1246,
+   "gloss": "sweep",
+   "km": "បោស",
+   "note": null
+  },
+  {
+   "id": 1247,
+   "gloss": "swing",
+   "km": "យោល / ជិងចាវ",
+   "note": "Verb (យោល) or a playground swing (ជិងចាវ)."
+  },
+  {
+   "id": 1248,
+   "gloss": "switzerland",
+   "km": "ស្វីស",
+   "note": null
+  },
+  {
+   "id": 1249,
+   "gloss": "tale",
+   "km": "រឿងនិទាន",
+   "note": null
+  },
+  {
+   "id": 1250,
+   "gloss": "tan",
+   "km": "ពណ៌ទង់ដែង",
+   "note": "Ambiguous: a colour. Sun tan is ខ្មៅដោយសារថ្ងៃ."
+  },
+  {
+   "id": 1251,
+   "gloss": "teeth",
+   "km": "ធ្មេញ",
+   "note": null
+  },
+  {
+   "id": 1252,
+   "gloss": "terrible",
+   "km": "អាក្រក់ណាស់",
+   "note": null
+  },
+  {
+   "id": 1253,
+   "gloss": "thankful",
+   "km": "ដឹងគុណ",
+   "note": null
+  },
+  {
+   "id": 1254,
+   "gloss": "they",
+   "km": "ពួកគេ",
+   "note": null
+  },
+  {
+   "id": 1255,
+   "gloss": "through",
+   "km": "តាមរយៈ / ឆ្លងកាត់",
+   "note": null
+  },
+  {
+   "id": 1256,
+   "gloss": "tiptoe",
+   "km": "ដើរចុងជើង",
+   "note": null
+  },
+  {
+   "id": 1257,
+   "gloss": "title",
+   "km": "ចំណងជើង",
+   "note": null
+  },
+  {
+   "id": 1258,
+   "gloss": "tooth",
+   "km": "ធ្មេញ",
+   "note": null
+  },
+  {
+   "id": 1259,
+   "gloss": "toothbrush",
+   "km": "ច្រាសដុសធ្មេញ",
+   "note": null
+  },
+  {
+   "id": 1260,
+   "gloss": "total",
+   "km": "សរុប",
+   "note": null
+  },
+  {
+   "id": 1261,
+   "gloss": "tough",
+   "km": "រឹងប៉ឹង / ពិបាក",
+   "note": null
+  },
+  {
+   "id": 1262,
+   "gloss": "tradition",
+   "km": "ប្រពៃណី",
+   "note": null
+  },
+  {
+   "id": 1263,
+   "gloss": "trophy",
+   "km": "ពានរង្វាន់",
+   "note": null
+  },
+  {
+   "id": 1264,
+   "gloss": "trouble",
+   "km": "បញ្ហា",
+   "note": null
+  },
+  {
+   "id": 1265,
+   "gloss": "true",
+   "km": "ពិត",
+   "note": null
+  },
+  {
+   "id": 1266,
+   "gloss": "trust",
+   "km": "ទុកចិត្ត",
+   "note": null
+  },
+  {
+   "id": 1267,
+   "gloss": "under",
+   "km": "ក្រោម",
+   "note": null
+  },
+  {
+   "id": 1268,
+   "gloss": "verb",
+   "km": "កិរិយាសព្ទ",
+   "note": null
+  },
+  {
+   "id": 1269,
+   "gloss": "wall",
+   "km": "ជញ្ជាំង",
+   "note": null
+  },
+  {
+   "id": 1270,
+   "gloss": "watermelon",
+   "km": "ឪឡឹក",
+   "note": null
+  },
+  {
+   "id": 1271,
+   "gloss": "way",
+   "km": "ផ្លូវ / របៀប",
+   "note": "Ambiguous: a road (ផ្លូវ) or a method (របៀប)."
+  },
+  {
+   "id": 1272,
+   "gloss": "weird",
+   "km": "ចម្លែក",
+   "note": null
+  },
+  {
+   "id": 1273,
+   "gloss": "while",
+   "km": "ខណៈពេល",
+   "note": null
+  },
+  {
+   "id": 1274,
+   "gloss": "wide",
+   "km": "ធំទូលាយ",
+   "note": null
+  },
+  {
+   "id": 1275,
+   "gloss": "willing",
+   "km": "សុខចិត្ត",
+   "note": null
+  },
+  {
+   "id": 1276,
+   "gloss": "wish",
+   "km": "ប្រាថ្នា",
+   "note": null
+  },
+  {
+   "id": 1277,
+   "gloss": "wonderful",
+   "km": "អស្ចារ្យ",
+   "note": null
+  },
+  {
+   "id": 1278,
+   "gloss": "workshop",
+   "km": "សិក្ខាសាលា",
+   "note": "Training event. A repair workshop is រោងជាង."
+  },
+  {
+   "id": 1279,
+   "gloss": "worse",
+   "km": "អាក្រក់ជាង",
+   "note": null
+  },
+  {
+   "id": 1280,
+   "gloss": "wrench",
+   "km": "ម៉ាឡេត",
+   "note": null
+  },
+  {
+   "id": 1281,
+   "gloss": "a",
+   "km": "អក្សរ A",
+   "note": "ASL fingerspelled letter A (or the article \"a\"). Not a Khmer letter."
+  },
+  {
+   "id": 1282,
+   "gloss": "a lot",
+   "km": "ច្រើន",
+   "note": null
+  },
+  {
+   "id": 1283,
+   "gloss": "abdomen",
+   "km": "ពោះ",
+   "note": null
+  },
+  {
+   "id": 1284,
+   "gloss": "able",
+   "km": "អាច",
+   "note": null
+  },
+  {
+   "id": 1285,
+   "gloss": "accountant",
+   "km": "គណនេយ្យករ",
+   "note": null
+  },
+  {
+   "id": 1286,
+   "gloss": "action",
+   "km": "សកម្មភាព",
+   "note": null
+  },
+  {
+   "id": 1287,
+   "gloss": "active",
+   "km": "សកម្ម",
+   "note": null
+  },
+  {
+   "id": 1288,
+   "gloss": "activity",
+   "km": "សកម្មភាព",
+   "note": null
+  },
+  {
+   "id": 1289,
+   "gloss": "address",
+   "km": "អាសយដ្ឋាន",
+   "note": null
+  },
+  {
+   "id": 1290,
+   "gloss": "affect",
+   "km": "ប៉ះពាល់",
+   "note": null
+  },
+  {
+   "id": 1291,
+   "gloss": "afraid",
+   "km": "ខ្លាច",
+   "note": null
+  },
+  {
+   "id": 1292,
+   "gloss": "against",
+   "km": "ប្រឆាំង",
+   "note": null
+  },
+  {
+   "id": 1293,
+   "gloss": "agenda",
+   "km": "របៀបវារៈ",
+   "note": null
+  },
+  {
+   "id": 1294,
+   "gloss": "ahead",
+   "km": "ខាងមុខ",
+   "note": null
+  },
+  {
+   "id": 1295,
+   "gloss": "aim",
+   "km": "គោលដៅ",
+   "note": null
+  },
+  {
+   "id": 1296,
+   "gloss": "alcohol",
+   "km": "គ្រឿងស្រវឹង",
+   "note": null
+  },
+  {
+   "id": 1297,
+   "gloss": "algebra",
+   "km": "ពិជគណិត",
+   "note": null
+  },
+  {
+   "id": 1298,
+   "gloss": "all day",
+   "km": "ពេញមួយថ្ងៃ",
+   "note": null
+  },
+  {
+   "id": 1299,
+   "gloss": "amazing",
+   "km": "អស្ចារ្យ",
+   "note": null
+  },
+  {
+   "id": 1300,
+   "gloss": "angle",
+   "km": "មុំ",
+   "note": null
+  },
+  {
+   "id": 1301,
+   "gloss": "apart",
+   "km": "ដាច់ពីគ្នា",
+   "note": null
+  },
+  {
+   "id": 1302,
+   "gloss": "apostrophe",
+   "km": "សញ្ញាអាប៉ូស្ត្រូហ្វ",
+   "note": "English punctuation; no Khmer equivalent."
+  },
+  {
+   "id": 1303,
+   "gloss": "appetite",
+   "km": "ចំណង់អាហារ",
+   "note": null
+  },
+  {
+   "id": 1304,
+   "gloss": "appreciate",
+   "km": "កោតសរសើរ / ដឹងគុណ",
+   "note": null
+  },
+  {
+   "id": 1305,
+   "gloss": "april",
+   "km": "ខែមេសា",
+   "note": null
+  },
+  {
+   "id": 1306,
+   "gloss": "archery",
+   "km": "បាញ់ធ្នូ",
+   "note": null
+  },
+  {
+   "id": 1307,
+   "gloss": "around",
+   "km": "ជុំវិញ",
+   "note": null
+  },
+  {
+   "id": 1308,
+   "gloss": "article",
+   "km": "អត្ថបទ",
+   "note": null
+  },
+  {
+   "id": 1309,
+   "gloss": "assistant",
+   "km": "ជំនួយការ",
+   "note": null
+  },
+  {
+   "id": 1310,
+   "gloss": "attend",
+   "km": "ចូលរួម",
+   "note": null
+  },
+  {
+   "id": 1311,
+   "gloss": "auction",
+   "km": "ដេញថ្លៃ",
+   "note": null
+  },
+  {
+   "id": 1312,
+   "gloss": "authority",
+   "km": "អាជ្ញាធរ",
+   "note": null
+  },
+  {
+   "id": 1313,
+   "gloss": "average",
+   "km": "មធ្យម",
+   "note": null
+  },
+  {
+   "id": 1314,
+   "gloss": "awake",
+   "km": "ភ្ញាក់",
+   "note": null
+  },
+  {
+   "id": 1315,
+   "gloss": "b",
+   "km": "អក្សរ B",
+   "note": "ASL fingerspelled letter B."
+  },
+  {
+   "id": 1316,
+   "gloss": "babysitter",
+   "km": "អ្នកមើលក្មេង",
+   "note": null
+  },
+  {
+   "id": 1317,
+   "gloss": "battle",
+   "km": "សមរភូមិ",
+   "note": null
+  },
+  {
+   "id": 1318,
+   "gloss": "beginning",
+   "km": "ការចាប់ផ្តើម",
+   "note": null
+  },
+  {
+   "id": 1319,
+   "gloss": "belief",
+   "km": "ជំនឿ",
+   "note": null
+  },
+  {
+   "id": 1320,
+   "gloss": "bible",
+   "km": "ព្រះគម្ពីរ",
+   "note": null
+  },
+  {
+   "id": 1321,
+   "gloss": "bike",
+   "km": "កង់",
+   "note": null
+  },
+  {
+   "id": 1322,
+   "gloss": "blend",
+   "km": "លាយ",
+   "note": null
+  },
+  {
+   "id": 1323,
+   "gloss": "bone",
+   "km": "ឆ្អឹង",
+   "note": null
+  },
+  {
+   "id": 1324,
+   "gloss": "bra",
+   "km": "អាវទ្រនាប់",
+   "note": null
+  },
+  {
+   "id": 1325,
+   "gloss": "brief",
+   "km": "ខ្លី",
+   "note": null
+  },
+  {
+   "id": 1326,
+   "gloss": "broke",
+   "km": "អស់លុយ",
+   "note": "Ambiguous: \"out of money\". Also past of \"break\" (បាក់)."
+  },
+  {
+   "id": 1327,
+   "gloss": "bug",
+   "km": "សត្វល្អិត",
+   "note": "Ambiguous: also a software bug."
+  },
+  {
+   "id": 1328,
+   "gloss": "bully",
+   "km": "សម្លុត",
+   "note": null
+  },
+  {
+   "id": 1329,
+   "gloss": "button",
+   "km": "ឡេវ / ប៊ូតុង",
+   "note": "Clothing (ឡេវ) or a push button (ប៊ូតុង)."
+  },
+  {
+   "id": 1330,
+   "gloss": "cabbage",
+   "km": "ស្ពៃក្តោប",
+   "note": null
+  },
+  {
+   "id": 1331,
+   "gloss": "cabinet",
+   "km": "ទូ",
+   "note": "Ambiguous: also a government cabinet (គណៈរដ្ឋមន្ត្រី)."
+  },
+  {
+   "id": 1332,
+   "gloss": "calculate",
+   "km": "គណនា",
+   "note": null
+  },
+  {
+   "id": 1333,
+   "gloss": "calculator",
+   "km": "ម៉ាស៊ីនគិតលេខ",
+   "note": null
+  },
+  {
+   "id": 1334,
+   "gloss": "calculus",
+   "km": "គណិតវិទ្យាវិភាគ",
+   "note": null
+  },
+  {
+   "id": 1335,
+   "gloss": "camping",
+   "km": "បោះជំរំ",
+   "note": null
+  },
+  {
+   "id": 1336,
+   "gloss": "canoe",
+   "km": "ទូកកាណូ",
+   "note": null
+  },
+  {
+   "id": 1337,
+   "gloss": "careless",
+   "km": "ធ្វេសប្រហែស",
+   "note": null
+  },
+  {
+   "id": 1338,
+   "gloss": "ceiling",
+   "km": "ពិដាន",
+   "note": null
+  },
+  {
+   "id": 1339,
+   "gloss": "cemetery",
+   "km": "ទីបញ្ចុះសព",
+   "note": null
+  },
+  {
+   "id": 1340,
+   "gloss": "chapter",
+   "km": "ជំពូក",
+   "note": null
+  },
+  {
+   "id": 1341,
+   "gloss": "choir",
+   "km": "ក្រុមចម្រៀង",
+   "note": null
+  },
+  {
+   "id": 1342,
+   "gloss": "circle",
+   "km": "រង្វង់",
+   "note": null
+  },
+  {
+   "id": 1343,
+   "gloss": "come",
+   "km": "មក",
+   "note": null
+  },
+  {
+   "id": 1344,
+   "gloss": "come here",
+   "km": "មកនេះ",
+   "note": null
+  },
+  {
+   "id": 1345,
+   "gloss": "company",
+   "km": "ក្រុមហ៊ុន",
+   "note": null
+  },
+  {
+   "id": 1346,
+   "gloss": "complete",
+   "km": "បញ្ចប់",
+   "note": null
+  },
+  {
+   "id": 1347,
+   "gloss": "concept",
+   "km": "គំនិត",
+   "note": null
+  },
+  {
+   "id": 1348,
+   "gloss": "concern",
+   "km": "កង្វល់",
+   "note": null
+  },
+  {
+   "id": 1349,
+   "gloss": "confront",
+   "km": "ប្រឈមមុខ",
+   "note": null
+  },
+  {
+   "id": 1350,
+   "gloss": "confused",
+   "km": "ច្រឡំ",
+   "note": null
+  },
+  {
+   "id": 1351,
+   "gloss": "congress",
+   "km": "សភា",
+   "note": "US Congress."
+  },
+  {
+   "id": 1352,
+   "gloss": "connect",
+   "km": "ភ្ជាប់",
+   "note": null
+  },
+  {
+   "id": 1353,
+   "gloss": "conquer",
+   "km": "ឈ្នះ / ដណ្តើមយក",
+   "note": null
+  },
+  {
+   "id": 1354,
+   "gloss": "constitution",
+   "km": "រដ្ឋធម្មនុញ្ញ",
+   "note": null
+  },
+  {
+   "id": 1355,
+   "gloss": "contract",
+   "km": "កិច្ចសន្យា",
+   "note": null
+  },
+  {
+   "id": 1356,
+   "gloss": "court",
+   "km": "តុលាការ",
+   "note": "Ambiguous: also a sports court (ទីលាន)."
+  },
+  {
+   "id": 1357,
+   "gloss": "crab",
+   "km": "ក្តាម",
+   "note": null
+  },
+  {
+   "id": 1358,
+   "gloss": "cross",
+   "km": "ឆ្លង",
+   "note": "Ambiguous: also a cross symbol (ឈើឆ្កាង) or \"angry\"."
+  },
+  {
+   "id": 1359,
+   "gloss": "cruel",
+   "km": "ឃោរឃៅ",
+   "note": null
+  },
+  {
+   "id": 1360,
+   "gloss": "crush",
+   "km": "កិន",
+   "note": "Ambiguous: also having a crush on someone (ពេញចិត្ត)."
+  },
+  {
+   "id": 1361,
+   "gloss": "date",
+   "km": "កាលបរិច្ឆេទ",
+   "note": "Ambiguous: calendar date. Also a romantic date (ណាត់) or the fruit (ល្មើ)."
+  },
+  {
+   "id": 1362,
+   "gloss": "december",
+   "km": "ខែធ្នូ",
+   "note": null
+  },
+  {
+   "id": 1363,
+   "gloss": "decrease",
+   "km": "ថយចុះ",
+   "note": null
+  },
+  {
+   "id": 1364,
+   "gloss": "deduct",
+   "km": "កាត់",
+   "note": null
+  },
+  {
+   "id": 1365,
+   "gloss": "defeat",
+   "km": "យកឈ្នះ",
+   "note": null
+  },
+  {
+   "id": 1366,
+   "gloss": "deposit",
+   "km": "ដាក់ប្រាក់",
+   "note": null
+  },
+  {
+   "id": 1367,
+   "gloss": "depressed",
+   "km": "ធ្លាក់ទឹកចិត្ត",
+   "note": null
+  },
+  {
+   "id": 1368,
+   "gloss": "detach",
+   "km": "ផ្តាច់",
+   "note": null
+  },
+  {
+   "id": 1369,
+   "gloss": "determine",
+   "km": "កំណត់",
+   "note": null
+  },
+  {
+   "id": 1370,
+   "gloss": "diabetes",
+   "km": "ទឹកនោមផ្អែម",
+   "note": null
+  },
+  {
+   "id": 1371,
+   "gloss": "dime",
+   "km": "កាក់ ១០ សេន",
+   "note": "US 10-cent coin."
+  },
+  {
+   "id": 1372,
+   "gloss": "dirt",
+   "km": "ដី / ធូលី",
+   "note": null
+  },
+  {
+   "id": 1373,
+   "gloss": "disgust",
+   "km": "ខ្ពើម",
+   "note": null
+  },
+  {
+   "id": 1374,
+   "gloss": "dismiss",
+   "km": "បណ្តេញ",
+   "note": null
+  },
+  {
+   "id": 1375,
+   "gloss": "dizzy",
+   "km": "វិលមុខ",
+   "note": null
+  },
+  {
+   "id": 1376,
+   "gloss": "document",
+   "km": "ឯកសារ",
+   "note": null
+  },
+  {
+   "id": 1377,
+   "gloss": "dorm",
+   "km": "អន្តេវាសិកដ្ឋាន",
+   "note": null
+  },
+  {
+   "id": 1378,
+   "gloss": "dormitory",
+   "km": "អន្តេវាសិកដ្ឋាន",
+   "note": null
+  },
+  {
+   "id": 1379,
+   "gloss": "downstairs",
+   "km": "ជាន់ក្រោម",
+   "note": null
+  },
+  {
+   "id": 1380,
+   "gloss": "economy",
+   "km": "សេដ្ឋកិច្ច",
+   "note": null
+  },
+  {
+   "id": 1381,
+   "gloss": "education",
+   "km": "ការអប់រំ",
+   "note": null
+  },
+  {
+   "id": 1382,
+   "gloss": "effort",
+   "km": "ការខិតខំ",
+   "note": null
+  },
+  {
+   "id": 1383,
+   "gloss": "eighteen",
+   "km": "ដប់ប្រាំបី",
+   "note": null
+  },
+  {
+   "id": 1384,
+   "gloss": "engage",
+   "km": "ចូលរួម",
+   "note": "Ambiguous: also \"get engaged\" (ភ្ជាប់ពាក្យ)."
+  },
+  {
+   "id": 1385,
+   "gloss": "engagement",
+   "km": "ពិធីភ្ជាប់ពាក្យ",
+   "note": null
+  },
+  {
+   "id": 1386,
+   "gloss": "engineer",
+   "km": "វិស្វករ",
+   "note": null
+  },
+  {
+   "id": 1387,
+   "gloss": "envelope",
+   "km": "ស្រោមសំបុត្រ",
+   "note": null
+  },
+  {
+   "id": 1388,
+   "gloss": "erase",
+   "km": "លុប",
+   "note": null
+  },
+  {
+   "id": 1389,
+   "gloss": "eternity",
+   "km": "អស់កល្បជានិច្ច",
+   "note": null
+  },
+  {
+   "id": 1390,
+   "gloss": "evening",
+   "km": "ពេលល្ងាច",
+   "note": null
+  },
+  {
+   "id": 1391,
+   "gloss": "everyday",
+   "km": "រាល់ថ្ងៃ",
+   "note": null
+  },
+  {
+   "id": 1392,
+   "gloss": "expand",
+   "km": "ពង្រីក",
+   "note": null
+  },
+  {
+   "id": 1393,
+   "gloss": "eye",
+   "km": "ភ្នែក",
+   "note": null
+  },
+  {
+   "id": 1394,
+   "gloss": "eyes",
+   "km": "ភ្នែក",
+   "note": null
+  },
+  {
+   "id": 1395,
+   "gloss": "fake",
+   "km": "ក្លែងក្លាយ",
+   "note": null
+  },
+  {
+   "id": 1396,
+   "gloss": "farmer",
+   "km": "កសិករ",
+   "note": null
+  },
+  {
+   "id": 1397,
+   "gloss": "february",
+   "km": "ខែកុម្ភៈ",
+   "note": null
+  },
+  {
+   "id": 1398,
+   "gloss": "federal",
+   "km": "សហព័ន្ធ",
+   "note": null
+  },
+  {
+   "id": 1399,
+   "gloss": "final",
+   "km": "ចុងក្រោយ",
+   "note": "Also a final exam (ប្រឡងបញ្ចប់)."
+  },
+  {
+   "id": 1400,
+   "gloss": "florida",
+   "km": "រដ្ឋផ្លរីដា",
+   "note": null
+  },
+  {
+   "id": 1401,
+   "gloss": "flute",
+   "km": "ខ្លុយ",
+   "note": null
+  },
+  {
+   "id": 1402,
+   "gloss": "forbid",
+   "km": "ហាមឃាត់",
+   "note": null
+  },
+  {
+   "id": 1403,
+   "gloss": "forever",
+   "km": "ជារៀងរហូត",
+   "note": null
+  },
+  {
+   "id": 1404,
+   "gloss": "fourth",
+   "km": "ទីបួន",
+   "note": null
+  },
+  {
+   "id": 1405,
+   "gloss": "free",
+   "km": "ឥតគិតថ្លៃ",
+   "note": "Ambiguous: no cost. \"Not busy\" is ទំនេរ; \"freedom\" is សេរី."
+  },
+  {
+   "id": 1406,
+   "gloss": "french fries",
+   "km": "ដំឡូងបំពង",
+   "note": null
+  },
+  {
+   "id": 1407,
+   "gloss": "gamble",
+   "km": "លេងល្បែង",
+   "note": null
+  },
+  {
+   "id": 1408,
+   "gloss": "gas",
+   "km": "ហ្គាស",
+   "note": "Ambiguous: cooking gas. Petrol is សាំង."
+  },
+  {
+   "id": 1409,
+   "gloss": "gasoline",
+   "km": "សាំង",
+   "note": null
+  },
+  {
+   "id": 1410,
+   "gloss": "generation",
+   "km": "ជំនាន់",
+   "note": null
+  },
+  {
+   "id": 1411,
+   "gloss": "geography",
+   "km": "ភូមិវិទ្យា",
+   "note": null
+  },
+  {
+   "id": 1412,
+   "gloss": "german",
+   "km": "អាល្លឺម៉ង់",
+   "note": "Language or person."
+  },
+  {
+   "id": 1413,
+   "gloss": "girlfriend",
+   "km": "សង្សារស្រី",
+   "note": null
+  },
+  {
+   "id": 1414,
+   "gloss": "gold",
+   "km": "មាស",
+   "note": null
+  },
+  {
+   "id": 1415,
+   "gloss": "grandma",
+   "km": "យាយ",
+   "note": null
+  },
+  {
+   "id": 1416,
+   "gloss": "grass",
+   "km": "ស្មៅ",
+   "note": null
+  },
+  {
+   "id": 1417,
+   "gloss": "grow up",
+   "km": "ធំឡើង",
+   "note": null
+  },
+  {
+   "id": 1418,
+   "gloss": "gun",
+   "km": "កាំភ្លើង",
+   "note": null
+  },
+  {
+   "id": 1419,
+   "gloss": "haircut",
+   "km": "កាត់សក់",
+   "note": null
+  },
+  {
+   "id": 1420,
+   "gloss": "hard of hearing",
+   "km": "ថ្លង់ស្រាល",
+   "note": "Check the preferred term with the Deaf community."
+  },
+  {
+   "id": 1421,
+   "gloss": "hippopotamus",
+   "km": "សត្វរមាសទឹក",
+   "note": null
+  },
+  {
+   "id": 1422,
+   "gloss": "his",
+   "km": "របស់គាត់",
+   "note": null
+  },
+  {
+   "id": 1423,
+   "gloss": "honey",
+   "km": "ទឹកឃ្មុំ",
+   "note": "Ambiguous: also a term of endearment."
+  },
+  {
+   "id": 1424,
+   "gloss": "hurricane",
+   "km": "ព្យុះសង្ឃរា",
+   "note": null
+  },
+  {
+   "id": 1425,
+   "gloss": "identify",
+   "km": "កំណត់អត្តសញ្ញាណ",
+   "note": null
+  },
+  {
+   "id": 1426,
+   "gloss": "include",
+   "km": "រួមបញ្ចូល",
+   "note": null
+  },
+  {
+   "id": 1427,
+   "gloss": "infection",
+   "km": "ការឆ្លងមេរោគ",
+   "note": null
+  },
+  {
+   "id": 1428,
+   "gloss": "innocent",
+   "km": "គ្មានទោស",
+   "note": null
+  },
+  {
+   "id": 1429,
+   "gloss": "insect",
+   "km": "សត្វល្អិត",
+   "note": null
+  },
+  {
+   "id": 1430,
+   "gloss": "instead",
+   "km": "ជំនួសវិញ",
+   "note": null
+  },
+  {
+   "id": 1431,
+   "gloss": "institute",
+   "km": "វិទ្យាស្ថាន",
+   "note": null
+  },
+  {
+   "id": 1432,
+   "gloss": "international",
+   "km": "អន្តរជាតិ",
+   "note": null
+  },
+  {
+   "id": 1433,
+   "gloss": "interrupt",
+   "km": "រំខាន",
+   "note": null
+  },
+  {
+   "id": 1434,
+   "gloss": "involve",
+   "km": "ពាក់ព័ន្ធ",
+   "note": null
+  },
+  {
+   "id": 1435,
+   "gloss": "jail",
+   "km": "គុក",
+   "note": null
+  },
+  {
+   "id": 1436,
+   "gloss": "january",
+   "km": "ខែមករា",
+   "note": null
+  },
+  {
+   "id": 1437,
+   "gloss": "joke",
+   "km": "និយាយលេង",
+   "note": null
+  },
+  {
+   "id": 1438,
+   "gloss": "june",
+   "km": "ខែមិថុនា",
+   "note": null
+  },
+  {
+   "id": 1439,
+   "gloss": "kangaroo",
+   "km": "សត្វកង់ហ្គូរូ",
+   "note": null
+  },
+  {
+   "id": 1440,
+   "gloss": "karate",
+   "km": "ការ៉ាតេ",
+   "note": null
+  },
+  {
+   "id": 1441,
+   "gloss": "kick",
+   "km": "ទាត់",
+   "note": null
+  },
+  {
+   "id": 1442,
+   "gloss": "kneel",
+   "km": "លុតជង្គង់",
+   "note": null
+  },
+  {
+   "id": 1443,
+   "gloss": "knock",
+   "km": "គោះ",
+   "note": null
+  },
+  {
+   "id": 1444,
+   "gloss": "laptop",
+   "km": "កុំព្យូទ័រយួរដៃ",
+   "note": null
+  },
+  {
+   "id": 1445,
+   "gloss": "lift",
+   "km": "លើក",
+   "note": null
+  },
+  {
+   "id": 1446,
+   "gloss": "lightning",
+   "km": "រន្ទះ",
+   "note": null
+  },
+  {
+   "id": 1447,
+   "gloss": "lip",
+   "km": "បបូរមាត់",
+   "note": null
+  },
+  {
+   "id": 1448,
+   "gloss": "lipstick",
+   "km": "ក្រេមលាបមាត់",
+   "note": null
+  },
+  {
+   "id": 1449,
+   "gloss": "local",
+   "km": "ក្នុងស្រុក",
+   "note": null
+  },
+  {
+   "id": 1450,
+   "gloss": "manage",
+   "km": "គ្រប់គ្រង",
+   "note": null
+  },
+  {
+   "id": 1451,
+   "gloss": "mature",
+   "km": "ពេញវ័យ / ចាស់ទុំ",
+   "note": null
+  },
+  {
+   "id": 1452,
+   "gloss": "member",
+   "km": "សមាជិក",
+   "note": null
+  },
+  {
+   "id": 1453,
+   "gloss": "message",
+   "km": "សារ",
+   "note": null
+  },
+  {
+   "id": 1454,
+   "gloss": "metal",
+   "km": "លោហៈ",
+   "note": "Everyday: ដែក."
+  },
+  {
+   "id": 1455,
+   "gloss": "microphone",
+   "km": "មីក្រូ",
+   "note": null
+  },
+  {
+   "id": 1456,
+   "gloss": "mix",
+   "km": "លាយ",
+   "note": null
+  },
+  {
+   "id": 1457,
+   "gloss": "monthly",
+   "km": "ប្រចាំខែ",
+   "note": null
+  },
+  {
+   "id": 1458,
+   "gloss": "motor",
+   "km": "ម៉ូទ័រ",
+   "note": null
+  },
+  {
+   "id": 1459,
+   "gloss": "nation",
+   "km": "ជាតិ / ប្រទេស",
+   "note": null
+  },
+  {
+   "id": 1460,
+   "gloss": "network",
+   "km": "បណ្តាញ",
+   "note": null
+  },
+  {
+   "id": 1461,
+   "gloss": "nickel",
+   "km": "កាក់ ៥ សេន",
+   "note": "US 5-cent coin."
+  },
+  {
+   "id": 1462,
+   "gloss": "nineteen",
+   "km": "ដប់ប្រាំបួន",
+   "note": null
+  },
+  {
+   "id": 1463,
+   "gloss": "normal",
+   "km": "ធម្មតា",
+   "note": null
+  },
+  {
+   "id": 1464,
+   "gloss": "november",
+   "km": "ខែវិច្ឆិកា",
+   "note": null
+  },
+  {
+   "id": 1465,
+   "gloss": "nut",
+   "km": "គ្រាប់",
+   "note": "Ambiguous: a food nut. A metal nut is ខៅ."
+  },
+  {
+   "id": 1466,
+   "gloss": "octopus",
+   "km": "រតីយាវ",
+   "note": null
+  },
+  {
+   "id": 1467,
+   "gloss": "once",
+   "km": "ម្តង",
+   "note": null
+  },
+  {
+   "id": 1468,
+   "gloss": "organize",
+   "km": "រៀបចំ",
+   "note": null
+  },
+  {
+   "id": 1469,
+   "gloss": "over",
+   "km": "លើ / ចប់",
+   "note": "Ambiguous: \"above\" (លើ) or \"finished\" (ចប់)."
+  },
+  {
+   "id": 1470,
+   "gloss": "owl",
+   "km": "មៀម",
+   "note": null
+  },
+  {
+   "id": 1471,
+   "gloss": "p",
+   "km": "អក្សរ P",
+   "note": "ASL fingerspelled letter P."
+  },
+  {
+   "id": 1472,
+   "gloss": "parachute",
+   "km": "ឆ័ត្រយោង",
+   "note": null
+  },
+  {
+   "id": 1473,
+   "gloss": "paragraph",
+   "km": "កថាខណ្ឌ",
+   "note": null
+  },
+  {
+   "id": 1474,
+   "gloss": "parallel",
+   "km": "ស្រប",
+   "note": null
+  },
+  {
+   "id": 1475,
+   "gloss": "pay attention",
+   "km": "យកចិត្តទុកដាក់",
+   "note": null
+  },
+  {
+   "id": 1476,
+   "gloss": "peace",
+   "km": "សន្តិភាព",
+   "note": null
+  },
+  {
+   "id": 1477,
+   "gloss": "peanut butter",
+   "km": "ប៊ឺសណ្តែកដី",
+   "note": null
+  },
+  {
+   "id": 1478,
+   "gloss": "perfume",
+   "km": "ទឹកអប់",
+   "note": null
+  },
+  {
+   "id": 1479,
+   "gloss": "personality",
+   "km": "បុគ្គលិកលក្ខណៈ",
+   "note": null
+  },
+  {
+   "id": 1480,
+   "gloss": "pet",
+   "km": "សត្វចិញ្ចឹម",
+   "note": null
+  },
+  {
+   "id": 1481,
+   "gloss": "philadelphia",
+   "km": "ទីក្រុងហ្វីឡាដែលហ្វៀ",
+   "note": null
+  },
+  {
+   "id": 1482,
+   "gloss": "physician",
+   "km": "គ្រូពេទ្យ",
+   "note": null
+  },
+  {
+   "id": 1483,
+   "gloss": "piece",
+   "km": "ដុំ / ចំណែក",
+   "note": null
+  },
+  {
+   "id": 1484,
+   "gloss": "pity",
+   "km": "អាណិត",
+   "note": null
+  },
+  {
+   "id": 1485,
+   "gloss": "plant",
+   "km": "រុក្ខជាតិ / ដាំ",
+   "note": "Noun (រុក្ខជាតិ) or verb \"to plant\" (ដាំ)."
+  },
+  {
+   "id": 1486,
+   "gloss": "plenty",
+   "km": "ច្រើនណាស់",
+   "note": null
+  },
+  {
+   "id": 1487,
+   "gloss": "pneumonia",
+   "km": "រលាកសួត",
+   "note": null
+  },
+  {
+   "id": 1488,
+   "gloss": "politics",
+   "km": "នយោបាយ",
+   "note": null
+  },
+  {
+   "id": 1489,
+   "gloss": "position",
+   "km": "មុខតំណែង / ទីតាំង",
+   "note": "Ambiguous: job (មុខតំណែង) or location (ទីតាំង)."
+  },
+  {
+   "id": 1490,
+   "gloss": "pound",
+   "km": "ផោន",
+   "note": "Ambiguous: weight/currency. \"To pound\" is បុក."
+  },
+  {
+   "id": 1491,
+   "gloss": "pour",
+   "km": "ចាក់",
+   "note": null
+  },
+  {
+   "id": 1492,
+   "gloss": "praise",
+   "km": "សរសើរ",
+   "note": null
+  },
+  {
+   "id": 1493,
+   "gloss": "preach",
+   "km": "អធិប្បាយ",
+   "note": "Religious preaching."
+  },
+  {
+   "id": 1494,
+   "gloss": "preacher",
+   "km": "អ្នកអធិប្បាយ",
+   "note": null
+  },
+  {
+   "id": 1495,
+   "gloss": "prefer",
+   "km": "ចូលចិត្តជាង",
+   "note": null
+  },
+  {
+   "id": 1496,
+   "gloss": "pressure",
+   "km": "សម្ពាធ",
+   "note": null
+  },
+  {
+   "id": 1497,
+   "gloss": "principal",
+   "km": "នាយកសាលា",
+   "note": null
+  },
+  {
+   "id": 1498,
+   "gloss": "priority",
+   "km": "អាទិភាព",
+   "note": null
+  },
+  {
+   "id": 1499,
+   "gloss": "professional",
+   "km": "អ្នកជំនាញ",
+   "note": null
+  },
+  {
+   "id": 1500,
+   "gloss": "professor",
+   "km": "សាស្ត្រាចារ្យ",
+   "note": null
+  },
+  {
+   "id": 1501,
+   "gloss": "promote",
+   "km": "ដំឡើងឋានៈ",
+   "note": "Ambiguous: job promotion. Promoting a product is ផ្សព្វផ្សាយ."
+  },
+  {
+   "id": 1502,
+   "gloss": "prostitute",
+   "km": "ស្ត្រីរកស៊ីផ្លូវភេទ",
+   "note": null
+  },
+  {
+   "id": 1503,
+   "gloss": "proud",
+   "km": "មោទនភាព",
+   "note": null
+  },
+  {
+   "id": 1504,
+   "gloss": "quote",
+   "km": "ដកស្រង់",
+   "note": "Ambiguous: also a price quote (តារាងតម្លៃ)."
+  },
+  {
+   "id": 1505,
+   "gloss": "receive",
+   "km": "ទទួល",
+   "note": null
+  },
+  {
+   "id": 1506,
+   "gloss": "recent",
+   "km": "ថ្មីៗ",
+   "note": null
+  },
+  {
+   "id": 1507,
+   "gloss": "reduce",
+   "km": "កាត់បន្ថយ",
+   "note": null
+  },
+  {
+   "id": 1508,
+   "gloss": "refer",
+   "km": "សំដៅ / បញ្ជូន",
+   "note": "Ambiguous: \"refer to\" (សំដៅ) or \"refer someone\" (បញ្ជូន)."
+  },
+  {
+   "id": 1509,
+   "gloss": "referee",
+   "km": "អាជ្ញាកណ្តាល",
+   "note": null
+  },
+  {
+   "id": 1510,
+   "gloss": "relate",
+   "km": "ទាក់ទង",
+   "note": null
+  },
+  {
+   "id": 1511,
+   "gloss": "relax",
+   "km": "សម្រាក",
+   "note": null
+  },
+  {
+   "id": 1512,
+   "gloss": "remote control",
+   "km": "តេឡេបញ្ជា",
+   "note": null
+  },
+  {
+   "id": 1513,
+   "gloss": "rent",
+   "km": "ជួល",
+   "note": null
+  },
+  {
+   "id": 1514,
+   "gloss": "reputation",
+   "km": "កេរ្តិ៍ឈ្មោះ",
+   "note": null
+  },
+  {
+   "id": 1515,
+   "gloss": "resign",
+   "km": "លាលែង",
+   "note": null
+  },
+  {
+   "id": 1516,
+   "gloss": "responsible",
+   "km": "ទទួលខុសត្រូវ",
+   "note": null
+  },
+  {
+   "id": 1517,
+   "gloss": "ridiculous",
+   "km": "គួរឲ្យអស់សំណើច",
+   "note": null
+  },
+  {
+   "id": 1518,
+   "gloss": "road",
+   "km": "ផ្លូវ",
+   "note": null
+  },
+  {
+   "id": 1519,
+   "gloss": "robot",
+   "km": "មនុស្សយន្ត",
+   "note": null
+  },
+  {
+   "id": 1520,
+   "gloss": "rubber",
+   "km": "កៅស៊ូ",
+   "note": "Ambiguous: also an eraser (ជ័រលុប)."
+  },
+  {
+   "id": 1521,
+   "gloss": "safe",
+   "km": "សុវត្ថិភាព",
+   "note": "Ambiguous: also a strongbox (ទូដែក)."
+  },
+  {
+   "id": 1522,
+   "gloss": "sauce",
+   "km": "ទឹកជ្រលក់",
+   "note": null
+  },
+  {
+   "id": 1523,
+   "gloss": "sausage",
+   "km": "សាច់ក្រក",
+   "note": null
+  },
+  {
+   "id": 1524,
+   "gloss": "scold",
+   "km": "ស្តីបន្ទោស",
+   "note": null
+  },
+  {
+   "id": 1525,
+   "gloss": "senior",
+   "km": "ចាស់ / ជាន់ខ្ពស់",
+   "note": "Ambiguous: older person, senior rank, or final-year student."
+  },
+  {
+   "id": 1526,
+   "gloss": "september",
+   "km": "ខែកញ្ញា",
+   "note": null
+  },
+  {
+   "id": 1527,
+   "gloss": "several",
+   "km": "ច្រើន",
+   "note": null
+  },
+  {
+   "id": 1528,
+   "gloss": "shame",
+   "km": "ខ្មាស",
+   "note": null
+  },
+  {
+   "id": 1529,
+   "gloss": "shave",
+   "km": "កោរ",
+   "note": null
+  },
+  {
+   "id": 1530,
+   "gloss": "shoot",
+   "km": "បាញ់",
+   "note": "Ambiguous: also shooting a photo/video (ថត)."
+  },
+  {
+   "id": 1531,
+   "gloss": "shoulder",
+   "km": "ស្មា",
+   "note": null
+  },
+  {
+   "id": 1532,
+   "gloss": "silver",
+   "km": "ប្រាក់",
+   "note": "Metal. The colour is ពណ៌ប្រាក់."
+  },
+  {
+   "id": 1533,
+   "gloss": "simple",
+   "km": "សាមញ្ញ",
+   "note": null
+  },
+  {
+   "id": 1534,
+   "gloss": "siren",
+   "km": "ស៊ីរ៉ែន",
+   "note": null
+  },
+  {
+   "id": 1535,
+   "gloss": "size",
+   "km": "ទំហំ",
+   "note": null
+  },
+  {
+   "id": 1536,
+   "gloss": "skate",
+   "km": "ជិះស្គី",
+   "note": "Skating. Not sure if ice skates or roller skates."
+  },
+  {
+   "id": 1537,
+   "gloss": "skin",
+   "km": "ស្បែក",
+   "note": null
+  },
+  {
+   "id": 1538,
+   "gloss": "skunk",
+   "km": "សត្វស្កាំង",
+   "note": "North American animal; no common Khmer word."
+  },
+  {
+   "id": 1539,
+   "gloss": "slice",
+   "km": "ចំណិត",
+   "note": null
+  },
+  {
+   "id": 1540,
+   "gloss": "smooth",
+   "km": "រលោង",
+   "note": null
+  },
+  {
+   "id": 1541,
+   "gloss": "snack",
+   "km": "អាហារសម្រន់",
+   "note": null
+  },
+  {
+   "id": 1542,
+   "gloss": "snowman",
+   "km": "តុក្កតាព្រិល",
+   "note": null
+  },
+  {
+   "id": 1543,
+   "gloss": "society",
+   "km": "សង្គម",
+   "note": null
+  },
+  {
+   "id": 1544,
+   "gloss": "someone",
+   "km": "នរណាម្នាក់",
+   "note": null
+  },
+  {
+   "id": 1545,
+   "gloss": "song",
+   "km": "ចម្រៀង",
+   "note": null
+  },
+  {
+   "id": 1546,
+   "gloss": "sore throat",
+   "km": "ឈឺបំពង់ក",
+   "note": null
+  },
+  {
+   "id": 1547,
+   "gloss": "south america",
+   "km": "អាមេរិកខាងត្បូង",
+   "note": null
+  },
+  {
+   "id": 1548,
+   "gloss": "spanish",
+   "km": "ភាសាអេស្ប៉ាញ",
+   "note": "Language or person."
+  },
+  {
+   "id": 1549,
+   "gloss": "speak",
+   "km": "និយាយ",
+   "note": null
+  },
+  {
+   "id": 1550,
+   "gloss": "speed",
+   "km": "ល្បឿន",
+   "note": null
+  },
+  {
+   "id": 1551,
+   "gloss": "spell",
+   "km": "ប្រកប",
+   "note": "Spelling a word. A magic spell is មន្តអាគម."
+  },
+  {
+   "id": 1552,
+   "gloss": "spoon",
+   "km": "ស្លាបព្រា",
+   "note": null
+  },
+  {
+   "id": 1553,
+   "gloss": "spring",
+   "km": "រដូវផ្ការីក",
+   "note": "Ambiguous: the season (Cambodia has none). Also a metal spring (រ៉ឺស័រ)."
+  },
+  {
+   "id": 1554,
+   "gloss": "standard",
+   "km": "ស្តង់ដារ",
+   "note": null
+  },
+  {
+   "id": 1555,
+   "gloss": "statistics",
+   "km": "ស្ថិតិ",
+   "note": null
+  },
+  {
+   "id": 1556,
+   "gloss": "sticky",
+   "km": "ស្អិត",
+   "note": null
+  },
+  {
+   "id": 1557,
+   "gloss": "still",
+   "km": "នៅតែ",
+   "note": "Ambiguous: \"still / yet\". Also \"not moving\" (នៅស្ងៀម)."
+  },
+  {
+   "id": 1558,
+   "gloss": "stretch",
+   "km": "សន្ធឹង / ពត់ខ្លួន",
+   "note": "Stretching an object or one's body."
+  },
+  {
+   "id": 1559,
+   "gloss": "surgeon",
+   "km": "គ្រូពេទ្យវះកាត់",
+   "note": null
+  },
+  {
+   "id": 1560,
+   "gloss": "sweden",
+   "km": "ស៊ុយអែត",
+   "note": null
+  },
+  {
+   "id": 1561,
+   "gloss": "swimsuit",
+   "km": "ឈុតហែលទឹក",
+   "note": null
+  },
+  {
+   "id": 1562,
+   "gloss": "sympathy",
+   "km": "ការអាណិតអាសូរ",
+   "note": null
+  },
+  {
+   "id": 1563,
+   "gloss": "take turns",
+   "km": "វេនគ្នា",
+   "note": null
+  },
+  {
+   "id": 1564,
+   "gloss": "take up",
+   "km": "ចាប់ផ្តើមធ្វើ",
+   "note": "Starting a hobby. Not sure; also \"occupy space\"."
+  },
+  {
+   "id": 1565,
+   "gloss": "technology",
+   "km": "បច្ចេកវិទ្យា",
+   "note": null
+  },
+  {
+   "id": 1566,
+   "gloss": "temple",
+   "km": "វត្ត",
+   "note": "Buddhist temple. Body temple (side of head) is ថ្ងាស."
+  },
+  {
+   "id": 1567,
+   "gloss": "tender",
+   "km": "ទន់ភ្លន់",
+   "note": null
+  },
+  {
+   "id": 1568,
+   "gloss": "thailand",
+   "km": "ថៃ",
+   "note": null
+  },
+  {
+   "id": 1569,
+   "gloss": "theater",
+   "km": "រោងល្ខោន",
+   "note": null
+  },
+  {
+   "id": 1570,
+   "gloss": "them",
+   "km": "ពួកគេ",
+   "note": null
+  },
+  {
+   "id": 1571,
+   "gloss": "theme",
+   "km": "ប្រធានបទ",
+   "note": null
+  },
+  {
+   "id": 1572,
+   "gloss": "thick",
+   "km": "ក្រាស់",
+   "note": null
+  },
+  {
+   "id": 1573,
+   "gloss": "this",
+   "km": "នេះ",
+   "note": null
+  },
+  {
+   "id": 1574,
+   "gloss": "throat",
+   "km": "បំពង់ក",
+   "note": null
+  },
+  {
+   "id": 1575,
+   "gloss": "tissue",
+   "km": "ក្រដាសជូតមាត់",
+   "note": "Paper tissue. Body tissue is ជាលិកា."
+  },
+  {
+   "id": 1576,
+   "gloss": "tongue",
+   "km": "អណ្តាត",
+   "note": null
+  },
+  {
+   "id": 1577,
+   "gloss": "tonight",
+   "km": "យប់នេះ",
+   "note": null
+  },
+  {
+   "id": 1578,
+   "gloss": "tornado",
+   "km": "ខ្យល់កួច",
+   "note": null
+  },
+  {
+   "id": 1579,
+   "gloss": "tower",
+   "km": "ប៉ម",
+   "note": null
+  },
+  {
+   "id": 1580,
+   "gloss": "tranquil",
+   "km": "ស្ងប់ស្ងាត់",
+   "note": null
+  },
+  {
+   "id": 1581,
+   "gloss": "transform",
+   "km": "ផ្លាស់ប្តូររូបរាង",
+   "note": null
+  },
+  {
+   "id": 1582,
+   "gloss": "tutor",
+   "km": "គ្រូបង្រៀនគួរ",
+   "note": null
+  },
+  {
+   "id": 1583,
+   "gloss": "twin",
+   "km": "កូនភ្លោះ",
+   "note": null
+  },
+  {
+   "id": 1584,
+   "gloss": "united states",
+   "km": "សហរដ្ឋអាមេរិក",
+   "note": null
+  },
+  {
+   "id": 1585,
+   "gloss": "value",
+   "km": "តម្លៃ",
+   "note": null
+  },
+  {
+   "id": 1586,
+   "gloss": "visitor",
+   "km": "ភ្ញៀវ",
+   "note": null
+  },
+  {
+   "id": 1587,
+   "gloss": "waiter",
+   "km": "អ្នករត់តុ",
+   "note": null
+  },
+  {
+   "id": 1588,
+   "gloss": "wake up",
+   "km": "ក្រោកពីគេង / ភ្ញាក់",
+   "note": null
+  },
+  {
+   "id": 1589,
+   "gloss": "wallet",
+   "km": "កាបូបលុយ",
+   "note": null
+  },
+  {
+   "id": 1590,
+   "gloss": "wander",
+   "km": "ដើរលេង",
+   "note": null
+  },
+  {
+   "id": 1591,
+   "gloss": "wash face",
+   "km": "លាងមុខ",
+   "note": null
+  },
+  {
+   "id": 1592,
+   "gloss": "weight",
+   "km": "ទម្ងន់",
+   "note": null
+  },
+  {
+   "id": 1593,
+   "gloss": "whale",
+   "km": "ត្រីបាឡែន",
+   "note": null
+  },
+  {
+   "id": 1594,
+   "gloss": "whatever",
+   "km": "អ្វីក៏បាន",
+   "note": null
+  },
+  {
+   "id": 1595,
+   "gloss": "within",
+   "km": "ក្នុងរយៈ",
+   "note": null
+  },
+  {
+   "id": 1596,
+   "gloss": "wonder",
+   "km": "ឆ្ងល់",
+   "note": null
+  },
+  {
+   "id": 1597,
+   "gloss": "worker",
+   "km": "កម្មករ",
+   "note": null
+  },
+  {
+   "id": 1598,
+   "gloss": "worthless",
+   "km": "គ្មានតម្លៃ",
+   "note": null
+  },
+  {
+   "id": 1599,
+   "gloss": "wrap",
+   "km": "រុំ",
+   "note": null
+  },
+  {
+   "id": 1600,
+   "gloss": "accent",
+   "km": "សំនៀង",
+   "note": null
+  },
+  {
+   "id": 1601,
+   "gloss": "act",
+   "km": "សម្តែង",
+   "note": "Ambiguous: acting. Also \"to act / do\" (ធ្វើ) or a law (ច្បាប់)."
+  },
+  {
+   "id": 1602,
+   "gloss": "adapt",
+   "km": "សម្របខ្លួន",
+   "note": null
+  },
+  {
+   "id": 1603,
+   "gloss": "adjective",
+   "km": "គុណនាម",
+   "note": null
+  },
+  {
+   "id": 1604,
+   "gloss": "adjust",
+   "km": "កែតម្រូវ",
+   "note": null
+  },
+  {
+   "id": 1605,
+   "gloss": "admire",
+   "km": "កោតសរសើរ",
+   "note": null
+  },
+  {
+   "id": 1606,
+   "gloss": "admit",
+   "km": "សារភាព",
+   "note": "Ambiguous: confess. Also \"let in / admit to hospital\" (ទទួល)."
+  },
+  {
+   "id": 1607,
+   "gloss": "advanced",
+   "km": "កម្រិតខ្ពស់",
+   "note": null
+  },
+  {
+   "id": 1608,
+   "gloss": "adverb",
+   "km": "គុណកិរិយា",
+   "note": null
+  },
+  {
+   "id": 1609,
+   "gloss": "agreement",
+   "km": "កិច្ចព្រមព្រៀង",
+   "note": null
+  },
+  {
+   "id": 1610,
+   "gloss": "aid",
+   "km": "ជំនួយ",
+   "note": null
+  },
+  {
+   "id": 1611,
+   "gloss": "alligator",
+   "km": "ក្រពើ",
+   "note": null
+  },
+  {
+   "id": 1612,
+   "gloss": "amputate",
+   "km": "កាត់ចោល",
+   "note": "Amputating a limb."
+  },
+  {
+   "id": 1613,
+   "gloss": "anatomy",
+   "km": "កាយវិភាគវិទ្យា",
+   "note": null
+  },
+  {
+   "id": 1614,
+   "gloss": "annoy",
+   "km": "រំខាន",
+   "note": null
+  },
+  {
+   "id": 1615,
+   "gloss": "anyway",
+   "km": "យ៉ាងណាក៏ដោយ",
+   "note": null
+  },
+  {
+   "id": 1616,
+   "gloss": "approach",
+   "km": "ចូលទៅជិត",
+   "note": "Ambiguous: also \"a method\" (វិធីសាស្ត្រ)."
+  },
+  {
+   "id": 1617,
+   "gloss": "arizona",
+   "km": "រដ្ឋអារីហ្សូណា",
+   "note": null
+  },
+  {
+   "id": 1618,
+   "gloss": "assist",
+   "km": "ជួយ",
+   "note": null
+  },
+  {
+   "id": 1619,
+   "gloss": "assume",
+   "km": "សន្មត់",
+   "note": null
+  },
+  {
+   "id": 1620,
+   "gloss": "attorney",
+   "km": "មេធាវី",
+   "note": null
+  },
+  {
+   "id": 1621,
+   "gloss": "audiologist",
+   "km": "អ្នកជំនាញការស្តាប់",
+   "note": "Hearing specialist; no common Khmer word."
+  },
+  {
+   "id": 1622,
+   "gloss": "audiology",
+   "km": "វិទ្យាសាស្ត្រការស្តាប់",
+   "note": null
+  },
+  {
+   "id": 1623,
+   "gloss": "austria",
+   "km": "អូទ្រីស",
+   "note": null
+  },
+  {
+   "id": 1624,
+   "gloss": "author",
+   "km": "អ្នកនិពន្ធ",
+   "note": null
+  },
+  {
+   "id": 1625,
+   "gloss": "available",
+   "km": "មាន / ទំនេរ",
+   "note": "Ambiguous: \"in stock\" (មាន) or \"free time\" (ទំនេរ)."
+  },
+  {
+   "id": 1626,
+   "gloss": "award",
+   "km": "រង្វាន់",
+   "note": null
+  },
+  {
+   "id": 1627,
+   "gloss": "aware",
+   "km": "ដឹង",
+   "note": null
+  },
+  {
+   "id": 1628,
+   "gloss": "bank",
+   "km": "ធនាគារ",
+   "note": "Ambiguous: also a river bank (មាត់ទន្លេ)."
+  },
+  {
+   "id": 1629,
+   "gloss": "baptize",
+   "km": "ធ្វើពិធីជ្រមុជទឹក",
+   "note": "Christian ritual."
+  },
+  {
+   "id": 1630,
+   "gloss": "basic",
+   "km": "មូលដ្ឋាន",
+   "note": null
+  },
+  {
+   "id": 1631,
+   "gloss": "battery",
+   "km": "ថ្ម",
+   "note": null
+  },
+  {
+   "id": 1632,
+   "gloss": "berry",
+   "km": "ផ្លែបឺរី",
+   "note": null
+  },
+  {
+   "id": 1633,
+   "gloss": "beside",
+   "km": "នៅក្បែរ",
+   "note": null
+  },
+  {
+   "id": 1634,
+   "gloss": "between",
+   "km": "រវាង",
+   "note": null
+  },
+  {
+   "id": 1635,
+   "gloss": "binoculars",
+   "km": "កែវយឹត",
+   "note": null
+  },
+  {
+   "id": 1636,
+   "gloss": "blow",
+   "km": "ផ្លុំ",
+   "note": null
+  },
+  {
+   "id": 1637,
+   "gloss": "boast",
+   "km": "អួត",
+   "note": null
+  },
+  {
+   "id": 1638,
+   "gloss": "boil",
+   "km": "ស្ងោរ / ពុះ",
+   "note": "Cooking (ស្ងោរ) or water boiling (ពុះ)."
+  },
+  {
+   "id": 1639,
+   "gloss": "bookshelf",
+   "km": "ធ្នើសៀវភៅ",
+   "note": null
+  },
+  {
+   "id": 1640,
+   "gloss": "bookstore",
+   "km": "បណ្ណាគារ",
+   "note": null
+  },
+  {
+   "id": 1641,
+   "gloss": "boxing",
+   "km": "ប្រដាល់",
+   "note": null
+  },
+  {
+   "id": 1642,
+   "gloss": "braid",
+   "km": "ក្រងសក់",
+   "note": null
+  },
+  {
+   "id": 1643,
+   "gloss": "brain",
+   "km": "ខួរក្បាល",
+   "note": null
+  },
+  {
+   "id": 1644,
+   "gloss": "breakdown",
+   "km": "ខូច",
+   "note": "Ambiguous: machine broken down. Also a mental breakdown."
+  },
+  {
+   "id": 1645,
+   "gloss": "breakfast",
+   "km": "អាហារពេលព្រឹក",
+   "note": null
+  },
+  {
+   "id": 1646,
+   "gloss": "breeze",
+   "km": "ខ្យល់រំភើយ",
+   "note": null
+  },
+  {
+   "id": 1647,
+   "gloss": "bribe",
+   "km": "សំណូក",
+   "note": null
+  },
+  {
+   "id": 1648,
+   "gloss": "brochure",
+   "km": "ខិត្តប័ណ្ណ",
+   "note": null
+  },
+  {
+   "id": 1649,
+   "gloss": "buffalo",
+   "km": "ក្របី",
+   "note": "Asian water buffalo. ASL BUFFALO usually means the American bison or the city."
+  },
+  {
+   "id": 1650,
+   "gloss": "burp",
+   "km": "ភើ",
+   "note": null
+  },
+  {
+   "id": 1651,
+   "gloss": "bush",
+   "km": "គុម្ពោត",
+   "note": null
+  },
+  {
+   "id": 1652,
+   "gloss": "bye",
+   "km": "លាហើយ",
+   "note": null
+  },
+  {
+   "id": 1653,
+   "gloss": "camel",
+   "km": "អូដ្ឋ",
+   "note": null
+  },
+  {
+   "id": 1654,
+   "gloss": "candidate",
+   "km": "បេក្ខជន",
+   "note": null
+  },
+  {
+   "id": 1655,
+   "gloss": "cannot",
+   "km": "មិនអាច",
+   "note": null
+  },
+  {
+   "id": 1656,
+   "gloss": "captain",
+   "km": "ប្រធានក្រុម",
+   "note": "Ambiguous: team captain. Ship captain is មេបញ្ជាការកប៉ាល់."
+  },
+  {
+   "id": 1657,
+   "gloss": "carnival",
+   "km": "ពិធីបុណ្យកម្សាន្ត",
+   "note": null
+  },
+  {
+   "id": 1658,
+   "gloss": "caterpillar",
+   "km": "ដង្កូវ",
+   "note": null
+  },
+  {
+   "id": 1659,
+   "gloss": "cheerleader",
+   "km": "អ្នកលើកទឹកចិត្តកីឡា",
+   "note": "US sport role; no Khmer equivalent."
+  },
+  {
+   "id": 1660,
+   "gloss": "chemical",
+   "km": "សារធាតុគីមី",
+   "note": null
+  },
+  {
+   "id": 1661,
+   "gloss": "chicago",
+   "km": "ទីក្រុងឈីកាហ្គោ",
+   "note": null
+  },
+  {
+   "id": 1662,
+   "gloss": "choke",
+   "km": "ឈ្លក់",
+   "note": null
+  },
+  {
+   "id": 1663,
+   "gloss": "christ",
+   "km": "ព្រះគ្រិស្ត",
+   "note": null
+  },
+  {
+   "id": 1664,
+   "gloss": "click",
+   "km": "ចុច",
+   "note": "Mouse click."
+  },
+  {
+   "id": 1665,
+   "gloss": "closet",
+   "km": "ទូខោអាវ",
+   "note": null
+  },
+  {
+   "id": 1666,
+   "gloss": "clueless",
+   "km": "មិនដឹងអ្វីសោះ",
+   "note": null
+  },
+  {
+   "id": 1667,
+   "gloss": "clumsy",
+   "km": "ឆ្គាំឆ្គង",
+   "note": null
+  },
+  {
+   "id": 1668,
+   "gloss": "collect",
+   "km": "ប្រមូល",
+   "note": null
+  },
+  {
+   "id": 1669,
+   "gloss": "comma",
+   "km": "សញ្ញាក្បៀស",
+   "note": null
+  },
+  {
+   "id": 1670,
+   "gloss": "comment",
+   "km": "មតិ",
+   "note": null
+  },
+  {
+   "id": 1671,
+   "gloss": "commit",
+   "km": "ប្តេជ្ញា",
+   "note": "Ambiguous: commit to something. Committing a crime is ប្រព្រឹត្ត."
+  },
+  {
+   "id": 1672,
+   "gloss": "committee",
+   "km": "គណៈកម្មការ",
+   "note": null
+  },
+  {
+   "id": 1673,
+   "gloss": "common sense",
+   "km": "សុភវិនិច្ឆ័យ",
+   "note": null
+  },
+  {
+   "id": 1674,
+   "gloss": "compete",
+   "km": "ប្រកួត",
+   "note": null
+  },
+  {
+   "id": 1675,
+   "gloss": "concentrate",
+   "km": "ផ្តោតអារម្មណ៍",
+   "note": null
+  },
+  {
+   "id": 1676,
+   "gloss": "congratulations",
+   "km": "សូមអបអរសាទរ",
+   "note": null
+  },
+  {
+   "id": 1677,
+   "gloss": "consider",
+   "km": "ពិចារណា",
+   "note": null
+  },
+  {
+   "id": 1678,
+   "gloss": "construct",
+   "km": "សាងសង់",
+   "note": null
+  },
+  {
+   "id": 1679,
+   "gloss": "consume",
+   "km": "ប្រើប្រាស់",
+   "note": null
+  },
+  {
+   "id": 1680,
+   "gloss": "contest",
+   "km": "ការប្រកួត",
+   "note": null
+  },
+  {
+   "id": 1681,
+   "gloss": "conversation",
+   "km": "ការសន្ទនា",
+   "note": null
+  },
+  {
+   "id": 1682,
+   "gloss": "convert",
+   "km": "បំប្លែង",
+   "note": "Also \"convert religion\" (ប្តូរសាសនា)."
+  },
+  {
+   "id": 1683,
+   "gloss": "cooperate",
+   "km": "សហការ",
+   "note": null
+  },
+  {
+   "id": 1684,
+   "gloss": "counsel",
+   "km": "ផ្តល់ប្រឹក្សា",
+   "note": null
+  },
+  {
+   "id": 1685,
+   "gloss": "counselor",
+   "km": "ទីប្រឹក្សា",
+   "note": null
+  },
+  {
+   "id": 1686,
+   "gloss": "crave",
+   "km": "ចង់បានខ្លាំង",
+   "note": null
+  },
+  {
+   "id": 1687,
+   "gloss": "create",
+   "km": "បង្កើត",
+   "note": null
+  },
+  {
+   "id": 1688,
+   "gloss": "crocodile",
+   "km": "ក្រពើ",
+   "note": null
+  },
+  {
+   "id": 1689,
+   "gloss": "crown",
+   "km": "មកុដ",
+   "note": null
+  },
+  {
+   "id": 1690,
+   "gloss": "cuba",
+   "km": "គុយបា",
+   "note": null
+  },
+  {
+   "id": 1691,
+   "gloss": "curtain",
+   "km": "វាំងនន",
+   "note": null
+  },
+  {
+   "id": 1692,
+   "gloss": "customer",
+   "km": "អតិថិជន",
+   "note": null
+  },
+  {
+   "id": 1693,
+   "gloss": "d",
+   "km": "អក្សរ D",
+   "note": "ASL fingerspelled letter D."
+  },
+  {
+   "id": 1694,
+   "gloss": "damage",
+   "km": "ខូចខាត",
+   "note": null
+  },
+  {
+   "id": 1695,
+   "gloss": "dancer",
+   "km": "អ្នករាំ",
+   "note": null
+  },
+  {
+   "id": 1696,
+   "gloss": "danger",
+   "km": "គ្រោះថ្នាក់",
+   "note": null
+  },
+  {
+   "id": 1697,
+   "gloss": "dangerous",
+   "km": "គ្រោះថ្នាក់",
+   "note": null
+  },
+  {
+   "id": 1698,
+   "gloss": "dawn",
+   "km": "ព្រលឹម",
+   "note": null
+  },
+  {
+   "id": 1699,
+   "gloss": "death",
+   "km": "សេចក្តីស្លាប់",
+   "note": null
+  },
+  {
+   "id": 1700,
+   "gloss": "debate",
+   "km": "ជជែកដេញដោល",
+   "note": null
+  },
+  {
+   "id": 1701,
+   "gloss": "debt",
+   "km": "បំណុល",
+   "note": null
+  },
+  {
+   "id": 1702,
+   "gloss": "deliver",
+   "km": "ដឹកជញ្ជូន",
+   "note": null
+  },
+  {
+   "id": 1703,
+   "gloss": "democrat",
+   "km": "អ្នកប្រជាធិបតេយ្យ",
+   "note": "US political party member."
+  },
+  {
+   "id": 1704,
+   "gloss": "descend",
+   "km": "ចុះ",
+   "note": null
+  },
+  {
+   "id": 1705,
+   "gloss": "design",
+   "km": "រចនា",
+   "note": null
+  },
+  {
+   "id": 1706,
+   "gloss": "detective",
+   "km": "អ្នកស៊ើបអង្កេត",
+   "note": null
+  },
+  {
+   "id": 1707,
+   "gloss": "devil",
+   "km": "អារក្ស",
+   "note": null
+  },
+  {
+   "id": 1708,
+   "gloss": "dice",
+   "km": "គ្រាប់ឡុកឡាក់",
+   "note": null
+  },
+  {
+   "id": 1709,
+   "gloss": "difficult",
+   "km": "ពិបាក",
+   "note": null
+  },
+  {
+   "id": 1710,
+   "gloss": "dining room",
+   "km": "បន្ទប់បាយ",
+   "note": null
+  },
+  {
+   "id": 1711,
+   "gloss": "discipline",
+   "km": "វិន័យ",
+   "note": null
+  },
+  {
+   "id": 1712,
+   "gloss": "discount",
+   "km": "បញ្ចុះតម្លៃ",
+   "note": null
+  },
+  {
+   "id": 1713,
+   "gloss": "disgusted",
+   "km": "ខ្ពើម",
+   "note": null
+  },
+  {
+   "id": 1714,
+   "gloss": "disturb",
+   "km": "រំខាន",
+   "note": null
+  },
+  {
+   "id": 1715,
+   "gloss": "division",
+   "km": "ការចែក",
+   "note": "Ambiguous: maths division. Also a department (ផ្នែក)."
+  },
+  {
+   "id": 1716,
+   "gloss": "done",
+   "km": "រួចហើយ",
+   "note": null
+  },
+  {
+   "id": 1717,
+   "gloss": "drag",
+   "km": "អូស",
+   "note": null
+  },
+  {
+   "id": 1718,
+   "gloss": "dragon",
+   "km": "នាគ",
+   "note": null
+  },
+  {
+   "id": 1719,
+   "gloss": "drama",
+   "km": "រឿងល្ខោន",
+   "note": null
+  },
+  {
+   "id": 1720,
+   "gloss": "drug",
+   "km": "ថ្នាំ / គ្រឿងញៀន",
+   "note": "Ambiguous: medicine (ថ្នាំ) or illegal drugs (គ្រឿងញៀន)."
+  },
+  {
+   "id": 1721,
+   "gloss": "due",
+   "km": "ដល់កំណត់",
+   "note": null
+  },
+  {
+   "id": 1722,
+   "gloss": "dull",
+   "km": "ស្រអាប់ / ធុញ",
+   "note": "Ambiguous: not bright, not sharp (រិល), or boring (ធុញ)."
+  },
+  {
+   "id": 1723,
+   "gloss": "dusk",
+   "km": "ពេលព្រលប់",
+   "note": null
+  },
+  {
+   "id": 1724,
+   "gloss": "dvd",
+   "km": "ឌីវីឌី",
+   "note": null
+  },
+  {
+   "id": 1725,
+   "gloss": "dye",
+   "km": "ជ្រលក់ពណ៌",
+   "note": null
+  },
+  {
+   "id": 1726,
+   "gloss": "e",
+   "km": "អក្សរ E",
+   "note": "ASL fingerspelled letter E."
+  },
+  {
+   "id": 1727,
+   "gloss": "either",
+   "km": "មួយណាក៏បាន",
+   "note": null
+  },
+  {
+   "id": 1728,
+   "gloss": "electricity",
+   "km": "អគ្គិសនី",
+   "note": "Everyday: ភ្លើង."
+  },
+  {
+   "id": 1729,
+   "gloss": "elementary",
+   "km": "បឋមសិក្សា",
+   "note": "Primary school."
+  },
+  {
+   "id": 1730,
+   "gloss": "else",
+   "km": "ផ្សេងទៀត",
+   "note": null
+  },
+  {
+   "id": 1731,
+   "gloss": "emergency",
+   "km": "បន្ទាន់",
+   "note": null
+  },
+  {
+   "id": 1732,
+   "gloss": "engine",
+   "km": "ម៉ាស៊ីន",
+   "note": null
+  },
+  {
+   "id": 1733,
+   "gloss": "enormous",
+   "km": "ធំសម្បើម",
+   "note": null
+  },
+  {
+   "id": 1734,
+   "gloss": "eraser",
+   "km": "ជ័រលុប",
+   "note": null
+  },
+  {
+   "id": 1735,
+   "gloss": "every monday",
+   "km": "រៀងរាល់ថ្ងៃច័ន្ទ",
+   "note": null
+  },
+  {
+   "id": 1736,
+   "gloss": "every tuesday",
+   "km": "រៀងរាល់ថ្ងៃអង្គារ",
+   "note": null
+  },
+  {
+   "id": 1737,
+   "gloss": "everything",
+   "km": "អ្វីៗទាំងអស់",
+   "note": null
+  },
+  {
+   "id": 1738,
+   "gloss": "except",
+   "km": "លើកលែង",
+   "note": null
+  },
+  {
+   "id": 1739,
+   "gloss": "exhibit",
+   "km": "តាំងពិព័រណ៍",
+   "note": null
+  },
+  {
+   "id": 1740,
+   "gloss": "explode",
+   "km": "ផ្ទុះ",
+   "note": null
+  },
+  {
+   "id": 1741,
+   "gloss": "express",
+   "km": "បញ្ចេញ",
+   "note": "Expressing feelings or ideas."
+  },
+  {
+   "id": 1742,
+   "gloss": "f",
+   "km": "អក្សរ F",
+   "note": "ASL fingerspelled letter F."
+  },
+  {
+   "id": 1743,
+   "gloss": "fairy",
+   "km": "ទេពអប្សរ",
+   "note": null
+  },
+  {
+   "id": 1744,
+   "gloss": "familiar",
+   "km": "ធ្លាប់ស្គាល់",
+   "note": null
+  },
+  {
+   "id": 1745,
+   "gloss": "festival",
+   "km": "ពិធីបុណ្យ",
+   "note": null
+  },
+  {
+   "id": 1746,
+   "gloss": "finance",
+   "km": "ហិរញ្ញវត្ថុ",
+   "note": null
+  },
+  {
+   "id": 1747,
+   "gloss": "fingerspell",
+   "km": "ប្រកបដោយម្រាមដៃ",
+   "note": "Spelling words letter by letter with handshapes."
+  },
+  {
+   "id": 1748,
+   "gloss": "fire",
+   "km": "ភ្លើង",
+   "note": "Ambiguous: also \"fire someone from a job\" (បណ្តេញ)."
+  },
+  {
+   "id": 1749,
+   "gloss": "firefighter",
+   "km": "អ្នកពន្លត់អគ្គិភ័យ",
+   "note": null
+  },
+  {
+   "id": 1750,
+   "gloss": "five",
+   "km": "ប្រាំ",
+   "note": null
+  },
+  {
+   "id": 1751,
+   "gloss": "flatter",
+   "km": "បញ្ជោរ",
+   "note": null
+  },
+  {
+   "id": 1752,
+   "gloss": "fool",
+   "km": "មនុស្សល្ងង់",
+   "note": "Also \"to fool someone\" (បោក)."
+  },
+  {
+   "id": 1753,
+   "gloss": "forgive",
+   "km": "អភ័យទោស",
+   "note": null
+  },
+  {
+   "id": 1754,
+   "gloss": "former",
+   "km": "អតីត",
+   "note": null
+  },
+  {
+   "id": 1755,
+   "gloss": "freeway",
+   "km": "ផ្លូវល្បឿនលឿន",
+   "note": null
+  },
+  {
+   "id": 1756,
+   "gloss": "from now on",
+   "km": "ចាប់ពីពេលនេះតទៅ",
+   "note": null
+  },
+  {
+   "id": 1757,
+   "gloss": "g",
+   "km": "អក្សរ G",
+   "note": "ASL fingerspelled letter G."
+  },
+  {
+   "id": 1758,
+   "gloss": "gang",
+   "km": "ក្រុមក្មេងទំនើង",
+   "note": null
+  },
+  {
+   "id": 1759,
+   "gloss": "gay",
+   "km": "ស្រឡាញ់ភេទដូចគ្នា",
+   "note": null
+  },
+  {
+   "id": 1760,
+   "gloss": "geometry",
+   "km": "ធរណីមាត្រ",
+   "note": null
+  },
+  {
+   "id": 1761,
+   "gloss": "get up",
+   "km": "ក្រោក",
+   "note": null
+  },
+  {
+   "id": 1762,
+   "gloss": "gift",
+   "km": "អំណោយ",
+   "note": null
+  },
+  {
+   "id": 1763,
+   "gloss": "grab",
+   "km": "ចាប់",
+   "note": null
+  },
+  {
+   "id": 1764,
+   "gloss": "graduation",
+   "km": "ពិធីបញ្ចប់ការសិក្សា",
+   "note": null
+  },
+  {
+   "id": 1765,
+   "gloss": "grateful",
+   "km": "ដឹងគុណ",
+   "note": null
+  },
+  {
+   "id": 1766,
+   "gloss": "grey",
+   "km": "ពណ៌ប្រផេះ",
+   "note": null
+  },
+  {
+   "id": 1767,
+   "gloss": "gymnastics",
+   "km": "កាយសម្ព័ន្ធ",
+   "note": null
+  },
+  {
+   "id": 1768,
+   "gloss": "h",
+   "km": "អក្សរ H",
+   "note": "ASL fingerspelled letter H."
+  },
+  {
+   "id": 1769,
+   "gloss": "hang up",
+   "km": "ដាក់ទូរស័ព្ទចុះ",
+   "note": "Ending a phone call. Not sure; also hanging up clothes (ព្យួរ)."
+  },
+  {
+   "id": 1770,
+   "gloss": "hanukkah",
+   "km": "បុណ្យហានុកា",
+   "note": "Jewish holiday."
+  },
+  {
+   "id": 1771,
+   "gloss": "heap",
+   "km": "គំនរ",
+   "note": null
+  },
+  {
+   "id": 1772,
+   "gloss": "heart attack",
+   "km": "គាំងបេះដូង",
+   "note": null
+  },
+  {
+   "id": 1773,
+   "gloss": "hill",
+   "km": "ទួល",
+   "note": null
+  },
+  {
+   "id": 1774,
+   "gloss": "holy",
+   "km": "ពិសិដ្ឋ",
+   "note": null
+  },
+  {
+   "id": 1775,
+   "gloss": "hop",
+   "km": "លោត",
+   "note": null
+  },
+  {
+   "id": 1776,
+   "gloss": "host",
+   "km": "ម្ចាស់ផ្ទះ",
+   "note": "Also an event host (ពិធីករ)."
+  },
+  {
+   "id": 1777,
+   "gloss": "hot dog",
+   "km": "ហតដក",
+   "note": null
+  },
+  {
+   "id": 1778,
+   "gloss": "human",
+   "km": "មនុស្ស",
+   "note": null
+  },
+  {
+   "id": 1779,
+   "gloss": "i",
+   "km": "ខ្ញុំ / អក្សរ I",
+   "note": "Ambiguous: the pronoun \"I\" or ASL fingerspelled letter I."
+  },
+  {
+   "id": 1780,
+   "gloss": "ill",
+   "km": "ឈឺ",
+   "note": null
+  },
+  {
+   "id": 1781,
+   "gloss": "illegal",
+   "km": "ខុសច្បាប់",
+   "note": null
+  },
+  {
+   "id": 1782,
+   "gloss": "impact",
+   "km": "ផលប៉ះពាល់",
+   "note": null
+  },
+  {
+   "id": 1783,
+   "gloss": "individual",
+   "km": "បុគ្គល",
+   "note": null
+  },
+  {
+   "id": 1784,
+   "gloss": "inspect",
+   "km": "ត្រួតពិនិត្យ",
+   "note": null
+  },
+  {
+   "id": 1785,
+   "gloss": "inspire",
+   "km": "បំផុសគំនិត",
+   "note": null
+  },
+  {
+   "id": 1786,
+   "gloss": "intersection",
+   "km": "ផ្លូវបំបែក",
+   "note": "Road junction."
+  },
+  {
+   "id": 1787,
+   "gloss": "ireland",
+   "km": "អៀរឡង់",
+   "note": null
+  },
+  {
+   "id": 1788,
+   "gloss": "iron",
+   "km": "ដែក",
+   "note": "Ambiguous: the metal. Ironing clothes is អ៊ុត."
+  },
+  {
+   "id": 1789,
+   "gloss": "j",
+   "km": "អក្សរ J",
+   "note": "ASL fingerspelled letter J."
+  },
+  {
+   "id": 1790,
+   "gloss": "jewelry",
+   "km": "គ្រឿងអលង្ការ",
+   "note": null
+  },
+  {
+   "id": 1791,
+   "gloss": "journey",
+   "km": "ដំណើរ",
+   "note": null
+  },
+  {
+   "id": 1792,
+   "gloss": "joy",
+   "km": "សេចក្តីរីករាយ",
+   "note": null
+  },
+  {
+   "id": 1793,
+   "gloss": "july",
+   "km": "ខែកក្កដា",
+   "note": null
+  },
+  {
+   "id": 1794,
+   "gloss": "k",
+   "km": "អក្សរ K",
+   "note": "ASL fingerspelled letter K."
+  },
+  {
+   "id": 1795,
+   "gloss": "kid",
+   "km": "ក្មេង",
+   "note": null
+  },
+  {
+   "id": 1796,
+   "gloss": "kindergarten",
+   "km": "មត្តេយ្យ",
+   "note": null
+  },
+  {
+   "id": 1797,
+   "gloss": "lady",
+   "km": "នារី",
+   "note": null
+  },
+  {
+   "id": 1798,
+   "gloss": "lamp",
+   "km": "ចង្កៀង",
+   "note": null
+  },
+  {
+   "id": 1799,
+   "gloss": "last week",
+   "km": "សប្តាហ៍មុន",
+   "note": null
+  },
+  {
+   "id": 1800,
+   "gloss": "laundry",
+   "km": "បោកខោអាវ",
+   "note": null
+  },
+  {
+   "id": 1801,
+   "gloss": "leader",
+   "km": "អ្នកដឹកនាំ",
+   "note": null
+  },
+  {
+   "id": 1802,
+   "gloss": "league",
+   "km": "សម្ព័ន្ធ",
+   "note": "Sports league."
+  },
+  {
+   "id": 1803,
+   "gloss": "leak",
+   "km": "លេច",
+   "note": null
+  },
+  {
+   "id": 1804,
+   "gloss": "legal",
+   "km": "ស្របច្បាប់",
+   "note": null
+  },
+  {
+   "id": 1805,
+   "gloss": "let",
+   "km": "ឲ្យ / អនុញ្ញាត",
+   "note": null
+  },
+  {
+   "id": 1806,
+   "gloss": "liability",
+   "km": "ទំនួលខុសត្រូវ",
+   "note": null
+  },
+  {
+   "id": 1807,
+   "gloss": "librarian",
+   "km": "បណ្ណារក្ស",
+   "note": null
+  },
+  {
+   "id": 1808,
+   "gloss": "license",
+   "km": "អាជ្ញាប័ណ្ណ",
+   "note": "Also a driving licence (ប័ណ្ណបើកបរ)."
+  },
+  {
+   "id": 1809,
+   "gloss": "little bit",
+   "km": "បន្តិច",
+   "note": null
+  },
+  {
+   "id": 1810,
+   "gloss": "loan",
+   "km": "ប្រាក់កម្ចី",
+   "note": null
+  },
+  {
+   "id": 1811,
+   "gloss": "look at",
+   "km": "មើល",
+   "note": null
+  },
+  {
+   "id": 1812,
+   "gloss": "look for",
+   "km": "រក",
+   "note": null
+  },
+  {
+   "id": 1813,
+   "gloss": "lord",
+   "km": "ព្រះអម្ចាស់",
+   "note": "Religious \"Lord\"."
+  },
+  {
+   "id": 1814,
+   "gloss": "m",
+   "km": "អក្សរ M",
+   "note": "ASL fingerspelled letter M."
+  },
+  {
+   "id": 1815,
+   "gloss": "meaning",
+   "km": "អត្ថន័យ",
+   "note": null
+  },
+  {
+   "id": 1816,
+   "gloss": "melody",
+   "km": "បទភ្លេង",
+   "note": null
+  },
+  {
+   "id": 1817,
+   "gloss": "melt",
+   "km": "រលាយ",
+   "note": null
+  },
+  {
+   "id": 1818,
+   "gloss": "mention",
+   "km": "និយាយដល់",
+   "note": null
+  },
+  {
+   "id": 1819,
+   "gloss": "microscope",
+   "km": "មីក្រូទស្សន៍",
+   "note": null
+  },
+  {
+   "id": 1820,
+   "gloss": "midnight",
+   "km": "អាធ្រាត្រ",
+   "note": null
+  },
+  {
+   "id": 1821,
+   "gloss": "military",
+   "km": "យោធា",
+   "note": null
+  },
+  {
+   "id": 1822,
+   "gloss": "mine",
+   "km": "របស់ខ្ញុំ",
+   "note": "Ambiguous: \"mine (my own)\". Also a landmine (មីន)."
+  },
+  {
+   "id": 1823,
+   "gloss": "mistake",
+   "km": "កំហុស",
+   "note": null
+  },
+  {
+   "id": 1824,
+   "gloss": "mock",
+   "km": "ចំអក",
+   "note": null
+  },
+  {
+   "id": 1825,
+   "gloss": "moose",
+   "km": "សត្វម៉ូស",
+   "note": "North American animal; no common Khmer word."
+  },
+  {
+   "id": 1826,
+   "gloss": "mosquito",
+   "km": "មូស",
+   "note": null
+  },
+  {
+   "id": 1827,
+   "gloss": "motivate",
+   "km": "ជំរុញទឹកចិត្ត",
+   "note": null
+  },
+  {
+   "id": 1828,
+   "gloss": "murder",
+   "km": "ឃាតកម្ម",
+   "note": null
+  },
+  {
+   "id": 1829,
+   "gloss": "n",
+   "km": "អក្សរ N",
+   "note": "ASL fingerspelled letter N."
+  },
+  {
+   "id": 1830,
+   "gloss": "narrow",
+   "km": "តូចចង្អៀត",
+   "note": null
+  },
+  {
+   "id": 1831,
+   "gloss": "necessary",
+   "km": "ចាំបាច់",
+   "note": null
+  },
+  {
+   "id": 1832,
+   "gloss": "negotiate",
+   "km": "ចរចា",
+   "note": null
+  },
+  {
+   "id": 1833,
+   "gloss": "new york",
+   "km": "ញូវយ៉ក",
+   "note": null
+  },
+  {
+   "id": 1834,
+   "gloss": "nine",
+   "km": "ប្រាំបួន",
+   "note": null
+  },
+  {
+   "id": 1835,
+   "gloss": "northwest",
+   "km": "ពាយ័ព្យ",
+   "note": null
+  },
+  {
+   "id": 1836,
+   "gloss": "not yet",
+   "km": "មិនទាន់",
+   "note": null
+  },
+  {
+   "id": 1837,
+   "gloss": "notice",
+   "km": "កត់សម្គាល់",
+   "note": "Ambiguous: also a written notice (សេចក្តីជូនដំណឹង)."
+  },
+  {
+   "id": 1838,
+   "gloss": "numerous",
+   "km": "ច្រើនណាស់",
+   "note": null
+  },
+  {
+   "id": 1839,
+   "gloss": "nun",
+   "km": "ដូនជី",
+   "note": "Ambiguous: Christian nun vs Buddhist nun (both ដូនជី)."
+  },
+  {
+   "id": 1840,
+   "gloss": "o",
+   "km": "អក្សរ O",
+   "note": "ASL fingerspelled letter O."
+  },
+  {
+   "id": 1841,
+   "gloss": "objective",
+   "km": "គោលបំណង",
+   "note": null
+  },
+  {
+   "id": 1842,
+   "gloss": "obsess",
+   "km": "ងប់ងល់",
+   "note": null
+  },
+  {
+   "id": 1843,
+   "gloss": "obtain",
+   "km": "ទទួលបាន",
+   "note": null
+  },
+  {
+   "id": 1844,
+   "gloss": "occur",
+   "km": "កើតឡើង",
+   "note": null
+  },
+  {
+   "id": 1845,
+   "gloss": "odor",
+   "km": "ក្លិន",
+   "note": null
+  },
+  {
+   "id": 1846,
+   "gloss": "olympics",
+   "km": "កីឡាអូឡាំពិក",
+   "note": null
+  },
+  {
+   "id": 1847,
+   "gloss": "or",
+   "km": "ឬ",
+   "note": null
+  },
+  {
+   "id": 1848,
+   "gloss": "oral",
+   "km": "ផ្ទាល់មាត់",
+   "note": "In Deaf education: speech and lip-reading instead of signing."
+  },
+  {
+   "id": 1849,
+   "gloss": "our",
+   "km": "របស់យើង",
+   "note": null
+  },
+  {
+   "id": 1850,
+   "gloss": "overcome",
+   "km": "យកឈ្នះ",
+   "note": null
+  },
+  {
+   "id": 1851,
+   "gloss": "pack",
+   "km": "វេចខ្ចប់",
+   "note": null
+  },
+  {
+   "id": 1852,
+   "gloss": "painter",
+   "km": "វិចិត្រករ",
+   "note": "Artist. A house painter is ជាងលាបថ្នាំ."
+  },
+  {
+   "id": 1853,
+   "gloss": "part",
+   "km": "ផ្នែក",
+   "note": null
+  },
+  {
+   "id": 1854,
+   "gloss": "pause",
+   "km": "ផ្អាក",
+   "note": null
+  },
+  {
+   "id": 1855,
+   "gloss": "peaceful",
+   "km": "សុខសាន្ត",
+   "note": null
+  },
+  {
+   "id": 1856,
+   "gloss": "pear",
+   "km": "ផ្លែសារី",
+   "note": null
+  },
+  {
+   "id": 1857,
+   "gloss": "peel",
+   "km": "បក",
+   "note": null
+  },
+  {
+   "id": 1858,
+   "gloss": "penalty",
+   "km": "ការពិន័យ",
+   "note": null
+  },
+  {
+   "id": 1859,
+   "gloss": "pennsylvania",
+   "km": "រដ្ឋផេនស៊ីលវេនៀ",
+   "note": null
+  },
+  {
+   "id": 1860,
+   "gloss": "penny",
+   "km": "កាក់ ១ សេន",
+   "note": "US 1-cent coin."
+  },
+  {
+   "id": 1861,
+   "gloss": "permit",
+   "km": "អនុញ្ញាត",
+   "note": "Also a permit document (លិខិតអនុញ្ញាត)."
+  },
+  {
+   "id": 1862,
+   "gloss": "phrase",
+   "km": "ឃ្លា",
+   "note": null
+  },
+  {
+   "id": 1863,
+   "gloss": "pickle",
+   "km": "ជ្រក់",
+   "note": null
+  },
+  {
+   "id": 1864,
+   "gloss": "pilot",
+   "km": "អ្នកបើកយន្តហោះ",
+   "note": null
+  },
+  {
+   "id": 1865,
+   "gloss": "player",
+   "km": "កីឡាករ",
+   "note": "Also a music player."
+  },
+  {
+   "id": 1866,
+   "gloss": "polar bear",
+   "km": "ខ្លាឃ្មុំស",
+   "note": null
+  },
+  {
+   "id": 1867,
+   "gloss": "policeman",
+   "km": "ប៉ូលិស",
+   "note": null
+  },
+  {
+   "id": 1868,
+   "gloss": "poop",
+   "km": "អាចម៍",
+   "note": null
+  },
+  {
+   "id": 1869,
+   "gloss": "post",
+   "km": "ផ្ញើ / បង្ហោះ",
+   "note": "Ambiguous: mail (ផ្ញើ), social-media post (បង្ហោះ), or a pole (បង្គោល)."
+  },
+  {
+   "id": 1870,
+   "gloss": "potential",
+   "km": "សក្តានុពល",
+   "note": null
+  },
+  {
+   "id": 1871,
+   "gloss": "poverty",
+   "km": "ភាពក្រីក្រ",
+   "note": null
+  },
+  {
+   "id": 1872,
+   "gloss": "precious",
+   "km": "មានតម្លៃ",
+   "note": null
+  },
+  {
+   "id": 1873,
+   "gloss": "precipitation",
+   "km": "ទឹកភ្លៀង",
+   "note": "Rain/snow in weather reports."
+  },
+  {
+   "id": 1874,
+   "gloss": "precise",
+   "km": "ច្បាស់លាស់",
+   "note": null
+  },
+  {
+   "id": 1875,
+   "gloss": "preschool",
+   "km": "មត្តេយ្យសិក្សា",
+   "note": null
+  },
+  {
+   "id": 1876,
+   "gloss": "pride",
+   "km": "មោទនភាព",
+   "note": null
+  },
+  {
+   "id": 1877,
+   "gloss": "prince",
+   "km": "ព្រះអង្គម្ចាស់",
+   "note": null
+  },
+  {
+   "id": 1878,
+   "gloss": "princess",
+   "km": "ព្រះនាង",
+   "note": null
+  },
+  {
+   "id": 1879,
+   "gloss": "principle",
+   "km": "គោលការណ៍",
+   "note": null
+  },
+  {
+   "id": 1880,
+   "gloss": "process",
+   "km": "ដំណើរការ",
+   "note": null
+  },
+  {
+   "id": 1881,
+   "gloss": "profit",
+   "km": "ប្រាក់ចំណេញ",
+   "note": null
+  },
+  {
+   "id": 1882,
+   "gloss": "progress",
+   "km": "វឌ្ឍនភាព",
+   "note": null
+  },
+  {
+   "id": 1883,
+   "gloss": "propaganda",
+   "km": "ការឃោសនា",
+   "note": null
+  },
+  {
+   "id": 1884,
+   "gloss": "proper",
+   "km": "ត្រឹមត្រូវ",
+   "note": null
+  },
+  {
+   "id": 1885,
+   "gloss": "psychologist",
+   "km": "អ្នកចិត្តវិទ្យា",
+   "note": null
+  },
+  {
+   "id": 1886,
+   "gloss": "public",
+   "km": "សាធារណៈ",
+   "note": null
+  },
+  {
+   "id": 1887,
+   "gloss": "publish",
+   "km": "បោះពុម្ពផ្សាយ",
+   "note": null
+  },
+  {
+   "id": 1888,
+   "gloss": "purchase",
+   "km": "ទិញ",
+   "note": null
+  },
+  {
+   "id": 1889,
+   "gloss": "pure",
+   "km": "បរិសុទ្ធ",
+   "note": null
+  },
+  {
+   "id": 1890,
+   "gloss": "pursue",
+   "km": "តាមរក",
+   "note": null
+  },
+  {
+   "id": 1891,
+   "gloss": "put off",
+   "km": "ពន្យារ",
+   "note": null
+  },
+  {
+   "id": 1892,
+   "gloss": "q",
+   "km": "អក្សរ Q",
+   "note": "ASL fingerspelled letter Q."
+  },
+  {
+   "id": 1893,
+   "gloss": "quality",
+   "km": "គុណភាព",
+   "note": null
+  },
+  {
+   "id": 1894,
+   "gloss": "quarrel",
+   "km": "ឈ្លោះ",
+   "note": null
+  },
+  {
+   "id": 1895,
+   "gloss": "quarter",
+   "km": "មួយភាគបួន",
+   "note": "Ambiguous: a quarter. Also a US 25-cent coin."
+  },
+  {
+   "id": 1896,
+   "gloss": "r",
+   "km": "អក្សរ R",
+   "note": "ASL fingerspelled letter R."
+  },
+  {
+   "id": 1897,
+   "gloss": "rage",
+   "km": "កំហឹង",
+   "note": null
+  },
+  {
+   "id": 1898,
+   "gloss": "rather",
+   "km": "ជាជាង",
+   "note": null
+  },
+  {
+   "id": 1899,
+   "gloss": "real",
+   "km": "ពិត",
+   "note": null
+  },
+  {
+   "id": 1900,
+   "gloss": "recliner",
+   "km": "កៅអីអង្រឹង",
+   "note": "Reclining armchair."
+  },
+  {
+   "id": 1901,
+   "gloss": "recommend",
+   "km": "ណែនាំ",
+   "note": null
+  },
+  {
+   "id": 1902,
+   "gloss": "recover",
+   "km": "ជាសះស្បើយ",
+   "note": "Recover from illness."
+  },
+  {
+   "id": 1903,
+   "gloss": "regular",
+   "km": "ទៀងទាត់",
+   "note": null
+  },
+  {
+   "id": 1904,
+   "gloss": "release",
+   "km": "ដោះលែង",
+   "note": "Ambiguous: set free. Also release a product (ចេញផ្សាយ)."
+  },
+  {
+   "id": 1905,
+   "gloss": "relief",
+   "km": "ធូរស្រាល",
+   "note": null
+  },
+  {
+   "id": 1906,
+   "gloss": "rely",
+   "km": "ពឹងផ្អែក",
+   "note": null
+  },
+  {
+   "id": 1907,
+   "gloss": "reply",
+   "km": "ឆ្លើយតប",
+   "note": null
+  },
+  {
+   "id": 1908,
+   "gloss": "rescue",
+   "km": "ជួយសង្គ្រោះ",
+   "note": null
+  },
+  {
+   "id": 1909,
+   "gloss": "resist",
+   "km": "តស៊ូ",
+   "note": null
+  },
+  {
+   "id": 1910,
+   "gloss": "restroom",
+   "km": "បង្គន់",
+   "note": null
+  },
+  {
+   "id": 1911,
+   "gloss": "retreat",
+   "km": "ដកថយ",
+   "note": null
+  },
+  {
+   "id": 1912,
+   "gloss": "roar",
+   "km": "គ្រហឹម",
+   "note": null
+  },
+  {
+   "id": 1913,
+   "gloss": "robber",
+   "km": "ចោរប្លន់",
+   "note": null
+  },
+  {
+   "id": 1914,
+   "gloss": "roommate",
+   "km": "អ្នករួមបន្ទប់",
+   "note": null
+  },
+  {
+   "id": 1915,
+   "gloss": "rose",
+   "km": "ផ្កាកុលាប",
+   "note": null
+  },
+  {
+   "id": 1916,
+   "gloss": "ruin",
+   "km": "បំផ្លាញ",
+   "note": null
+  },
+  {
+   "id": 1917,
+   "gloss": "s",
+   "km": "អក្សរ S",
+   "note": "ASL fingerspelled letter S."
+  },
+  {
+   "id": 1918,
+   "gloss": "salary",
+   "km": "ប្រាក់ខែ",
+   "note": null
+  },
+  {
+   "id": 1919,
+   "gloss": "saw",
+   "km": "រណារ",
+   "note": "Ambiguous: the tool. Also past of \"see\" (បានឃើញ)."
+  },
+  {
+   "id": 1920,
+   "gloss": "scan",
+   "km": "ស្កេន",
+   "note": null
+  },
+  {
+   "id": 1921,
+   "gloss": "scream",
+   "km": "ស្រែក",
+   "note": null
+  },
+  {
+   "id": 1922,
+   "gloss": "sculpture",
+   "km": "ចម្លាក់",
+   "note": null
+  },
+  {
+   "id": 1923,
+   "gloss": "sea",
+   "km": "សមុទ្រ",
+   "note": null
+  },
+  {
+   "id": 1924,
+   "gloss": "seldom",
+   "km": "កម្រ",
+   "note": null
+  },
+  {
+   "id": 1925,
+   "gloss": "sequence",
+   "km": "លំដាប់",
+   "note": null
+  },
+  {
+   "id": 1926,
+   "gloss": "settle",
+   "km": "តាំងទីលំនៅ",
+   "note": "Ambiguous: settle somewhere. Also settle a dispute (ដោះស្រាយ)."
+  },
+  {
+   "id": 1927,
+   "gloss": "shout",
+   "km": "ស្រែក",
+   "note": null
+  },
+  {
+   "id": 1928,
+   "gloss": "shovel",
+   "km": "ប៉ែល",
+   "note": null
+  },
+  {
+   "id": 1929,
+   "gloss": "sin",
+   "km": "បាប",
+   "note": null
+  },
+  {
+   "id": 1930,
+   "gloss": "singer",
+   "km": "អ្នកចម្រៀង",
+   "note": null
+  },
+  {
+   "id": 1931,
+   "gloss": "sixteen",
+   "km": "ដប់ប្រាំមួយ",
+   "note": null
+  },
+  {
+   "id": 1932,
+   "gloss": "ski",
+   "km": "ជិះស្គីលើព្រិល",
+   "note": null
+  },
+  {
+   "id": 1933,
+   "gloss": "skip",
+   "km": "រំលង",
+   "note": "Ambiguous: skip over. Also skipping (jumping) (លោត)."
+  },
+  {
+   "id": 1934,
+   "gloss": "smoking",
+   "km": "ជក់បារី",
+   "note": null
+  },
+  {
+   "id": 1935,
+   "gloss": "sofa",
+   "km": "សាឡុង",
+   "note": null
+  },
+  {
+   "id": 1936,
+   "gloss": "soldier",
+   "km": "ទាហាន",
+   "note": null
+  },
+  {
+   "id": 1937,
+   "gloss": "solve",
+   "km": "ដោះស្រាយ",
+   "note": null
+  },
+  {
+   "id": 1938,
+   "gloss": "someday",
+   "km": "ថ្ងៃណាមួយ",
+   "note": null
+  },
+  {
+   "id": 1939,
+   "gloss": "something",
+   "km": "អ្វីមួយ",
+   "note": null
+  },
+  {
+   "id": 1940,
+   "gloss": "somewhere",
+   "km": "កន្លែងណាមួយ",
+   "note": null
+  },
+  {
+   "id": 1941,
+   "gloss": "soul",
+   "km": "ព្រលឹង",
+   "note": null
+  },
+  {
+   "id": 1942,
+   "gloss": "spill",
+   "km": "កំពប់",
+   "note": null
+  },
+  {
+   "id": 1943,
+   "gloss": "spit",
+   "km": "ស្តោះទឹកមាត់",
+   "note": null
+  },
+  {
+   "id": 1944,
+   "gloss": "spread",
+   "km": "រាលដាល",
+   "note": "Ambiguous: also spreading butter (លាប)."
+  },
+  {
+   "id": 1945,
+   "gloss": "sprint",
+   "km": "រត់ប្រណាំង",
+   "note": null
+  },
+  {
+   "id": 1946,
+   "gloss": "squeeze",
+   "km": "ច្របាច់",
+   "note": null
+  },
+  {
+   "id": 1947,
+   "gloss": "stadium",
+   "km": "ពហុកីឡដ្ឋាន",
+   "note": null
+  },
+  {
+   "id": 1948,
+   "gloss": "stepfather",
+   "km": "ឪពុកចុង",
+   "note": null
+  },
+  {
+   "id": 1949,
+   "gloss": "sting",
+   "km": "ទិច",
+   "note": null
+  },
+  {
+   "id": 1950,
+   "gloss": "stir",
+   "km": "កូរ",
+   "note": null
+  },
+  {
+   "id": 1951,
+   "gloss": "stitch",
+   "km": "ដេរ",
+   "note": null
+  },
+  {
+   "id": 1952,
+   "gloss": "stuck",
+   "km": "ជាប់",
+   "note": null
+  },
+  {
+   "id": 1953,
+   "gloss": "sue",
+   "km": "ប្តឹង",
+   "note": null
+  },
+  {
+   "id": 1954,
+   "gloss": "sunshine",
+   "km": "ពន្លឺថ្ងៃ",
+   "note": null
+  },
+  {
+   "id": 1955,
+   "gloss": "superman",
+   "km": "សុភមនុស្ស (Superman)",
+   "note": "Comic character name."
+  },
+  {
+   "id": 1956,
+   "gloss": "surrender",
+   "km": "ចុះចាញ់",
+   "note": null
+  },
+  {
+   "id": 1957,
+   "gloss": "suspend",
+   "km": "ផ្អាក",
+   "note": null
+  },
+  {
+   "id": 1958,
+   "gloss": "swimming",
+   "km": "ហែលទឹក",
+   "note": null
+  },
+  {
+   "id": 1959,
+   "gloss": "t",
+   "km": "អក្សរ T",
+   "note": "ASL fingerspelled letter T."
+  },
+  {
+   "id": 1960,
+   "gloss": "talent",
+   "km": "ទេពកោសល្យ",
+   "note": null
+  },
+  {
+   "id": 1961,
+   "gloss": "telescope",
+   "km": "កែវយឹតតារាសាស្ត្រ",
+   "note": null
+  },
+  {
+   "id": 1962,
+   "gloss": "tempt",
+   "km": "ល្បួង",
+   "note": null
+  },
+  {
+   "id": 1963,
+   "gloss": "ten",
+   "km": "ដប់",
+   "note": null
+  },
+  {
+   "id": 1964,
+   "gloss": "tend",
+   "km": "តែងតែ",
+   "note": "\"Tend to\". Also \"tend to someone\" (មើលថែ)."
+  },
+  {
+   "id": 1965,
+   "gloss": "testify",
+   "km": "ផ្តល់សក្ខីកម្ម",
+   "note": null
+  },
+  {
+   "id": 1966,
+   "gloss": "texas",
+   "km": "រដ្ឋតិចសាស់",
+   "note": null
+  },
+  {
+   "id": 1967,
+   "gloss": "text",
+   "km": "សារ / អត្ថបទ",
+   "note": "Ambiguous: text message (សារ) or written text (អត្ថបទ)."
+  },
+  {
+   "id": 1968,
+   "gloss": "than",
+   "km": "ជាង",
+   "note": null
+  },
+  {
+   "id": 1969,
+   "gloss": "therefore",
+   "km": "ដូច្នេះ",
+   "note": null
+  },
+  {
+   "id": 1970,
+   "gloss": "thrill",
+   "km": "រំភើប",
+   "note": null
+  },
+  {
+   "id": 1971,
+   "gloss": "tobacco",
+   "km": "ថ្នាំជក់",
+   "note": null
+  },
+  {
+   "id": 1972,
+   "gloss": "toilet paper",
+   "km": "ក្រដាសអនាម័យ",
+   "note": null
+  },
+  {
+   "id": 1973,
+   "gloss": "tolerate",
+   "km": "អត់ឱន",
+   "note": null
+  },
+  {
+   "id": 1974,
+   "gloss": "torture",
+   "km": "ធ្វើទារុណកម្ម",
+   "note": null
+  },
+  {
+   "id": 1975,
+   "gloss": "towel",
+   "km": "កន្សែង",
+   "note": null
+  },
+  {
+   "id": 1976,
+   "gloss": "trip",
+   "km": "ដំណើរ",
+   "note": "Ambiguous: a journey. Also \"to trip / stumble\" (ជំពប់)."
+  },
+  {
+   "id": 1977,
+   "gloss": "truth",
+   "km": "ការពិត",
+   "note": null
+  },
+  {
+   "id": 1978,
+   "gloss": "turn",
+   "km": "បត់",
+   "note": "Ambiguous: turn left/right (បត់). Also \"your turn\" (វេន)."
+  },
+  {
+   "id": 1979,
+   "gloss": "tv",
+   "km": "ទូរទស្សន៍",
+   "note": null
+  },
+  {
+   "id": 1980,
+   "gloss": "u",
+   "km": "អក្សរ U",
+   "note": "ASL fingerspelled letter U."
+  },
+  {
+   "id": 1981,
+   "gloss": "unique",
+   "km": "ប្លែក / តែមួយគត់",
+   "note": null
+  },
+  {
+   "id": 1982,
+   "gloss": "upstairs",
+   "km": "ជាន់លើ",
+   "note": null
+  },
+  {
+   "id": 1983,
+   "gloss": "v",
+   "km": "អក្សរ V",
+   "note": "ASL fingerspelled letter V."
+  },
+  {
+   "id": 1984,
+   "gloss": "vacant",
+   "km": "ទំនេរ",
+   "note": null
+  },
+  {
+   "id": 1985,
+   "gloss": "vague",
+   "km": "មិនច្បាស់",
+   "note": null
+  },
+  {
+   "id": 1986,
+   "gloss": "valley",
+   "km": "ជ្រលងភ្នំ",
+   "note": null
+  },
+  {
+   "id": 1987,
+   "gloss": "vampire",
+   "km": "បិសាចជញ្ជក់ឈាម",
+   "note": null
+  },
+  {
+   "id": 1988,
+   "gloss": "very",
+   "km": "ណាស់",
+   "note": null
+  },
+  {
+   "id": 1989,
+   "gloss": "vice president",
+   "km": "អនុប្រធានាធិបតី",
+   "note": null
+  },
+  {
+   "id": 1990,
+   "gloss": "viewpoint",
+   "km": "ទស្សនៈ",
+   "note": null
+  },
+  {
+   "id": 1991,
+   "gloss": "visualize",
+   "km": "ស្រមៃ",
+   "note": null
+  },
+  {
+   "id": 1992,
+   "gloss": "vlog",
+   "km": "វីឡុក",
+   "note": "Video blog."
+  },
+  {
+   "id": 1993,
+   "gloss": "volleyball",
+   "km": "បាល់ទះ",
+   "note": null
+  },
+  {
+   "id": 1994,
+   "gloss": "w",
+   "km": "អក្សរ W",
+   "note": "ASL fingerspelled letter W."
+  },
+  {
+   "id": 1995,
+   "gloss": "washington",
+   "km": "វ៉ាស៊ីនតោន",
+   "note": "Ambiguous: Washington DC or Washington state."
+  },
+  {
+   "id": 1996,
+   "gloss": "waterfall",
+   "km": "ទឹកធ្លាក់",
+   "note": null
+  },
+  {
+   "id": 1997,
+   "gloss": "weigh",
+   "km": "ថ្លឹង",
+   "note": null
+  },
+  {
+   "id": 1998,
+   "gloss": "wheelchair",
+   "km": "រទេះរុញជនពិការ",
+   "note": null
+  },
+  {
+   "id": 1999,
+   "gloss": "whistle",
+   "km": "ផ្លុំកញ្ចែ / កញ្ចែ",
+   "note": "Verb or the object."
+  }
+ ]
+}

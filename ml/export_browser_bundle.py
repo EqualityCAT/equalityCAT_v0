@@ -1,8 +1,10 @@
-"""Export ml/checkpoints/ft_best.pt (SignNet, WLASL2000) to the browser bundle.
+"""Export a SignNet WLASL2000 checkpoint to the browser bundle public/models/<version>/.
 
     python ml/export_browser_bundle.py --clips DIR [--reference-out FILE]
+    python ml/export_browser_bundle.py --landmarks-from OLD/parity_fixtures.json
 
 DIR holds WLASL test clips plus picks.json: [{"video_id", "label", "gloss"}, ...].
+Without the clips, --landmarks-from reuses the raw landmarks saved in an earlier parity_fixtures.json.
 The first 3 clips become parity fixtures (landmarks -> features -> logits); all of them are
 used for the ONNX-vs-PyTorch check. fix_hands, featurize and SignNet are copied from
 ml/kaggle_run_source.py, the code that trained the checkpoint. Do not change one without the other.
@@ -14,8 +16,8 @@ import numpy as np
 warnings.filterwarnings('ignore', message='All-NaN')
 warnings.filterwarnings('ignore', message='Mean of empty')
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VERSION, MP_VERSION = 'asl-wlasl2000-v1', '1.2.3'
-OUT = os.path.join(ROOT, 'public', 'models', VERSION)
+MP_VERSION = '1.2.3'
+DEFAULT_CKPT = os.path.join(ROOT, 'ml', 'checkpoints', 'scratch_wlasl2000_20261225_094318_best.pt')
 MP_DIR = os.path.join(ROOT, 'public', 'mediapipe', MP_VERSION)
 HAND, POSE = os.path.join(MP_DIR, 'hand_landmarker.task'), os.path.join(MP_DIR, 'pose_landmarker_lite.task')
 MAX_FRAMES, N_POSE, N_HAND = 64, 23, 21
@@ -165,16 +167,29 @@ def jnum(a, nd):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--clips', required=True)
+    ap.add_argument('--clips')
+    ap.add_argument('--landmarks-from', help='parity_fixtures.json whose raw landmarks are reused when no clips exist')
+    ap.add_argument('--checkpoint', default=DEFAULT_CKPT)
+    ap.add_argument('--version', default='asl-wlasl2000-v2')
     ap.add_argument('--reference-out')
     a = ap.parse_args()
-    picks = json.load(open(os.path.join(a.clips, 'picks.json')))
-    with mp_.Pool(min(4, os.cpu_count() or 1)) as pool:
-        ex = pool.map(extract, [os.path.join(a.clips, p['video_id'] + '.mp4') for p in picks], chunksize=1)
+    if bool(a.clips) == bool(a.landmarks_from):
+        ap.error('give exactly one of --clips or --landmarks-from')
+    VERSION, OUT = a.version, os.path.join(ROOT, 'public', 'models', a.version)
 
     import torch, onnx, onnxruntime as ort
-    ck = torch.load(os.path.join(ROOT, 'ml', 'checkpoints', 'ft_best.pt'), map_location='cpu', weights_only=True)
+    ck = torch.load(a.checkpoint, map_location='cpu', weights_only=True)
     assert ck['feat_dim'] == 431 and ck['max_frames'] == MAX_FRAMES
+
+    if a.clips:
+        picks = json.load(open(os.path.join(a.clips, 'picks.json')))
+        with mp_.Pool(min(4, os.cpu_count() or 1)) as pool:
+            ex = pool.map(extract, [os.path.join(a.clips, p['video_id'] + '.mp4') for p in picks], chunksize=1)
+    else:
+        old = json.load(open(a.landmarks_from, encoding='utf-8'))['fixtures']
+        picks = [dict(video_id=f['video_id'], gloss=f['gloss'], label=ck['glosses'].index(f['gloss'])) for f in old]
+        ex = [(np.array([np.nan if v is None else v for v in f['landmarks']], np.float32).reshape(-1, 65, 3), None)
+              for f in old]
     model = build_model(ck['model'], ck['num_classes'])
     os.makedirs(OUT, exist_ok=True)
     path = os.path.join(OUT, 'model.onnx')
@@ -209,7 +224,7 @@ def main():
     dump = lambda name, o, **kw: json.dump(o, open(os.path.join(OUT, name), 'w', encoding='utf-8'), **kw)
     dump('labels.json', ck['glosses'])
     dump('preprocessing.json', dict(
-        version=VERSION, arch='SignNet', max_frames=MAX_FRAMES, n_points=65, feat_dim=431,
+        version=VERSION, arch='SignNet', checkpoint=os.path.basename(a.checkpoint), max_frames=MAX_FRAMES, n_points=65, feat_dim=431,
         steps=['sample_frames', 'detect', 'x*=w/h', 'float16', 'fix_hands', 'featurize'], frame_step_ms=33,
         mediapipe=dict(version=MP_VERSION, num_hands=2, hand_confidence=0.3, num_poses=1, pose_confidence=0.5,
                        hand_sha256=sha(HAND), pose_sha256=sha(POSE)), model_sha256=sha(path)), indent=2)

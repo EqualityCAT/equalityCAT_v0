@@ -22,11 +22,12 @@ import { isCameraSupported, startCameraStream, stopCameraStream } from './servic
 import { playLocalAudio, stopAudio } from './services/audioService.js';
 import { copyText } from './utils/clipboard.js';
 import { usePersistentBoolean } from './hooks/usePersistentBoolean.js';
-import { useAslRecognition } from './hooks/useAslRecognition.js';
+import { useAslRecognition, warmUpAslRecognition } from './hooks/useAslRecognition.js';
 import { stopSpeaking } from './services/ttsService.js';
 import { AslBadge } from './components/AslBadge.jsx';
 import { AslResultCard } from './components/AslResultCard.jsx';
-import { ASL_ENABLED } from './config/features.js';
+import { AslWordList } from './components/AslWordList.jsx';
+import { ASL_ENABLED, KSL_PHRASE_PAGES } from './config/features.js';
 
 const ASL_STATUS = {
   loading: 'Loading the ASL model…',
@@ -39,8 +40,11 @@ const ASL_STATUS = {
 const NAV_ITEMS = [
   { id: 'home', label: 'Overview', icon: Home },
   { id: 'sign', label: 'Sign to Khmer', icon: Camera },
-  { id: 'speak', label: 'Khmer to Sign', icon: MessageCircle },
-  { id: 'phrases', label: 'Phrasebook', icon: BookOpen },
+  ...(KSL_PHRASE_PAGES ? [
+    { id: 'speak', label: 'Khmer to Sign', icon: MessageCircle },
+    { id: 'phrases', label: 'Phrasebook', icon: BookOpen },
+  ] : []),
+  ...(ASL_ENABLED ? [{ id: 'asl-words', label: 'ASL word list', icon: BookMarked }] : []),
   { id: 'documents', label: 'Help & documents', icon: FileText },
 ];
 
@@ -49,6 +53,7 @@ const PAGE_META = {
   sign: ['Sign to Khmer', ASL_ENABLED ? 'ASL proof of concept: recognise one American Sign Language sign as English text.' : 'Preview the camera flow. The recognition model is not connected yet.'],
   speak: ['Khmer to Sign', 'Choose a message and show its approved sign-language response.'],
   phrases: ['Phrasebook', 'Everyday phrases, ready when you need them.'],
+  'asl-words': ['ASL word list', 'ASL PoC: every sign the model knows, with a draft Khmer meaning.'],
   documents: ['Help & documents', 'Guides and project information saved with this prototype.'],
   settings: ['Settings', 'Make SignBridge more comfortable and accessible to use.'],
 };
@@ -164,8 +169,9 @@ function App() {
         <div className="page-wrap">
           {page === 'home' && <HomePage go={go} setSelectedPhrase={setSelectedPhrase} notify={notify} />}
           {page === 'sign' && <SignToKhmer notify={notify} />}
-          {page === 'speak' && <KhmerToSign selectedPhrase={selectedPhrase} setSelectedPhrase={setSelectedPhrase} notify={notify} />}
-          {page === 'phrases' && <Phrasebook favorites={favorites} toggleFavorite={toggleFavorite} setSelectedPhrase={setSelectedPhrase} go={go} />}
+          {KSL_PHRASE_PAGES && page === 'speak' && <KhmerToSign selectedPhrase={selectedPhrase} setSelectedPhrase={setSelectedPhrase} notify={notify} />}
+          {KSL_PHRASE_PAGES && page === 'phrases' && <Phrasebook favorites={favorites} toggleFavorite={toggleFavorite} setSelectedPhrase={setSelectedPhrase} go={go} />}
+          {ASL_ENABLED && page === 'asl-words' && <AslWordList />}
           {page === 'documents' && <DocumentsPage notify={notify} />}
           {page === 'settings' && <SettingsPage online={online} largeText={largeText} setLargeText={setLargeText} highContrast={highContrast} setHighContrast={setHighContrast} notify={notify} />}
         </div>
@@ -232,7 +238,7 @@ function HomePage({ go, setSelectedPhrase }) {
         <p>Choose how you'd like to communicate. SignBridge helps you share everyday messages in a way that works for both of you.</p>
         <div className="hero-actions">
           <button className="btn btn-white" onClick={() => go('sign')}><Camera size={17}/> Open camera <ArrowRight size={16}/></button>
-          <button className="hero-text-btn" onClick={() => go('speak')}>Respond with a sign <ArrowRight size={15}/></button>
+          {KSL_PHRASE_PAGES && <button className="hero-text-btn" onClick={() => go('speak')}>Respond with a sign <ArrowRight size={15}/></button>}
         </div>
         <div className="hero-trust"><span><LockKeyhole size={13}/> Device-first privacy</span><span><WifiOff size={13}/> Offline-ready design</span></div>
       </div>
@@ -252,24 +258,32 @@ function HomePage({ go, setSelectedPhrase }) {
       </div>
     </section>
 
-    <div className="section-heading-row"><div><div className="eyebrow">CHOOSE YOUR SIDE</div><h2 className="section-title">How would you like to communicate?</h2></div><span className="section-aside">Two simple ways to connect</span></div>
+    {KSL_PHRASE_PAGES
+      ? <div className="section-heading-row"><div><div className="eyebrow">CHOOSE YOUR SIDE</div><h2 className="section-title">How would you like to communicate?</h2></div><span className="section-aside">Two simple ways to connect</span></div>
+      : <div className="section-heading-row"><div><div className="eyebrow">ASL PROOF OF CONCEPT</div><h2 className="section-title">What would you like to do?</h2></div><span className="section-aside">American Sign Language, not Cambodian Sign Language</span></div>}
     <div className="mode-grid">
       <button className="mode-card mode-sign" onClick={() => go('sign')}>
         <div className="mode-card-top"><span className="mode-icon"><Camera size={21}/></span><span className="mode-arrow"><ArrowUpRightIcon/></span></div>
         <div className="mode-card-content"><span className="mode-label">FOR SIGNERS</span><h3>Sign to Khmer</h3><p>{ASL_ENABLED ? 'Try the American Sign Language proof of concept. The Cambodian Sign Language model is still in development.' : 'Use your camera to preview a phrase flow. The trained recognition model is still in development.'}</p><span className="mode-link">Open camera <ArrowRight size={15}/></span></div>
         <div className="mode-watermark"><Hand size={112}/></div>
       </button>
-      <button className="mode-card mode-speak" onClick={() => go('speak')}>
+      {KSL_PHRASE_PAGES ? <button className="mode-card mode-speak" onClick={() => go('speak')}>
         <div className="mode-card-top"><span className="mode-icon"><MessageCircle size={21}/></span><span className="mode-arrow"><ArrowUpRightIcon/></span></div>
         <div className="mode-card-content"><span className="mode-label">FOR HEARING USERS</span><h3>Khmer to Sign</h3><p>Choose or type a message. Show its matching sign-language response when approved video is available.</p><span className="mode-link">Choose a message <ArrowRight size={15}/></span></div>
         <div className="mode-watermark"><Subtitles size={112}/></div>
-      </button>
+      </button> : <button className="mode-card mode-speak" onClick={() => go('asl-words')}>
+        <div className="mode-card-top"><span className="mode-icon"><BookMarked size={21}/></span><span className="mode-arrow"><ArrowUpRightIcon/></span></div>
+        <div className="mode-card-content"><span className="mode-label">ASL POC</span><h3>ASL word list</h3><p>Browse the 2,000 American Sign Language signs the model can recognise, with a draft Khmer meaning for each.</p><span className="mode-link">Browse signs <ArrowRight size={15}/></span></div>
+        <div className="mode-watermark"><BookOpen size={112}/></div>
+      </button>}
     </div>
 
+    {KSL_PHRASE_PAGES && <>
     <div className="section-heading-row quick-heading"><div><div className="eyebrow">EVERYDAY COMMUNICATION</div><h2 className="section-title">Quick phrases</h2></div><button className="subtle-link" onClick={() => go('phrases')}>View all phrases <ArrowRight size={15}/></button></div>
     <div className="quick-grid">
       {quick.map((phrase) => <PhraseMini key={phrase.id} phrase={phrase} onClick={() => { setSelectedPhrase(phrase); go('speak'); }} />)}
     </div>
+    </>}
     <div className="home-bottom-note"><div className="home-note-icon"><Info size={18}/></div><div><strong>A thoughtful first step.</strong><p>SignBridge is an early prototype. Phrase meanings, sign videos, and AI recognition must be reviewed with Cambodian Deaf signers before real-world use.</p></div><button onClick={() => go('documents')}>Read project notes <ArrowRight size={14}/></button></div>
   </>;
 }
@@ -309,6 +323,8 @@ function SignToKhmer({ notify }) {
 
   useEffect(() => {
     mountedRef.current = true;
+    // Load the ASL model and start hand/body tracking now, so the first recognition does not wait for it.
+    if (ASL_ENABLED) warmUpAslRecognition().catch(() => {}); // a failure is shown when recognition runs
     return () => {
       mountedRef.current = false;
       stopCameraStream(streamRef.current);

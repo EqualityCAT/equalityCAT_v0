@@ -6,7 +6,7 @@ This note describes the **current** prototype and the boundary between working c
 
 - React 18 + Vite client-only application.
 - No backend, database, trained KSL model, or validated signer dataset in this repository.
-- An ASL proof-of-concept recogniser runs in the browser (MediaPipe landmarks, then an ONNX model). See `/models/asl-wlasl2000-v1/MODEL_CARD.md`.
+- An ASL proof-of-concept recogniser runs in the browser (MediaPipe landmarks, then an ONNX model). See `/models/asl-wlasl2000-v2/MODEL_CARD.md`.
 - Camera preview and single-frame capture run locally through `getUserMedia` and a canvas.
 - Phrase content is a draft catalogue with stable IDs.
 - Khmer-to-sign is a phrase picker and media slot; approved sign videos are not bundled yet.

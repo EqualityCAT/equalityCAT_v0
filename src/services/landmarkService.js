@@ -26,68 +26,104 @@ export function packLandmarks(poseResult, handResult, aspect) {
   return out;
 }
 
-async function fetchModel(name) {
-  const response = await fetch(`${BASE}/${name}`);
-  if (!response.ok || (response.headers.get('content-type') || '').includes('text/html')) {
-    throw new Error(`Missing hand/body tracking file: ${name}`);
-  }
-  return new Uint8Array(await response.arrayBuffer());
-}
+const SESSION_LOST = 'Hand/body tracking stopped. Please try again.';
 
-let loading = null;
-
-export function loadLandmarkAssets() {
-  if (!loading) {
-    loading = (async () => {
-      const vision = await import('@mediapipe/tasks-vision');
-      const [fileset, hand, pose] = await Promise.all([
-        vision.FilesetResolver.forVisionTasks(`${BASE}/wasm`),
-        fetchModel('hand_landmarker.task'),
-        fetchModel('pose_landmarker_lite.task'),
-      ]);
-      return { vision, fileset, hand, pose };
-    })();
-    loading.catch(() => { loading = null; });
-  }
-  return loading;
-}
-
-/** New trackers for one clip, so nothing carries over from the previous clip. Call close() when done. */
-export async function createLandmarkSession() {
-  const { vision, fileset, hand, pose } = await loadLandmarkAssets();
-  const handLandmarker = await vision.HandLandmarker.createFromOptions(fileset, {
-    baseOptions: { modelAssetBuffer: hand.slice(), delegate: 'CPU' },
-    runningMode: 'VIDEO',
-    numHands: 2,
-    minHandDetectionConfidence: 0.3,
-    minHandPresenceConfidence: 0.3,
-    minTrackingConfidence: 0.3,
+/** A landmark worker with request/response messaging. */
+function spawn(task) {
+  const worker = new Worker(new URL('../workers/landmarkWorker.js', import.meta.url), { type: 'module' });
+  const pending = new Map();
+  let nextId = 0;
+  const failAll = (message) => {
+    pending.forEach(({ reject }) => reject(new Error(message)));
+    pending.clear();
+  };
+  worker.onmessage = ({ data }) => {
+    const waiter = pending.get(data.id);
+    if (!waiter) return;
+    pending.delete(data.id);
+    if (data.ok) waiter.resolve(data.value);
+    else waiter.reject(new Error(data.error));
+  };
+  worker.onerror = (event) => { event.preventDefault?.(); failAll(SESSION_LOST); };
+  const call = (message, transfer = []) => new Promise((resolve, reject) => {
+    const id = ++nextId;
+    pending.set(id, { resolve, reject });
+    worker.postMessage({ ...message, id }, transfer);
   });
-  let poseLandmarker;
-  try {
-    poseLandmarker = await vision.PoseLandmarker.createFromOptions(fileset, {
-      baseOptions: { modelAssetBuffer: pose.slice(), delegate: 'CPU' },
-      runningMode: 'VIDEO',
-      numPoses: 1,
+  const ready = call({
+    type: 'init',
+    task,
+    preferred: 'GPU',
+    wasmBase: new URL(`${BASE}/wasm`, location.href).href,
+    modelUrl: new URL(`${BASE}/${task === 'hand' ? 'hand_landmarker.task' : 'pose_landmarker_lite.task'}`, location.href).href,
+  });
+  return { call, ready, terminate: () => { failAll(SESSION_LOST); worker.terminate(); } };
+}
+
+let workers = null;
+let prepared = null;
+
+function getWorkers() {
+  if (!workers) {
+    const pair = [spawn('pose'), spawn('hand')];
+    workers = Promise.all(pair.map((w) => w.ready)).then(() => pair);
+    workers.catch(() => {
+      pair.forEach((w) => w.terminate());
+      workers = null;
     });
-  } catch (error) {
-    handLandmarker.close();
-    throw error;
   }
+  return workers;
+}
+
+/** Fresh trackers for the next clip, made ahead of time so a recording does not wait for them. */
+function prepare() {
+  if (!prepared) {
+    prepared = getWorkers().then(async (pair) => {
+      const [pose, hand] = await Promise.all(pair.map((w) => w.call({ type: 'reset' })));
+      return { pair, delegates: { pose: pose.delegate, hand: hand.delegate } };
+    });
+    prepared.catch(() => { prepared = null; });
+  }
+  return prepared;
+}
+
+/** Start the tracking workers and the first trackers. Safe to call often. */
+export function warmUpLandmarks() {
+  return prepare();
+}
+
+/**
+ * Trackers for one clip. detect() takes an ImageBitmap (un-mirrored) and transfers it away.
+ * Pose and hands run in parallel in two workers. close() prepares fresh trackers for the next clip.
+ */
+export async function createLandmarkSession({ frameStepMs = 33 } = {}) {
+  const { pair: [pose, hand], delegates } = await prepare();
+  prepared = null;
+  let frame = 0;
+  let closed = false;
   return {
-    /** `source` must be un-mirrored: a <video>, canvas or ImageBitmap. */
-    detect(source, timestampMs) {
-      const width = source.videoWidth || source.width;
-      const height = source.videoHeight || source.height;
-      return packLandmarks(
-        poseLandmarker.detectForVideo(source, timestampMs),
-        handLandmarker.detectForVideo(source, timestampMs),
-        width / height,
-      );
+    delegates,
+    async detect(bitmap) {
+      if (closed) throw new Error(SESSION_LOST);
+      const aspect = bitmap.width / bitmap.height;
+      const timestampMs = (frame += 1) * frameStepMs;
+      let copy;
+      try {
+        copy = await createImageBitmap(bitmap);
+      } catch (error) {
+        bitmap.close();
+        throw error;
+      }
+      const [poseResult, handResult] = await Promise.all([
+        pose.call({ type: 'detect', bitmap, timestampMs }, [bitmap]),
+        hand.call({ type: 'detect', bitmap: copy, timestampMs }, [copy]),
+      ]);
+      return packLandmarks(poseResult, handResult, aspect);
     },
     close() {
-      handLandmarker.close();
-      poseLandmarker.close();
+      if (closed) return;
+      closed = true;
+      prepare().catch(() => {});
     },
   };
 }

@@ -5,8 +5,9 @@ import * as ort from 'onnxruntime-web';
 
 import { createRecognizer } from '../src/services/recognizerService.js';
 import { pickVoice } from '../src/services/ttsService.js';
+import { ASL_MODEL_VERSION } from '../src/config/features.js';
 
-const read = (name) => readFile(new URL(`../public/models/asl-wlasl2000-v1/${name}`, import.meta.url));
+const read = (name) => readFile(new URL(`../public/models/${ASL_MODEL_VERSION}/${name}`, import.meta.url));
 const json = async (name) => JSON.parse(await read(name));
 ort.env.wasm.numThreads = 1;
 
@@ -31,7 +32,7 @@ test('predict returns five sorted glosses and never claims acceptance without a 
   assert.equal(result.top5.length, 5);
   assert.ok(result.top5.every((item, i, all) => item.gloss && (i === 0 || item.prob <= all[i - 1].prob)));
   assert.equal(result.accepted, null);
-  assert.equal(result.modelVersion, 'asl-wlasl2000-v1');
+  assert.equal(result.modelVersion, ASL_MODEL_VERSION);
 });
 
 test('clips longer than the model limit are refused', async () => {

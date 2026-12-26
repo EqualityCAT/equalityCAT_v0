@@ -77,7 +77,7 @@ Rules (identical in Python and JS):
 ### 3.2 Features
 `featurize(x) → float[T][431]`. Exact algorithm is in the notebook's *features* cell: shoulder-centred, shoulder-width-scaled 2D coords (130) + wrist-relative, size-normalized hand shape (84) + first-difference velocities (214) + 3 presence flags. NaN → 0. **The JS port must reproduce this to within 1e-4** (Phase 3 parity test).
 
-### 3.3 Model bundle: `public/models/asl-wlasl2000-v1/`
+### 3.3 Model bundle: `public/models/asl-wlasl2000-v2/` (v1, ISLR-pretrained, was removed 2026-12-25)
 ```
 model.onnx            # input "x" float32 [1, T, 431] + "pad" bool [1, T]; output "logits" [1, 2000]
 labels.json           # ["book", "drink", ...]  index = class id (WLASL_v0.3.json order)
@@ -92,7 +92,7 @@ MODEL_CARD.md         # data, splits, test top-1/top-5, limitations
 index.json            # {version, fps, glosses: {"book": {file, frames, source_video_id}}, aliases: {"books": "book"}}
 <gloss>.json          # {fps, frames: T, pose_world: [T][33][3], pose: [T][33][3], left: [T][21][3], right: [T][21][3]}
 ```
-Values are rounded to 4 decimals. Lazy-loaded per gloss and cached by the service worker.
+Values are rounded to 3 decimals (`pose_world` to 2; ADR-020). Lazy-loaded per gloss and cached by the service worker.
 
 ---
 
@@ -151,9 +151,9 @@ Add a **"6 · Export for the browser"** section to `ml/WLASL2000_MediaPipe_Trans
 
 ### Phase 5 — Text → sign v1 (sign.mt dictionary method, 2D)
 5a **Lexicon builder (Colab)**: `ml/02_build_asl_lexicon.ipynb`
-- [ ] For each gloss in the chosen vocabulary (start with the top 300 + words from `phrases.js` English text), choose the best `train` clip: most frames with both hands detected, then longest.
-- [ ] Extract with the Tasks API: full pose (33) **+ pose world landmarks** + both hands. Trim idle frames at start and end (wrists below a resting threshold). Light temporal smoothing. Normalize (shoulder centre, shoulder width).
-- [ ] Write the §3.4 bundle + `aliases` (plurals, simple synonyms). Report coverage.
+- [x] (local script `ml/build_asl_lexicon.py`, all 2,000 glosses; best of up to 3 train clips) For each gloss in the chosen vocabulary (start with the top 300 + words from `phrases.js` English text), choose the best `train` clip: most frames with both hands detected, then longest.
+- [x] (plus appearance removal with a mean body; trim uses wrist above elbow) Extract with the Tasks API: full pose (33) **+ pose world landmarks** + both hands. Trim idle frames at start and end (wrists below a resting threshold). Light temporal smoothing. Normalize (shoulder centre, shoulder width).
+- [x] (aliases are plural and -s forms only, no synonyms: ADR-020) Write the §3.4 bundle + `aliases` (plurals, simple synonyms). Report coverage.
 
 5b **Text → gloss (JS)** `src/services/glossService.js`, pure and fully unit-tested:
 - [ ] normalize → `Intl.Segmenter` sentences → tokens → lemma rules (plural, -ing, -ed, irregular map) → drop function words (articles, copula, most prepositions, per the gloss baseline's "rules" glosser idea) → map via `index.json` + aliases → unknown words become `{type: 'fingerspell', text}`.
@@ -163,7 +163,7 @@ Add a **"6 · Export for the browser"** section to `ml/WLASL2000_MediaPipe_Trans
 - [ ] Load clips lazily, concatenate, insert ~6-frame interpolated transitions between signs, keep a timeline (which gloss is playing).
 
 5d **2D renderer** `src/components/SkeletonPlayer.jsx` (canvas, no new dependency):
-- [ ] Bones for pose and hands, play/pause/scrub/speed/loop, highlights the current gloss chip, respects `prefers-reduced-motion` and high contrast.
+- [ ] (partly done: bones, play/pause/replay/speed/loop, reduced motion, high contrast; no scrub or gloss chips yet. Shown from the ASL word list) Bones for pose and hands, play/pause/scrub/speed/loop, highlights the current gloss chip, respects `prefers-reduced-motion` and high contrast.
 - [ ] Wire into the Khmer→Sign page as a new "Type text (ASL PoC)" mode. Keep the existing phrase picker untouched.
 
 **Done when:** "I want to drink water" → chips `WANT DRINK WATER` → smooth skeleton playback, and unknown words show a fingerspelling card.

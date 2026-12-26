@@ -76,3 +76,47 @@ Not run: manual browser check, lint/type-check (no scripts exist).
 
 ### ADR-014 · 2026-12-21 · Accepted
 **The Phase 1 page split was skipped for the MVP.** New code lives in its own modules and `App.jsx` got small edits.
+
+### ADR-015 · 2026-12-25 · Accepted
+**Khmer meanings for the ASL glosses live in `public/models/asl-wlasl2000-v1/labels_km.json`** (now `asl-wlasl2000-v2/`, ADR-016), a separate file; `labels.json` is unchanged because the model's class ids depend on it.
+- Each entry is `{id, gloss, km, note}`. Notes flag glosses with more than one meaning. Translations are a draft by Claude and are not reviewed by a fluent Khmer speaker yet.
+- The app shows the Khmer under each English gloss only when the file lines up exactly with `labels.json`; otherwise it shows English only. Khmer here translates the English word and is not Cambodian Sign Language.
+- No new dependencies.
+- 2026-12-25 addendum: an "ASL word list" page (sidebar, ASL track only) lists all 2,000 glosses with their Khmer and notes, with search and a "Needs a check" filter for review. It loads both files and refuses them if they do not line up.
+
+### ADR-016 · 2026-12-25 · Accepted (supersedes the checkpoint in ADR-009)
+**The recognizer is now `asl-wlasl2000-v2`: SignNet trained from scratch on WLASL2000 only** (`scratch_wlasl2000_20261225_094318_best.pt`, `PRETRAIN = False`).
+- Why: drop the dependency on Google ISLR competition data. Same architecture, features and labels, so no browser code changed.
+- Measured WLASL2000 test: top-1 0.454, top-5 0.780 (v1 with ISLR pretraining: 0.493 / 0.794).
+- The v1 bundle was removed from `public/models/` (recoverable from git history) and the ISLR checkpoints `ft_best.pt` and `pre_best.pt` were deleted from `ml/checkpoints/` (git-ignored; copies remain on Kaggle/Drive). `ml/export_browser_bundle.py` gained `--checkpoint`, `--version` and `--landmarks-from`.
+
+### ADR-017 · 2026-12-25 · Accepted (amends ADR-010 for the camera; ADR-011 now also covers workers)
+**Recognition latency: landmarks run in two Web Workers during recording.**
+- Measured before (headless Chrome, 640×480 fake camera, this laptop): 4.8–5.1 s from "Done signing" to result; 20.7 s with 4× CPU throttling (20 s of it landmark detection at ~315 ms/frame). The ONNX model takes ~11–45 ms; it was never the bottleneck.
+- Changes: pose and hand landmarkers each run in their own worker, in parallel, on the GPU with a CPU fallback. The camera path tracks frames in capture order while recording, then only the sampled frames still untracked. Files and trackers are prepared when the Sign page opens; fresh trackers for the next clip are made in the background, so every clip still starts clean. GPU shaders are compiled on a blank frame during warm-up. Uploads seek the next frame while the last is tracked.
+- Measured after: about 0.1 s from "Done signing" to result with GPU workers; about 1.3 s with workers forced to CPU (52 ms/frame). The 4× throttle no longer simulates a slow laptop, because it does not slow the workers.
+- ADR-010 change: camera frames are now tracked densely during recording before the 64-frame sample is taken (uploads still sample before detection). The model still receives the same uniform 64-frame sample. Uploads of 7 demo clips match Python: same top-1 7/7 (GPU) and 6/7 (CPU).
+- ADR-011: workers do not inherit the page CSP, so the worker refuses any off-origin `fetch`. A camera run showed no off-device requests.
+- Every recognition prints a timing table to the browser console (durations only, all builds).
+- No new dependencies.
+
+### ADR-018 · 2026-12-25 · Accepted
+**Khmer to Sign and Phrasebook are hidden in the ASL track** (`KSL_PHRASE_PAGES = !ASL_ENABLED` in `src/config/features.js`): sidebar tabs, the Home hero button, the Khmer to Sign card (replaced by an ASL word list card) and the Quick phrases section. The pages, the KSL draft phrase data and the phrase picker are unchanged and return with `track: 'ksl-draft'`.
+
+### ADR-019 · 2026-12-25 · Accepted
+**ASL sign animations: our own landmark lexicon and canvas player, no new dependencies.** `public/lexicon/asl-wlasl-v1/` (roadmap §3.4) holds one landmark clip per gloss, built locally by `ml/build_asl_lexicon.py` from WLASL train videos. The ASL word list shows a "Show sign" button on glosses with a clip, which plays `SkeletonPlayer` (canvas).
+- Why not sign.mt's tools: `pose-format` and `pose-viewer` are MIT, but the viewer is 19.7 MB with three.js and Stencil, and the Python reader pins the legacy Holistic API. `sign/translate` is CC BY-NC-SA or commercial. Its ASL fingerspelling clips have no stated licence or source. We adapted only *methods* from the MIT `spoken-to-signed-translation` and `pose-anonymization` (trim, smooth, mean-body appearance removal), as our own code.
+- Privacy (AGENTS §2a): only landmarks, never the WLASL signer's video. Body shape is replaced by a median resting body. Videos stay outside the repo (`wlasl-complete/` is git-ignored).
+- Measured: the first 100 glosses (WLASL100) built, none skipped. Extraction 0.72 s per clip (4 workers, this laptop, 300 candidate clips in 215 s). Files: median 98 KB, max 384 KB, total 11.0 MB raw, 2.9 MB gzip. 3 of 100 clips miss both hands in over 30 % of frames.
+- Clips load only when "Show sign" is pressed; nothing is precached yet (Phase 8).
+- 2026-12-25 addendum: all 2,000 glosses built, none skipped (six batches, 0.57–0.74 s per clip, about 62 min). Total 241 MB raw, 65 MB gzip. Two trimming fixes for signs made low on the body (keep the clip when the wrist-above-elbow span is under 0.5 s; never hide every hand), then 90 affected glosses were rebuilt with `--only`. Result: no clip without hands; 36 of 2,000 miss both hands in over 30 % of frames. The lexicon test now parses all 2,000 files (about 3.6 s).
+- Known: Python MediaPipe tried to send its own usage log to `play.googleapis.com` during the build (build time only; the app makes no such request).
+- No new dependencies.
+
+### ADR-020 · 2026-12-26 · Accepted (amends ADR-019 and roadmap §3.4 rounding)
+**Lexicon shrunk by rounding; aliases added.**
+- `pose`, `left`, `right` are rounded to 3 decimals (0.001 shoulder width, far below a screen pixel) and `pose_world` to 2 (about 3 mm; kept for the Phase 6 avatar). `python ml/build_asl_lexicon.py --repack` re-rounds the existing files without re-running MediaPipe.
+- Measured: clip files 230 MB → 200 MB raw, 65 MB → 40 MB gzip (git stores objects compressed, so the gzip figure is closer to the repository cost). Shape tests pass on all 2,000 files; the drawing was not re-checked by eye.
+- Considered and rejected: dropping `pose_world` (needed for Phase 6), dropping the hip and leg points (almost always `null`; saves under 1 MB gzip and would change the 33-point layout).
+- `aliases` in `index.json`: 1,933 entries, generated by `add_aliases()`: plural / third-person -s of each one-word gloss, irregular plurals, and a hand-picked list of singulars for plural-only glosses (an automatic "strip the -s" rule would send "hi" to HIS). Aliases never shadow a real gloss. No synonyms, because same meaning in English does not mean same ASL sign. `loadSignClip` and the ASL word list search use them (searching "books" finds BOOK).
+- No new dependencies.

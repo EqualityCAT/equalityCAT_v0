@@ -200,3 +200,32 @@ button.mobile-backdrop { border: 0; padding: 0; cursor: pointer; }
 .asl-status progress { flex: 1; min-width: 60px; accent-color: #0f8177; }
 .high-contrast .asl-alternatives li { border-color: #49646c; color: #0d252c; }
 .high-contrast .asl-alternatives small, .high-contrast .asl-status { color: #0d252c; }
+.asl-words-status { color: #5f757b; font-size: 9px; margin: 0 0 8px; }
+.asl-words { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
+.asl-words li { display: grid; grid-template-columns: auto 1fr; column-gap: 8px; row-gap: 2px; align-items: baseline; background: #fff; border: 1px solid #e6edef; border-radius: 9px; padding: 9px 11px; min-width: 0; }
+.asl-words-id { grid-row: span 2; color: #8a9a9e; font-size: 8px; font-weight: 800; }
+.asl-words-gloss { color: #29444d; font-size: 11px; font-weight: 750; overflow-wrap: anywhere; }
+.asl-words-km { color: #456b69; font-size: 13px; font-weight: 650; line-height: 1.6; overflow-wrap: anywhere; }
+.asl-words-note { grid-column: 2; color: #8a6a3d; font-size: 8px; line-height: 1.45; }
+.high-contrast .asl-words li { border-color: #49646c; }
+.high-contrast .asl-words-gloss, .high-contrast .asl-words-km, .high-contrast .asl-words-id, .high-contrast .asl-words-status { color: #0d252c; }
+.high-contrast .asl-words-note { color: #5a3d0f; }
+.asl-words-show { grid-column: 2; justify-self: start; display: inline-flex; align-items: center; gap: 4px; margin-top: 4px; min-height: 30px; padding: 4px 10px; border: 1px solid #bfdcd7; border-radius: 7px; background: var(--teal-soft); color: var(--teal-dark); font: inherit; font-size: 10px; font-weight: 750; cursor: pointer; }
+.asl-words-show:hover { background: #d9efea; }
+.asl-words-show:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+.asl-sign-panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px; margin-bottom: 12px; box-shadow: var(--shadow); }
+.asl-sign-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 8px; }
+.asl-sign-head strong { color: var(--ink); font-size: 15px; }
+.asl-sign-head span { color: #456b69; font-size: 14px; margin-left: 6px; }
+.asl-sign-head small { display: block; color: var(--muted); font-size: 9px; margin-top: 2px; }
+.skeleton-player canvas { display: block; width: 100%; max-width: 420px; aspect-ratio: 1; margin: 0 auto; background: #f7fafa; border-radius: 10px; --sk-body: #29444d; --sk-left: #0f766e; --sk-right: #b45309; }
+.skeleton-controls { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; margin-top: 10px; }
+.skeleton-speed { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); font-size: 11px; }
+.skeleton-speed select { min-height: 36px; border: 1px solid var(--line); border-radius: 7px; padding: 0 8px; font: inherit; }
+.skeleton-frame { color: var(--muted-2); font-size: 10px; font-variant-numeric: tabular-nums; }
+.high-contrast .asl-words-show { border-color: #0a4d48; color: #063b37; }
+.high-contrast .asl-sign-panel { border-color: #49646c; }
+.high-contrast .skeleton-player canvas { background: #fff; --sk-body: #000; --sk-left: #00534c; --sk-right: #7a2e00; }
+.high-contrast .asl-sign-head small, .high-contrast .skeleton-speed, .high-contrast .skeleton-frame { color: #0d252c; }
+.asl-sign-panel { scroll-margin-top: 84px; }
+.asl-sign-panel:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }

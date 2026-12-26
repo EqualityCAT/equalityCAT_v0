@@ -1,4 +1,5 @@
 import { N_POINTS, sampleIndices } from '../utils/featurize.js';
+import { nextFrame } from '../utils/frameSchedule.js';
 
 export const MAX_UPLOAD_SECONDS = 15;
 export const MAX_RECORD_SECONDS = 4;
@@ -6,7 +7,6 @@ const FALLBACK_FRAME_SECONDS = 1 / 30;
 
 const UNPLAYABLE = 'This browser cannot play that video format. Use an H.264 MP4 or a WebM file (older WLASL dataset clips must be converted first).';
 
-const nextTask = () => new Promise((resolve) => { setTimeout(resolve, 0); });
 
 function once(target, event, timeoutMs, message) {
   return new Promise((resolve, reject) => {
@@ -102,12 +102,16 @@ export async function openVideoFile(file, maxFrames) {
   }
 }
 
-/** Keep camera frames in memory only, until `signal` aborts, stop() resolves, or the time limit. */
-export function recordCamera(video, { signal, stopSignal, onProgress } = {}) {
+/**
+ * Hand camera frames to `onFrame` (in order, as ImageBitmaps) until `signal` aborts, `stopSignal` fires,
+ * or the time limit. Frames stay in memory only. Resolves with the number of frames delivered.
+ */
+export function recordCamera(video, { signal, stopSignal, onProgress, onFrame } = {}) {
   return new Promise((resolve, reject) => {
-    const pending = [];
     const started = performance.now();
     let finished = false;
+    let delivered = 0;
+    let chain = Promise.resolve();
     const scale = Math.min(1, 640 / video.videoWidth);
     const size = {
       resizeWidth: Math.round(video.videoWidth * scale),
@@ -120,19 +124,17 @@ export function recordCamera(video, { signal, stopSignal, onProgress } = {}) {
       if (finished) return;
       finished = true;
       clearTimeout(timer);
-      const settled = await Promise.allSettled(pending);
-      const bitmaps = settled.filter((item) => item.status === 'fulfilled').map((item) => item.value);
-      if (signal?.aborted) {
-        bitmaps.forEach((bitmap) => bitmap.close());
-        reject(new DOMException('Cancelled', 'AbortError'));
-      } else resolve(bitmaps);
+      await chain;
+      if (signal?.aborted) reject(new DOMException('Cancelled', 'AbortError'));
+      else resolve(delivered);
     };
     const timer = setTimeout(finish, MAX_RECORD_SECONDS * 1000);
     signal?.addEventListener('abort', finish, { once: true });
     stopSignal?.addEventListener('abort', finish, { once: true });
     const tick = () => {
       if (finished) return;
-      pending.push(createImageBitmap(video, size));
+      const capture = createImageBitmap(video, size);
+      chain = chain.then(() => capture).then((bitmap) => { delivered += 1; onFrame(bitmap); }, () => {});
       onProgress?.(Math.min(1, (performance.now() - started) / (MAX_RECORD_SECONDS * 1000)));
       schedule(tick);
     };
@@ -140,26 +142,100 @@ export function recordCamera(video, { signal, stopSignal, onProgress } = {}) {
   });
 }
 
-export function openBitmaps(bitmaps, maxFrames) {
-  const indices = sampleIndices(bitmaps.length, maxFrames);
+/**
+ * Track camera frames while they are being recorded (in capture order), then finish only the
+ * sampled frames still untracked. The model sees the same uniform 64-frame sample as before.
+ */
+export function createLiveExtractor(session, maxFrames) {
+  const frames = [];
+  const results = new Map();
+  let done = -1;
+  let sample = null;
+  let running = null;
+  let failure = null;
+  let stopped = false;
+  let tracked = 0;
+  let onTracked = null;
+
+  const pump = async () => {
+    for (;;) {
+      if (stopped) return;
+      const index = nextFrame({ done, captured: frames.length, sample });
+      if (index === null) return;
+      for (let skip = done + 1; skip < index; skip += 1) {
+        frames[skip]?.close();
+        frames[skip] = null;
+      }
+      const bitmap = frames[index];
+      frames[index] = null;
+      results.set(index, await session.detect(bitmap));
+      done = index;
+      tracked += 1;
+      onTracked?.();
+    }
+  };
+  const kick = () => {
+    if (running || failure || stopped) return;
+    if (nextFrame({ done, captured: frames.length, sample }) === null) return; // nothing to track (yet)
+    running = pump()
+      .catch((error) => { failure = error; })
+      .finally(() => { running = null; });
+  };
+  const close = () => {
+    stopped = true;
+    frames.forEach((bitmap) => bitmap?.close());
+    frames.length = 0;
+  };
+
   return {
-    total: bitmaps.length,
-    count: indices.length,
-    frame: async (i) => bitmaps[indices[i]],
-    close: () => bitmaps.forEach((bitmap) => bitmap.close()),
+    push(bitmap) {
+      if (stopped) { bitmap.close(); return; }
+      frames.push(bitmap);
+      kick();
+    },
+    get tracked() { return tracked; },
+    /** Resolves with { sequence, count, remaining }: remaining = frames tracked after recording ended. */
+    async finish({ signal, onProgress } = {}) {
+      sample = sampleIndices(frames.length, maxFrames);
+      const remaining = sample.filter((index) => index > done).length;
+      const before = tracked;
+      onTracked = () => onProgress?.(remaining ? (tracked - before) / remaining : 1);
+      kick();
+      while (running) {
+        await running;
+        signal?.throwIfAborted();
+        kick();
+      }
+      if (failure) throw failure;
+      signal?.throwIfAborted();
+      const sequence = new Float32Array(sample.length * N_POINTS * 3);
+      sample.forEach((index, k) => sequence.set(results.get(index), k * N_POINTS * 3));
+      close();
+      return { sequence, count: sample.length, remaining };
+    },
+    close,
   };
 }
 
-/** Sampled frames -> one flat landmark sequence. Yields between frames so the page stays usable. */
-export async function extractSequence(clip, landmarks, { frameStepMs, signal, onProgress } = {}) {
+/** Sampled video frames -> one flat landmark sequence. Seeks the next frame while the last is tracked. */
+export async function extractSequence(clip, session, { signal, onProgress } = {}) {
   const sequence = new Float32Array(clip.count * N_POINTS * 3);
-  for (let i = 0; i < clip.count; i += 1) {
-    signal?.throwIfAborted();
-    const source = await clip.frame(i);
-    signal?.throwIfAborted();
-    sequence.set(landmarks.detect(source, (i + 1) * frameStepMs), i * N_POINTS * 3);
-    onProgress?.((i + 1) / clip.count);
-    await nextTask();
+  let inFlight = null;
+  try {
+    for (let i = 0; i < clip.count; i += 1) {
+      signal?.throwIfAborted();
+      const bitmap = await createImageBitmap(await clip.frame(i));
+      if (inFlight) await inFlight;
+      if (signal?.aborted) { bitmap.close(); signal.throwIfAborted(); }
+      inFlight = session.detect(bitmap).then((points) => {
+        sequence.set(points, i * N_POINTS * 3);
+        onProgress?.((i + 1) / clip.count);
+      });
+    }
+    await inFlight;
+  } catch (error) {
+    await inFlight?.catch(() => {});
+    throw error;
   }
   return sequence;
 }

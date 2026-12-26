@@ -9,7 +9,7 @@
     "prebuild": "node scripts/fetch-mediapipe-assets.mjs",
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0",
-    "test": "node --test tests/phraseService.test.js tests/featurize.test.js tests/recognizer.test.js"
+    "test": "node --test tests/phraseService.test.js tests/featurize.test.js tests/recognizer.test.js tests/labelsKm.test.js tests/aslLabelService.test.js tests/stopwatch.test.js tests/frameSchedule.test.js tests/skeleton.test.js tests/lexicon.test.js"
   },
   "dependencies": {
     "@mediapipe/tasks-vision": "1.2.3",

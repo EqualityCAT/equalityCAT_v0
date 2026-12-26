@@ -9,3 +9,4 @@ __pycache__/
 public/mediapipe/
 # WLASL videos: academic, non-commercial use only, never published
 ml/demo_clips/
+wlasl-complete/

@@ -19,7 +19,7 @@ Implemented:
 
 ASL proof of concept (American Sign Language, **not** Cambodian Sign Language):
 - Upload a clip or record with the camera; the app shows its five best English guesses and can speak them with a device voice.
-- Everything runs in the browser. Measured on WLASL2000 test: 49.3% top-1, 79.4% top-5 (2,878 clips). See `public/models/asl-wlasl2000-v1/MODEL_CARD.md`.
+- Everything runs in the browser. Trained from scratch on WLASL2000 only. Measured on WLASL2000 test: 45.4% top-1, 78.0% top-5 (2,878 clips). See `public/models/asl-wlasl2000-v2/MODEL_CARD.md`.
 - No rejection threshold yet: it always guesses. Switch it off with `track: 'ksl-draft'` in `src/config/features.js`.
 - `npm run dev` and `npm run build` download about 14 MB of MediaPipe models the first time.
 - Browsers cannot play many original WLASL files. Convert them first: `python ml/convert_clips.py OUT_DIR clip.mp4`.

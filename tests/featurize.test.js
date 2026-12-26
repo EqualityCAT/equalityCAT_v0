@@ -5,8 +5,9 @@ import { readFile } from 'node:fs/promises';
 import { featurize, fixHands, hasHands, sampleIndices, toFloat16 } from '../src/utils/featurize.js';
 import { packLandmarks } from '../src/services/landmarkService.js';
 import { medianFrameSeconds } from '../src/services/sequenceService.js';
+import { ASL_MODEL_VERSION } from '../src/config/features.js';
 
-const { fixtures } = JSON.parse(await readFile(new URL('../public/models/asl-wlasl2000-v1/parity_fixtures.json', import.meta.url), 'utf8'));
+const { fixtures } = JSON.parse(await readFile(new URL(`../public/models/${ASL_MODEL_VERSION}/parity_fixtures.json`, import.meta.url), 'utf8'));
 const toSequence = (values) => Float32Array.from(values, (value) => (value === null ? NaN : value));
 
 for (const fixture of fixtures) {
