@@ -19,15 +19,16 @@ Implemented:
 
 ASL proof of concept (American Sign Language, **not** Cambodian Sign Language):
 - Upload a clip or record with the camera; the app shows its five best English guesses and can speak them with a device voice.
+- **Live transcript (ASL):** sign to the webcam and recognised words appear as running text (see "Live ASL transcript" below).
 - Everything runs in the browser. Trained from scratch on WLASL2000 only. Measured on WLASL2000 test: 45.4% top-1, 78.0% top-5 (2,878 clips). See `public/models/asl-wlasl2000-v2/MODEL_CARD.md`.
-- No rejection threshold yet: it always guesses. Switch it off with `track: 'ksl-draft'` in `src/config/features.js`.
+- Only the live transcript uses a rejection threshold (0.42 in `policy.json`, chosen on WLASL validation clips). Upload and record always show five guesses. Switch all ASL features off with `track: 'ksl-draft'` in `src/config/features.js`.
 - `npm run dev` and `npm run build` download about 14 MB of MediaPipe models the first time.
 - Browsers cannot play many original WLASL files. Convert them first: `python ml/convert_clips.py OUT_DIR clip.mp4`.
 
 Not yet implemented:
 - Trained Cambodian Sign Language recognition model.
 - Signer-independent model evaluation.
-- Calibrated confidence or unknown-sign rejection.
+- Calibrated confidence or unknown-sign rejection (the live transcript's threshold is a validation-chosen softmax cut-off, not calibrated confidence).
 - Approved KSL phrase videos and locally bundled Khmer audio.
 - Verified Khmer phrase/sign mappings.
 - Full first-launch offline asset package (requires final model and media assets).
@@ -45,6 +46,29 @@ npm run dev
 ```
 
 Open the local Vite address shown in the terminal. Camera access works on `localhost` or HTTPS in supported browsers.
+
+## Live ASL transcript
+
+Sign to your webcam and each recognised American Sign Language word is added to a running English transcript, with a draft Khmer word under it. ASL proof of concept only, not Cambodian Sign Language.
+
+1. Run `npm run dev` and open `http://localhost:5173/` in Chrome or Edge. Use `localhost`, not the network address: the browser only allows the camera on `localhost` or HTTPS.
+2. Open **Sign to Khmer** and choose **Live transcript (ASL)**.
+3. Press **Start camera** and allow camera access. Wait until the status line under the video says "Waiting for your hands".
+4. Sign **one word at a time**, upper body and both hands in view. Between words, lower your hands out of view or hold them still for about half a second. The status line shows "Signing…" while a sign is being captured.
+5. After each sign:
+   - the top 3 guesses appear with their scores;
+   - the word is added to the transcript only if the top score is at least 42 %; otherwise you see "Not sure: try again";
+   - holding a sign does not add the same word twice.
+6. **Undo** removes the last word, **Clear** empties the transcript, **Show landmarks** turns the hand and body overlay on or off. **Stop camera** turns the camera off.
+
+No webcam? Press **Test with a video file** and pick a short clip of one or more signs. It plays at half speed through the same recognition path.
+
+Good to know:
+- Video never leaves the browser; frames are dropped after tracking and nothing is saved.
+- Expect mistakes. Even above the threshold, about 40 % of words were wrong on WLASL validation clips, and webcam signing has not been measured yet.
+- The model knows 2,000 single signs (see the ASL word list page), not sentences or fingerspelling.
+- Each sign prints a line starting with `ASL PoC live segment` in the browser console (F12). Copy those lines when reporting a problem.
+- To recompute the threshold (needs the local WLASL videos): `python ml/choose_threshold.py --target-precision 0.6`.
 
 ## Test, build, and preview
 
