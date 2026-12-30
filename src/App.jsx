@@ -27,6 +27,7 @@ import { stopSpeaking } from './services/ttsService.js';
 import { AslBadge } from './components/AslBadge.jsx';
 import { AslResultCard } from './components/AslResultCard.jsx';
 import { AslWordList } from './components/AslWordList.jsx';
+import { AslLiveTranscript } from './components/AslLiveTranscript.jsx';
 import { ASL_ENABLED, KSL_PHRASE_PAGES } from './config/features.js';
 
 const ASL_STATUS = {
@@ -457,12 +458,14 @@ function SignToKhmer({ notify }) {
     }
   };
 
+  const sourcePicker = <div className="category-pills asl-source" role="group" aria-label="Video source">{[['upload', 'Upload video'], ['camera', 'Use camera'], ['live', 'Live transcript (ASL)']].map(([id, label]) => <button key={id} type="button" className={source === id ? 'selected' : ''} aria-pressed={source === id} onClick={() => chooseSource(id)}>{label}</button>)}</div>;
+
   return <>
-    <PageHeading eyebrow="SIGNER EXPERIENCE" title="Let your hands speak." description={ASL_ENABLED ? 'Upload or record one American Sign Language sign. Your video is processed on this device.' : 'Position yourself in the frame and capture a supported phrase. Your camera preview stays on this device.'} action={<div className="privacy-pill"><LockKeyhole size={14}/> On-device preview</div>} />
+    <PageHeading eyebrow="SIGNER EXPERIENCE" title="Let your hands speak." description={ASL_ENABLED ? 'Upload or record one American Sign Language sign, or sign live for a running transcript. Your video is processed on this device.' : 'Position yourself in the frame and capture a supported phrase. Your camera preview stays on this device.'} action={<div className="privacy-pill"><LockKeyhole size={14}/> On-device preview</div>} />
     <div className="sign-workspace">
-      <section className="camera-card panel-card">
+      {ASL_ENABLED && source === 'live' ? <AslLiveTranscript sourcePicker={sourcePicker}/> : <section className="camera-card panel-card">
         <div className="panel-header"><div><div className="panel-title">Sign capture</div><div className="panel-subtitle">Keep your hands and upper body in view</div></div><span className={`capture-status ${isLive ? 'recording' : isStarting ? 'starting' : ''}`}><i/>{isLive ? 'CAMERA ON' : isStarting ? 'STARTING…' : 'CAMERA OFF'}</span></div>
-        {ASL_ENABLED && <div className="category-pills asl-source" role="group" aria-label="Video source"><button type="button" className={isUpload ? 'selected' : ''} aria-pressed={isUpload} onClick={() => chooseSource('upload')}>Upload video</button><button type="button" className={isUpload ? '' : 'selected'} aria-pressed={!isUpload} onClick={() => chooseSource('camera')}>Use camera</button></div>}
+        {ASL_ENABLED && sourcePicker}
         <div className={`camera-stage ${isLive ? 'camera-active' : ''}`}>
           <video ref={videoRef} className={`camera-video ${isLive ? 'visible' : ''}`} autoPlay playsInline muted />
           {isUpload && upload && <video key={upload.url} src={upload.url} className="camera-video visible upload-preview" aria-label="Uploaded video preview" controls loop playsInline muted />}
@@ -492,7 +495,7 @@ function SignToKhmer({ notify }) {
             : <button type="button" className="btn btn-primary" onClick={() => asl.recognizeCamera(videoRef.current)} disabled={asl.busy}><Hand size={17}/> Record sign</button>)}
         </div>}
         <div className="camera-footnote"><ShieldCheck size={14}/> Video frames remain in this browser session. They are not sent to a server.</div>
-      </section>
+      </section>}
       <aside className="recognition-side">
         <div className="panel-card instruction-card"><div className="small-icon-bubble teal"><Hand size={19}/></div><h3>How to get a clear capture</h3><ul className="tip-list"><li><span>01</span> Face the camera with good lighting.</li><li><span>02</span> Keep both hands visible when needed.</li><li><span>03</span> Sign naturally and at your usual pace.</li></ul></div>
         <div className="panel-card model-card"><div className="model-card-heading"><div className="small-icon-bubble lavender"><Sparkles size={18}/></div>{ASL_ENABLED ? <AslBadge/> : <span className="model-tag">DEMO BUILD</span>}</div><h3>Recognition engine</h3><p>{ASL_ENABLED ? 'Recognises single American Sign Language signs from a 2,000-word list and often gets them wrong. There is no Cambodian Sign Language model yet.' : 'The camera works, but the trained Cambodian Sign Language model has not yet been connected.'}</p>{ASL_ENABLED && <div className="model-progress-label"><span>ASL model</span><strong>On this device</strong></div>}<div className="model-progress-label"><span>{ASL_ENABLED ? 'Cambodian model' : 'Recognition model'}</span><strong>Not connected</strong></div><div className="model-progress-label"><span>Approved sign videos</span><strong>{mediaSummary.withSignVideo} of {mediaSummary.total}</strong></div><button type="button" className="text-action" onClick={runDemo}>Preview a sample result <ArrowRight size={15}/></button></div>

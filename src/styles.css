@@ -229,3 +229,26 @@ button.mobile-backdrop { border: 0; padding: 0; cursor: pointer; }
 .high-contrast .asl-sign-head small, .high-contrast .skeleton-speed, .high-contrast .skeleton-frame { color: #0d252c; }
 .asl-sign-panel { scroll-margin-top: 84px; }
 .asl-sign-panel:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+
+/* ASL PoC live transcript */
+.asl-live .panel-header { align-items: center; }
+.asl-live-overlay { z-index: 2; pointer-events: none; }
+.asl-live .camera-actions { flex-wrap: wrap; align-items: center; }
+.asl-live-toggle { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; color: #3f5b63; font-size: 10px; font-weight: 700; cursor: pointer; }
+.asl-live-toggle input { width: 16px; height: 16px; accent-color: #0f8177; }
+.asl-live-state { margin: 10px 16px 0; color: #3f5b63; font-size: 10px; font-weight: 700; }
+.asl-live-panel { margin: 12px 16px 0; padding: 14px; border: 1px solid #e9f0ef; background: #f8fbfa; border-radius: 10px; }
+.asl-live-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.asl-live-buttons { display: flex; gap: 8px; }
+.asl-live-buttons .btn { min-height: 34px; padding: 6px 11px; font-size: 10px; }
+.asl-live-words { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; padding: 0; list-style: none; min-height: 44px; }
+.asl-live-words li { display: flex; flex-direction: column; align-items: flex-start; padding: 7px 11px; background: #fff; border: 1px solid #dcefeb; border-radius: 9px; color: #1d4c4c; font-size: 15px; font-weight: 800; }
+.asl-live-words li small { color: #456b69; font-size: 13px; font-weight: 650; line-height: 1.5; }
+.asl-live-words li.asl-live-empty { border-style: dashed; color: #5f757b; font-size: 10px; font-weight: 700; justify-content: center; }
+.asl-live-last { margin-top: 12px; }
+.asl-live-verdict { display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 10px; font-weight: 800; background: #eef3f4; color: #3f5b63; }
+.asl-live-verdict.added { background: #e4f6f0; color: #0b6f64; }
+.asl-live-verdict.unsure { background: #fff3e2; color: #7a4f12; }
+.asl-live-note { margin: 12px 0 0; color: #5f757b; font-size: 9px; line-height: 1.5; }
+.high-contrast .asl-live-panel, .high-contrast .asl-live-words li { border-color: #49646c; }
+.high-contrast .asl-live-state, .high-contrast .asl-live-note, .high-contrast .asl-live-toggle, .high-contrast .asl-live-words li, .high-contrast .asl-live-words li small, .high-contrast .asl-live-verdict { color: #0d252c; }

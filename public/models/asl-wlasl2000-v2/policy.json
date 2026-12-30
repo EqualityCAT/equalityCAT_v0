@@ -1,0 +1,267 @@
+{
+ "version": "asl-wlasl2000-v2",
+ "reject_below_top1_prob": 0.42,
+ "chosen_on": "val",
+ "rule": "smallest top-1 probability (0.02 steps) whose accepted val clips have precision >= 0.6",
+ "val_metrics": {
+  "clips": 3916,
+  "top1": 0.4566,
+  "top5": 0.7845,
+  "kept_at_threshold": 0.5414,
+  "precision_at_threshold": 0.6
+ },
+ "curve": [
+  {
+   "threshold": 0.0,
+   "kept": 1.0,
+   "precision": 0.4566
+  },
+  {
+   "threshold": 0.02,
+   "kept": 1.0,
+   "precision": 0.4566
+  },
+  {
+   "threshold": 0.04,
+   "kept": 0.9931,
+   "precision": 0.4582
+  },
+  {
+   "threshold": 0.06,
+   "kept": 0.9704,
+   "precision": 0.4663
+  },
+  {
+   "threshold": 0.08,
+   "kept": 0.9461,
+   "precision": 0.4753
+  },
+  {
+   "threshold": 0.1,
+   "kept": 0.9201,
+   "precision": 0.4829
+  },
+  {
+   "threshold": 0.12,
+   "kept": 0.8887,
+   "precision": 0.4922
+  },
+  {
+   "threshold": 0.14,
+   "kept": 0.8537,
+   "precision": 0.5022
+  },
+  {
+   "threshold": 0.16,
+   "kept": 0.821,
+   "precision": 0.5123
+  },
+  {
+   "threshold": 0.18,
+   "kept": 0.7949,
+   "precision": 0.5214
+  },
+  {
+   "threshold": 0.2,
+   "kept": 0.7699,
+   "precision": 0.5294
+  },
+  {
+   "threshold": 0.22,
+   "kept": 0.7411,
+   "precision": 0.5417
+  },
+  {
+   "threshold": 0.24,
+   "kept": 0.712,
+   "precision": 0.552
+  },
+  {
+   "threshold": 0.26,
+   "kept": 0.6902,
+   "precision": 0.5579
+  },
+  {
+   "threshold": 0.28,
+   "kept": 0.6711,
+   "precision": 0.5654
+  },
+  {
+   "threshold": 0.3,
+   "kept": 0.6489,
+   "precision": 0.5691
+  },
+  {
+   "threshold": 0.32,
+   "kept": 0.631,
+   "precision": 0.5767
+  },
+  {
+   "threshold": 0.34,
+   "kept": 0.607,
+   "precision": 0.5844
+  },
+  {
+   "threshold": 0.36,
+   "kept": 0.5894,
+   "precision": 0.5906
+  },
+  {
+   "threshold": 0.38,
+   "kept": 0.5715,
+   "precision": 0.5929
+  },
+  {
+   "threshold": 0.4,
+   "kept": 0.5557,
+   "precision": 0.5974
+  },
+  {
+   "threshold": 0.42,
+   "kept": 0.5414,
+   "precision": 0.6
+  },
+  {
+   "threshold": 0.44,
+   "kept": 0.523,
+   "precision": 0.6035
+  },
+  {
+   "threshold": 0.46,
+   "kept": 0.5038,
+   "precision": 0.6102
+  },
+  {
+   "threshold": 0.48,
+   "kept": 0.4847,
+   "precision": 0.6159
+  },
+  {
+   "threshold": 0.5,
+   "kept": 0.4658,
+   "precision": 0.6223
+  },
+  {
+   "threshold": 0.52,
+   "kept": 0.4487,
+   "precision": 0.6266
+  },
+  {
+   "threshold": 0.54,
+   "kept": 0.4303,
+   "precision": 0.6291
+  },
+  {
+   "threshold": 0.56,
+   "kept": 0.4122,
+   "precision": 0.6307
+  },
+  {
+   "threshold": 0.58,
+   "kept": 0.3963,
+   "precision": 0.6353
+  },
+  {
+   "threshold": 0.6,
+   "kept": 0.381,
+   "precision": 0.6367
+  },
+  {
+   "threshold": 0.62,
+   "kept": 0.3654,
+   "precision": 0.6415
+  },
+  {
+   "threshold": 0.64,
+   "kept": 0.3493,
+   "precision": 0.6425
+  },
+  {
+   "threshold": 0.66,
+   "kept": 0.3312,
+   "precision": 0.6461
+  },
+  {
+   "threshold": 0.68,
+   "kept": 0.3174,
+   "precision": 0.642
+  },
+  {
+   "threshold": 0.7,
+   "kept": 0.3034,
+   "precision": 0.6397
+  },
+  {
+   "threshold": 0.72,
+   "kept": 0.2886,
+   "precision": 0.6381
+  },
+  {
+   "threshold": 0.74,
+   "kept": 0.274,
+   "precision": 0.63
+  },
+  {
+   "threshold": 0.76,
+   "kept": 0.2566,
+   "precision": 0.6289
+  },
+  {
+   "threshold": 0.78,
+   "kept": 0.2411,
+   "precision": 0.6229
+  },
+  {
+   "threshold": 0.8,
+   "kept": 0.2234,
+   "precision": 0.616
+  },
+  {
+   "threshold": 0.82,
+   "kept": 0.2051,
+   "precision": 0.6052
+  },
+  {
+   "threshold": 0.84,
+   "kept": 0.1869,
+   "precision": 0.5956
+  },
+  {
+   "threshold": 0.86,
+   "kept": 0.165,
+   "precision": 0.5743
+  },
+  {
+   "threshold": 0.88,
+   "kept": 0.1463,
+   "precision": 0.5515
+  },
+  {
+   "threshold": 0.9,
+   "kept": 0.1282,
+   "precision": 0.5518
+  },
+  {
+   "threshold": 0.92,
+   "kept": 0.1073,
+   "precision": 0.5286
+  },
+  {
+   "threshold": 0.94,
+   "kept": 0.0809,
+   "precision": 0.5079
+  },
+  {
+   "threshold": 0.96,
+   "kept": 0.0403,
+   "precision": 0.5127
+  },
+  {
+   "threshold": 0.98,
+   "kept": 0.0082,
+   "precision": 0.6562
+  }
+ ],
+ "failed_videos": 0,
+ "note": "Softmax probability, not calibrated confidence. WLASL splits are not strictly signer-independent; measured on pre-cut val clips, not live webcam signing."
+}

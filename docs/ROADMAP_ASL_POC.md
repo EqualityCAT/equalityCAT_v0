@@ -124,7 +124,7 @@ Each phase ends with: `npm test` + `npm run build` passing, a manual check, docs
 Add a **"6 · Export for the browser"** section to `ml/WLASL2000_MediaPipe_Transformer.ipynb` (copy the notebook into the repo under `ml/`):
 - [x] (local script `ml/export_browser_bundle.py`, opset 18) `torch.onnx.export` (opset 17, dynamic axis on T) → verify with `onnxruntime` in Python (max abs diff vs PyTorch < 1e-3).
 - [x] Write `labels.json`, `preprocessing.json`.
-- [ ] Choose a rejection threshold **on the validation split only** (e.g. the top-1 probability that keeps ~80 % of val clips) → `policy.json` with val numbers.
+- [x] (local script `ml/choose_threshold.py`, rule: precision ≥ 60 % → 0.42; ADR-021) Choose a rejection threshold **on the validation split only** (e.g. the top-1 probability that keeps ~80 % of val clips) → `policy.json` with val numbers.
 - [x] Write `parity_fixtures.json`: 3 real test clips (raw landmarks, features, logits).
 - [x] Write `MODEL_CARD.md` with **measured** test top-1 and top-5 and their conditions. WLASL splits are not strictly signer-independent, so say so.
 - [ ] Zip everything to Drive for download into `public/models/asl-wlasl2000-v1/`.
